@@ -1,0 +1,11 @@
+.DS_Store
+__pycache__/
+node_modules/
+
+# Rendered video and mixes: the render and sound scripts rebuild them. The finished film is attached to the GitHub release.
+*.mp4
+renders/**/*.wav
+
+# A personal photo, and the portraits painted from it
+ref/portrait/
+renders/portrait/

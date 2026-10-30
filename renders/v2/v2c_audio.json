@@ -1,0 +1,334 @@
+{
+ "dur": 31.5,
+ "lufs": -16.0,
+ "sfx_ref_lufs": -20.0,
+ "voice": [
+  {
+   "file": "gen/voices/lines/N01_t1.wav",
+   "t": 3.971
+  },
+  {
+   "file": "gen/voices/lines/N02_t1.wav",
+   "t": 13.114
+  },
+  {
+   "file": "gen/voices/lines/N03_t1.wav",
+   "t": 19.301
+  },
+  {
+   "file": "gen/voices/lines/N04_t1.wav",
+   "t": 26.177
+  }
+ ],
+ "beds": [],
+ "sfx": [
+  {
+   "file": "gen/sfx/sfx_brush_stroke.wav",
+   "t": 0.12,
+   "db": -7,
+   "why": "the wide brush wets the paper"
+  },
+  {
+   "file": "gen/sfx/sfx_brush_stroke.wav",
+   "t": 0.45,
+   "db": -10,
+   "why": "second pass"
+  },
+  {
+   "file": "gen/sfx/sfx_brush_stroke.wav",
+   "t": 0.8,
+   "db": -9,
+   "why": "color laid into the wet sky"
+  },
+  {
+   "file": "gen/sfx/sfx_brush_circle.wav",
+   "t": 2.32,
+   "db": -7,
+   "why": "the sun, one circling stroke"
+  },
+  {
+   "file": "gen/sfx/sfx_brush_stroke.wav",
+   "t": 2.55,
+   "db": -10,
+   "why": "far mountains"
+  },
+  {
+   "file": "gen/sfx/sfx_brush_stroke.wav",
+   "t": 3.55,
+   "db": -9,
+   "why": "near mountains"
+  },
+  {
+   "file": "gen/sfx/sfx_brush_stroke.wav",
+   "t": 4.45,
+   "db": -4,
+   "why": "the tree: one bold stroke up from the ground"
+  },
+  {
+   "file": "gen/sfx/sfx_brush_stroke.wav",
+   "t": 5.45,
+   "db": -10,
+   "why": "the lake"
+  },
+  {
+   "file": "gen/sfx/sfx_brush_stroke.wav",
+   "t": 5.8,
+   "db": -11,
+   "why": "the bank"
+  },
+  {
+   "file": "gen/sfx/sfx_brush_stroke.wav",
+   "t": 6.6,
+   "db": -8,
+   "why": "she is painted"
+  },
+  {
+   "file": "gen/sfx/sfx_brush_stroke.wav",
+   "t": 8.05,
+   "db": -8,
+   "why": "he is painted"
+  },
+  {
+   "file": "gen/sfx/sfx_stone_knock.wav",
+   "t": 14.154,
+   "db": -17,
+   "why": "she scoots up beside him"
+  },
+  {
+   "file": "gen/sfx/sfx_stone_knock.wav",
+   "t": 14.634,
+   "db": -10,
+   "why": "she bumps him"
+  },
+  {
+   "file": "gen/sfx/sfx_stone_knock.wav",
+   "t": 15.154,
+   "db": -11,
+   "why": "and again"
+  },
+  {
+   "file": "gen/sfx/sfx_stone_knock.wav",
+   "t": 16.354,
+   "db": -13,
+   "why": "he hops back to her"
+  },
+  {
+   "file": "gen/sfx/sfx_brush_stroke.wav",
+   "t": 16.164,
+   "db": -7,
+   "why": "the branch shoots out over them"
+  },
+  {
+   "file": "gen/sfx/sfx_gust.wav",
+   "t": 18.9,
+   "db": -6,
+   "why": "the petals fly past (the years)"
+  },
+  {
+   "file": "gen/sfx/sfx_drop_paper.wav",
+   "t": 20.851,
+   "db": -6,
+   "why": "a drop of water lands"
+  },
+  {
+   "file": "gen/sfx/sfx_brush_stroke.wav",
+   "t": 26.3,
+   "db": -9,
+   "why": "the title, word 1"
+  },
+  {
+   "file": "gen/sfx/sfx_brush_stroke.wav",
+   "t": 26.793,
+   "db": -10,
+   "why": "the title, word 2"
+  },
+  {
+   "file": "gen/sfx/sfx_brush_stroke.wav",
+   "t": 27.727,
+   "db": -11,
+   "why": "the title, word 3"
+  }
+ ],
+ "stones": [
+  {
+   "name": "granite_high",
+   "t": 7.87,
+   "vel": 0.5,
+   "db": -11,
+   "seed": 0,
+   "why": "her eyes open: her voice"
+  },
+  {
+   "name": "granite_low",
+   "t": 9.37,
+   "vel": 0.55,
+   "db": -11,
+   "seed": 1,
+   "why": "his eyes open: his voice"
+  },
+  {
+   "name": "granite_high",
+   "t": 11.401,
+   "vel": 0.3,
+   "db": -16,
+   "seed": 2,
+   "why": "they smile"
+  },
+  {
+   "name": "granite_low",
+   "t": 11.531,
+   "vel": 0.3,
+   "db": -16,
+   "seed": 3,
+   "why": "they smile"
+  },
+  {
+   "name": "iron",
+   "t": 21.791,
+   "vel": 0.35,
+   "db": -15,
+   "seed": 4,
+   "why": "iron red blooms into him"
+  },
+  {
+   "name": "turquoise",
+   "t": 21.911,
+   "vel": 0.35,
+   "db": -15,
+   "seed": 5,
+   "why": "turquoise blooms"
+  },
+  {
+   "name": "gold",
+   "t": 22.341,
+   "vel": 0.3,
+   "db": -16,
+   "seed": 6,
+   "why": "a vein of gold"
+  },
+  {
+   "name": "silver",
+   "t": 22.631,
+   "vel": 0.28,
+   "db": -17,
+   "seed": 7,
+   "why": "a thread of silver"
+  },
+  {
+   "name": "gold",
+   "t": 24.151,
+   "vel": 0.55,
+   "db": -11,
+   "seed": 8,
+   "why": "his name: his eyes open"
+  },
+  {
+   "name": "granite_high",
+   "t": 24.581,
+   "vel": 0.3,
+   "db": -16,
+   "seed": 9,
+   "why": "his mother smiles"
+  },
+  {
+   "name": "granite_low",
+   "t": 24.721,
+   "vel": 0.3,
+   "db": -16,
+   "seed": 10,
+   "why": "his father smiles"
+  }
+ ],
+ "koto": [
+  {
+   "note": 74,
+   "t": 9.941,
+   "vel": 0.4,
+   "technique": null,
+   "db": -17,
+   "pan": 0.2,
+   "seed": 0,
+   "why": "loved"
+  },
+  {
+   "note": 76,
+   "t": 10.341,
+   "vel": 0.38,
+   "technique": null,
+   "db": -17,
+   "pan": 0.25,
+   "seed": 1,
+   "why": "each other"
+  },
+  {
+   "note": 79,
+   "t": 10.741,
+   "vel": 0.4,
+   "technique": null,
+   "db": -17,
+   "pan": 0.3,
+   "seed": 2,
+   "why": "very"
+  },
+  {
+   "note": 81,
+   "t": 11.181,
+   "vel": 0.42,
+   "technique": "yuri",
+   "db": -17,
+   "pan": 0.3,
+   "seed": 3,
+   "why": "much"
+  },
+  {
+   "note": 81,
+   "t": 16.134,
+   "vel": 0.42,
+   "technique": "sararin",
+   "db": -17,
+   "pan": 0.25,
+   "seed": 4,
+   "why": "the arch rises"
+  },
+  {
+   "note": 69,
+   "t": 18.95,
+   "vel": 0.38,
+   "technique": "sararin",
+   "db": -18,
+   "pan": 0.3,
+   "seed": 5,
+   "why": "the years go by"
+  },
+  {
+   "note": 74,
+   "t": 28.407,
+   "vel": 0.45,
+   "technique": "yuri",
+   "db": -16,
+   "pan": -0.1,
+   "seed": 6,
+   "why": "the story begins"
+  }
+ ],
+ "bells": [
+  {
+   "freq": 587.3,
+   "t": 2.52,
+   "vel": 0.35,
+   "db": -17,
+   "pan": -0.25,
+   "dur": 7.0,
+   "why": "the sun"
+  },
+  {
+   "freq": 880.0,
+   "t": 17.394,
+   "vel": 0.4,
+   "db": -17,
+   "pan": 0.1,
+   "dur": 7.0,
+   "why": "his wife"
+  }
+ ]
+}

@@ -1,0 +1,220 @@
+time,service,what,est_usd,note
+2026-09-28T14:08:36,fal,fal-ai/nano-banana-2,0.12,creek_nb2 01a0e9d9-22f2-7240-8d1e-d294b38cbab1
+2026-09-28T14:08:55,fal,bytedance/seedream/v5/pro/text-to-image,0.0675,creek_sd5 01a0e9d9-6aff-79a0-b86a-cfdb8334c1c7
+2026-09-28T14:19:47,elevenlabs,tts eleven_v4 Grandfather Joe,105 credits,N01 take 1
+2026-09-28T14:19:48,elevenlabs,tts eleven_v4 Teddy Twinkle,42 credits,B01 take 1
+2026-09-28T14:19:50,elevenlabs,tts eleven_v4 Joshua,50 credits,G08 take 1
+2026-09-28T14:21:01,elevenlabs,tts eleven_v4 Grandfather Joe,105 credits,N01 take 2
+2026-09-28T14:21:03,elevenlabs,tts eleven_v4 Grandfather Joe,62 credits,N02 take 1
+2026-09-28T14:21:06,elevenlabs,tts eleven_v4 Grandfather Joe,62 credits,N02 take 2
+2026-09-28T14:21:08,elevenlabs,tts eleven_v4 Grandfather Joe,74 credits,N03 take 1
+2026-09-28T14:21:10,elevenlabs,tts eleven_v4 Grandfather Joe,74 credits,N03 take 2
+2026-09-28T14:21:12,elevenlabs,tts eleven_v4 Grandfather Joe,35 credits,N04 take 1
+2026-09-28T14:21:13,elevenlabs,tts eleven_v4 Grandfather Joe,35 credits,N04 take 2
+2026-09-28T14:21:15,elevenlabs,tts eleven_v4 Grandfather Joe,62 credits,N05 take 1
+2026-09-28T14:21:17,elevenlabs,tts eleven_v4 Grandfather Joe,62 credits,N05 take 2
+2026-09-28T14:21:18,elevenlabs,tts eleven_v4 Grandfather Joe,30 credits,N06a take 1
+2026-09-28T14:21:20,elevenlabs,tts eleven_v4 Grandfather Joe,30 credits,N06a take 2
+2026-09-28T14:21:21,elevenlabs,tts eleven_v4 Grandfather Joe,25 credits,N06b take 1
+2026-09-28T14:21:22,elevenlabs,tts eleven_v4 Grandfather Joe,25 credits,N06b take 2
+2026-09-28T14:21:24,elevenlabs,tts eleven_v4 Grandfather Joe,29 credits,N06c take 1
+2026-09-28T14:21:25,elevenlabs,tts eleven_v4 Grandfather Joe,29 credits,N06c take 2
+2026-09-28T14:21:27,elevenlabs,tts eleven_v4 Grandfather Joe,61 credits,N06d take 1
+2026-09-28T14:21:29,elevenlabs,tts eleven_v4 Grandfather Joe,61 credits,N06d take 2
+2026-09-28T14:21:30,elevenlabs,tts eleven_v4 Grandfather Joe,45 credits,N07 take 1
+2026-09-28T14:21:32,elevenlabs,tts eleven_v4 Grandfather Joe,45 credits,N07 take 2
+2026-09-28T14:21:34,elevenlabs,tts eleven_v4 Grandfather Joe,86 credits,N08 take 1
+2026-09-28T14:21:36,elevenlabs,tts eleven_v4 Grandfather Joe,86 credits,N08 take 2
+2026-09-28T14:21:39,elevenlabs,tts eleven_v4 VALF,76 credits,G01 take 1
+2026-09-28T14:21:40,elevenlabs,tts eleven_v4 VALF,76 credits,G01 take 2
+2026-09-28T14:21:41,elevenlabs,tts eleven_v4 Grandfather Joe,15 credits,N09 take 1
+2026-09-28T14:21:42,elevenlabs,tts eleven_v4 Grandfather Joe,15 credits,N09 take 2
+2026-09-28T14:21:44,elevenlabs,tts eleven_v4 Grandfather Joe,75 credits,N10 take 1
+2026-09-28T14:21:47,elevenlabs,tts eleven_v4 Grandfather Joe,75 credits,N10 take 2
+2026-09-28T14:21:49,elevenlabs,tts eleven_v4 Grandfather Joe,78 credits,N11 take 1
+2026-09-28T14:21:51,elevenlabs,tts eleven_v4 Grandfather Joe,78 credits,N11 take 2
+2026-09-28T14:21:53,elevenlabs,tts eleven_v4 Grandfather Joe,74 credits,N12 take 1
+2026-09-28T14:21:54,elevenlabs,tts eleven_v4 Grandfather Joe,74 credits,N12 take 2
+2026-09-28T14:21:56,elevenlabs,tts eleven_v4 Victoria,68 credits,P01 take 1
+2026-09-28T14:21:58,elevenlabs,tts eleven_v4 Victoria,68 credits,P01 take 2
+2026-09-28T14:21:59,elevenlabs,tts eleven_v4 Grandfather Joe,41 credits,N13 take 1
+2026-09-28T14:22:00,elevenlabs,tts eleven_v4 Grandfather Joe,41 credits,N13 take 2
+2026-09-28T14:22:03,elevenlabs,tts eleven_v4 Grandfather Joe,98 credits,N14 take 1
+2026-09-28T14:22:06,elevenlabs,tts eleven_v4 Grandfather Joe,98 credits,N14 take 2
+2026-09-28T14:22:08,elevenlabs,tts eleven_v4 Grandfather Joe,66 credits,N15 take 1
+2026-09-28T14:22:10,elevenlabs,tts eleven_v4 Grandfather Joe,66 credits,N15 take 2
+2026-09-28T14:22:11,elevenlabs,tts eleven_v4 Teddy Twinkle,42 credits,B01 take 2
+2026-09-28T14:22:12,elevenlabs,tts eleven_v4 Grandfather Joe,20 credits,N16 take 1
+2026-09-28T14:22:13,elevenlabs,tts eleven_v4 Grandfather Joe,20 credits,N16 take 2
+2026-09-28T14:22:15,elevenlabs,tts eleven_v4 Grandfather Joe,59 credits,N17 take 1
+2026-09-28T14:22:16,fal,bytedance/seedream/v5/pro/edit,0.0675,riverbank_dusk 01a0e9e5-a519-7420-a845-7fec80598cf5
+2026-09-28T14:22:16,elevenlabs,tts eleven_v4 Grandfather Joe,59 credits,N17 take 2
+2026-09-28T14:22:19,elevenlabs,tts eleven_v4 Grandfather Joe,74 credits,N18 take 1
+2026-09-28T14:22:20,elevenlabs,tts eleven_v4 Grandfather Joe,74 credits,N18 take 2
+2026-09-28T14:22:23,elevenlabs,tts eleven_v4 Grandfather Joe,57 credits,N19 take 1
+2026-09-28T14:22:24,elevenlabs,tts eleven_v4 Grandfather Joe,57 credits,N19 take 2
+2026-09-28T14:22:26,elevenlabs,tts eleven_v4 Toru,47 credits,B02 take 1
+2026-09-28T14:22:27,elevenlabs,tts eleven_v4 Toru,47 credits,B02 take 2
+2026-09-28T14:22:29,elevenlabs,tts eleven_v4 Grandfather Joe,72 credits,N20 take 1
+2026-09-28T14:22:31,elevenlabs,tts eleven_v4 Grandfather Joe,72 credits,N20 take 2
+2026-09-28T14:22:34,elevenlabs,tts eleven_v4 Liam,108 credits,M01 take 1
+2026-09-28T14:22:37,elevenlabs,tts eleven_v4 Liam,108 credits,M01 take 2
+2026-09-28T14:22:40,elevenlabs,tts eleven_v4 Liam,138 credits,M02 take 1
+2026-09-28T14:22:43,elevenlabs,tts eleven_v4 Liam,138 credits,M02 take 2
+2026-09-28T14:22:44,elevenlabs,tts eleven_v4 Grandfather Joe,20 credits,N21 take 1
+2026-09-28T14:22:45,elevenlabs,tts eleven_v4 Grandfather Joe,20 credits,N21 take 2
+2026-09-28T14:22:48,elevenlabs,tts eleven_v4 Grandfather Joe,98 credits,N22 take 1
+2026-09-28T14:22:50,elevenlabs,tts eleven_v4 Grandfather Joe,98 credits,N22 take 2
+2026-09-28T14:22:52,elevenlabs,tts eleven_v4 Grandfather Joe,72 credits,N23 take 1
+2026-09-28T14:22:54,elevenlabs,tts eleven_v4 Grandfather Joe,72 credits,N23 take 2
+2026-09-28T14:22:55,elevenlabs,tts eleven_v4 Grandfather Joe,35 credits,N24 take 1
+2026-09-28T14:22:56,elevenlabs,tts eleven_v4 Grandfather Joe,35 credits,N24 take 2
+2026-09-28T14:22:58,elevenlabs,tts eleven_v4 Joshua,32 credits,G02 take 1
+2026-09-28T14:22:59,elevenlabs,tts eleven_v4 Joshua,32 credits,G02 take 2
+2026-09-28T14:23:00,elevenlabs,tts eleven_v4 Grandfather Joe,44 credits,N25 take 1
+2026-09-28T14:23:01,elevenlabs,tts eleven_v4 Grandfather Joe,44 credits,N25 take 2
+2026-09-28T14:23:04,elevenlabs,tts eleven_v4 Grandfather Joe,78 credits,N26 take 1
+2026-09-28T14:23:06,elevenlabs,tts eleven_v4 Grandfather Joe,78 credits,N26 take 2
+2026-09-28T14:23:08,elevenlabs,tts eleven_v4 Grandfather Joe (in heaven),86 credits,V01 take 1
+2026-09-28T14:23:11,elevenlabs,tts eleven_v4 Grandfather Joe (in heaven),86 credits,V01 take 2
+2026-09-28T14:23:13,elevenlabs,tts eleven_v4 Grandfather Joe (in heaven),118 credits,V02 take 1
+2026-09-28T14:23:16,elevenlabs,tts eleven_v4 Grandfather Joe (in heaven),118 credits,V02 take 2
+2026-09-28T14:23:17,elevenlabs,tts eleven_v4 Joshua,21 credits,G03 take 1
+2026-09-28T14:23:18,elevenlabs,tts eleven_v4 Joshua,21 credits,G03 take 2
+2026-09-28T14:23:21,elevenlabs,tts eleven_v4 Grandfather Joe (in heaven),106 credits,V03 take 1
+2026-09-28T14:23:23,elevenlabs,tts eleven_v4 Grandfather Joe (in heaven),106 credits,V03 take 2
+2026-09-28T14:23:25,elevenlabs,tts eleven_v4 Grandfather Joe (in heaven),45 credits,V04 take 1
+2026-09-28T14:23:26,elevenlabs,tts eleven_v4 Grandfather Joe (in heaven),45 credits,V04 take 2
+2026-09-28T14:23:29,elevenlabs,tts eleven_v4 Joshua,112 credits,G04 take 1
+2026-09-28T14:23:31,elevenlabs,tts eleven_v4 Joshua,112 credits,G04 take 2
+2026-09-28T14:23:32,elevenlabs,tts eleven_v4 Grandfather Joe (in heaven),19 credits,V05 take 1
+2026-09-28T14:23:33,elevenlabs,tts eleven_v4 Grandfather Joe (in heaven),19 credits,V05 take 2
+2026-09-28T14:23:35,elevenlabs,tts eleven_v4 Joshua,38 credits,G05 take 1
+2026-09-28T14:23:37,elevenlabs,tts eleven_v4 Joshua,38 credits,G05 take 2
+2026-09-28T14:23:37,elevenlabs,tts eleven_v4 Grandfather Joe (in heaven),6 credits,V06 take 1
+2026-09-28T14:23:38,elevenlabs,tts eleven_v4 Grandfather Joe (in heaven),6 credits,V06 take 2
+2026-09-28T14:23:40,elevenlabs,tts eleven_v4 Grandfather Joe (in heaven),51 credits,V07 take 1
+2026-09-28T14:23:42,elevenlabs,tts eleven_v4 Grandfather Joe (in heaven),51 credits,V07 take 2
+2026-09-28T14:23:43,elevenlabs,tts eleven_v4 Joshua,45 credits,G06 take 1
+2026-09-28T14:23:44,elevenlabs,tts eleven_v4 Joshua,45 credits,G06 take 2
+2026-09-28T14:23:45,elevenlabs,tts eleven_v4 Grandfather Joe (in heaven),36 credits,V08 take 1
+2026-09-28T14:23:47,elevenlabs,tts eleven_v4 Grandfather Joe (in heaven),36 credits,V08 take 2
+2026-09-28T14:23:48,elevenlabs,tts eleven_v4 Joshua,22 credits,G07 take 1
+2026-09-28T14:23:49,elevenlabs,tts eleven_v4 Joshua,22 credits,G07 take 2
+2026-09-28T14:23:50,elevenlabs,tts eleven_v4 Grandfather Joe (in heaven),6 credits,V09 take 1
+2026-09-28T14:23:52,elevenlabs,tts eleven_v4 Grandfather Joe (in heaven),6 credits,V09 take 2
+2026-09-28T14:23:54,elevenlabs,tts eleven_v4 Grandfather Joe (in heaven),160 credits,V10 take 1
+2026-09-28T14:23:58,elevenlabs,tts eleven_v4 Grandfather Joe (in heaven),160 credits,V10 take 2
+2026-09-28T14:23:59,elevenlabs,tts eleven_v4 Joshua,50 credits,G08 take 2
+2026-09-28T14:24:21,fal,bytedance/seedream/v5/pro/edit,0.0675,garden_moss 01a0e9e7-8dc9-7ff1-ae06-f3741f1b312f
+2026-09-28T14:26:27,fal,bytedance/seedream/v5/pro/edit,0.0675,village_field 01a0e9e9-798b-7531-9db0-6c2d9d4b2b25
+2026-09-28T14:28:16,fal,bytedance/seedream/v5/pro/edit,0.0675,creek_summer 01a0e9eb-2435-7c32-865c-af58e8d17557
+2026-09-28T14:30:12,fal,bytedance/seedream/v5/pro/edit,0.0675,creek_autumn 01a0e9ec-e7f0-7b70-89f1-4e8432e7cf04
+2026-09-28T14:31:32,fal,bytedance/seedream/v5/pro/edit,0.0675,riverbank_night 01a0e9ee-22b4-79e1-a451-c92b96443be8
+2026-09-28T14:32:05,fal,bytedance/seedream/v5/pro/edit,0.0675,creek_late 01a0e9ee-a3e3-78d3-922a-d89f97439dc0
+2026-09-28T14:33:28,fal,bytedance/seedream/v5/pro/edit,0.0675,riverbank_dawn 01a0e9ef-e764-7352-b32a-e9de64c020bf
+2026-09-28T14:35:15,fal,bytedance/seedream/v5/pro/edit,0.0675,creek_spring 01a0e9f1-8988-77c2-be1f-a7f8aabfd72c
+2026-09-28T14:35:28,fal,bytedance/seedream/v5/pro/edit,0.0675,montage_scroll 01a0e9f1-b932-72d3-af09-b791fe7121f4
+2026-09-28T14:37:31,fal,bytedance/seedream/v5/pro/edit,0.0675,creek_summer2 01a0e9f3-9ae7-7a70-abe5-f800291ee1d2
+2026-09-28T14:56:51,elevenlabs,sound-generation,,sfx_drop_paper 1.5s
+2026-09-28T14:57:01,elevenlabs,sound-generation,,amb_river_dusk 20s
+2026-09-28T14:57:04,elevenlabs,sound-generation,,amb_night 20s
+2026-09-28T14:57:07,elevenlabs,sound-generation,,amb_dawn 20s
+2026-09-28T14:57:10,elevenlabs,sound-generation,,amb_garden 20s
+2026-09-28T14:57:13,elevenlabs,sound-generation,,amb_field 20s
+2026-09-28T14:57:15,elevenlabs,sound-generation,,amb_creek_spring 22s
+2026-09-28T14:57:18,elevenlabs,sound-generation,,amb_creek_summer 22s
+2026-09-28T14:57:22,elevenlabs,sound-generation,,amb_creek_autumn 22s
+2026-09-28T14:57:25,elevenlabs,sound-generation,,amb_creek_winter 22s
+2026-09-28T14:57:27,elevenlabs,sound-generation,,amb_rain_light 12s
+2026-09-28T14:57:29,elevenlabs,sound-generation,,amb_rain_heavy 16s
+2026-09-28T14:57:31,elevenlabs,sound-generation,,amb_drip 8s
+2026-09-28T14:57:32,elevenlabs,sound-generation,,sfx_bloom_wet 3s
+2026-09-28T14:57:34,elevenlabs,sound-generation,,sfx_brush_stroke 1.6s
+2026-09-28T14:57:36,elevenlabs,sound-generation,,sfx_stone_knock 1.0s
+2026-09-28T14:57:37,elevenlabs,sound-generation,,sfx_rope 2.5s
+2026-09-28T14:57:39,elevenlabs,sound-generation,,sfx_paper_flutter 2.0s
+2026-09-28T14:57:40,elevenlabs,sound-generation,,sfx_wood_creak 1.5s
+2026-09-28T14:57:41,elevenlabs,sound-generation,,sfx_gold_flow 3.0s
+2026-09-28T14:57:43,elevenlabs,sound-generation,,sfx_iron_flow 3.0s
+2026-09-28T14:57:44,elevenlabs,sound-generation,,sfx_turq_flow 3.0s
+2026-09-28T14:57:46,elevenlabs,sound-generation,,sfx_rake_gravel 3.0s
+2026-09-28T14:57:47,elevenlabs,sound-generation,,sfx_brush_circle 1.5s
+2026-09-28T14:57:48,elevenlabs,sound-generation,,sfx_cloth 1.2s
+2026-09-28T14:57:50,elevenlabs,sound-generation,,sfx_splash_small 1.5s
+2026-09-28T14:57:51,elevenlabs,sound-generation,,sfx_wood_crack 1.0s
+2026-09-28T14:57:52,elevenlabs,sound-generation,,sfx_tin_phone 2.0s
+2026-09-28T14:57:54,elevenlabs,sound-generation,,sfx_kids_giggle 2.0s
+2026-09-28T14:57:55,elevenlabs,sound-generation,,sfx_footsteps_child 4.0s
+2026-09-28T14:57:57,elevenlabs,sound-generation,,sfx_sniffles 4.0s
+2026-09-28T14:57:58,elevenlabs,sound-generation,,sfx_run_child 2.5s
+2026-09-28T14:57:59,elevenlabs,sound-generation,,sfx_compass 1.5s
+2026-09-28T14:58:00,elevenlabs,sound-generation,,sfx_footsteps_teen 3.0s
+2026-09-28T14:58:02,elevenlabs,sound-generation,,sfx_sit_cloth 1.5s
+2026-09-28T14:58:04,elevenlabs,sound-generation,,sfx_murmur 4.0s
+2026-09-28T14:58:06,elevenlabs,sound-generation,,sfx_glass_chime 2.0s
+2026-09-28T14:58:07,elevenlabs,sound-generation,,sfx_footsteps_man 4.0s
+2026-09-28T14:58:08,elevenlabs,sound-generation,,sfx_kneel 1.5s
+2026-09-28T14:58:09,elevenlabs,sound-generation,,sfx_metal_ingots 1.5s
+2026-09-28T14:58:11,elevenlabs,sound-generation,,sfx_stone_settle 1.2s
+2026-09-28T14:58:12,elevenlabs,sound-generation,,sfx_page_turn 1.5s
+2026-09-29T22:55:24,elevenlabs,tts eleven_v4 Fergy Frog (audition),94 credits,G01 audition take 1
+2026-09-29T22:55:28,elevenlabs,tts eleven_v4 Fergy Frog (audition),94 credits,G01 audition take 2
+2026-09-29T22:55:31,elevenlabs,tts eleven_v4 A-Chan (audition),94 credits,G01 audition take 1
+2026-09-29T22:55:34,elevenlabs,tts eleven_v4 A-Chan (audition),94 credits,G01 audition take 2
+2026-09-29T22:56:28,elevenlabs,tts eleven_v4 Bhola (audition),94 credits,G01 audition take 1
+2026-09-29T22:56:33,elevenlabs,tts eleven_v4 Kavya (audition),94 credits,G01 audition take 1
+2026-09-29T22:57:25,elevenlabs,tts eleven_v4 A-Chan (baby Grokkert),94 credits,G01 take 1
+2026-09-29T22:57:27,elevenlabs,tts eleven_v4 A-Chan (baby Grokkert),94 credits,G01 take 2
+2026-09-29T22:57:30,elevenlabs,tts eleven_v4 A-Chan (baby Grokkert),94 credits,G01 take 3
+2026-09-29T22:57:31,elevenlabs,tts eleven_v4 Bill (old Grokkert),32 credits,G02 take 1
+2026-09-29T22:57:33,elevenlabs,tts eleven_v4 Bill (old Grokkert),32 credits,G02 take 2
+2026-09-29T22:57:34,elevenlabs,tts eleven_v4 Bill (old Grokkert),32 credits,G02 take 3
+2026-09-29T22:57:37,elevenlabs,tts eleven_v4 Brian (the Voice),86 credits,V01 take 1
+2026-09-29T22:57:39,elevenlabs,tts eleven_v4 Brian (the Voice),86 credits,V01 take 2
+2026-09-29T22:57:42,elevenlabs,tts eleven_v4 Brian (the Voice),86 credits,V01 take 3
+2026-09-29T22:57:45,elevenlabs,tts eleven_v4 Brian (the Voice),118 credits,V02 take 1
+2026-09-29T22:57:48,elevenlabs,tts eleven_v4 Brian (the Voice),118 credits,V02 take 2
+2026-09-29T22:57:52,elevenlabs,tts eleven_v4 Brian (the Voice),118 credits,V02 take 3
+2026-09-29T22:57:53,elevenlabs,tts eleven_v4 Bill (old Grokkert),21 credits,G03 take 1
+2026-09-29T22:57:54,elevenlabs,tts eleven_v4 Bill (old Grokkert),21 credits,G03 take 2
+2026-09-29T22:57:55,elevenlabs,tts eleven_v4 Bill (old Grokkert),21 credits,G03 take 3
+2026-09-29T22:57:58,elevenlabs,tts eleven_v4 Brian (the Voice),106 credits,V03 take 1
+2026-09-29T22:58:01,elevenlabs,tts eleven_v4 Brian (the Voice),106 credits,V03 take 2
+2026-09-29T22:58:04,elevenlabs,tts eleven_v4 Brian (the Voice),106 credits,V03 take 3
+2026-09-29T22:58:05,elevenlabs,tts eleven_v4 Brian (the Voice),45 credits,V04 take 1
+2026-09-29T22:58:07,elevenlabs,tts eleven_v4 Brian (the Voice),45 credits,V04 take 2
+2026-09-29T22:58:08,elevenlabs,tts eleven_v4 Brian (the Voice),45 credits,V04 take 3
+2026-09-29T22:58:12,elevenlabs,tts eleven_v4 Bill (old Grokkert),112 credits,G04 take 1
+2026-09-29T22:58:15,elevenlabs,tts eleven_v4 Bill (old Grokkert),112 credits,G04 take 2
+2026-09-29T22:58:19,elevenlabs,tts eleven_v4 Bill (old Grokkert),112 credits,G04 take 3
+2026-09-29T22:58:19,elevenlabs,tts eleven_v4 Brian (the Voice),19 credits,V05 take 1
+2026-09-29T22:58:20,elevenlabs,tts eleven_v4 Brian (the Voice),19 credits,V05 take 2
+2026-09-29T22:58:21,elevenlabs,tts eleven_v4 Brian (the Voice),19 credits,V05 take 3
+2026-09-29T22:58:23,elevenlabs,tts eleven_v4 Bill (old Grokkert),38 credits,G05 take 1
+2026-09-29T22:58:25,elevenlabs,tts eleven_v4 Bill (old Grokkert),38 credits,G05 take 2
+2026-09-29T22:58:26,elevenlabs,tts eleven_v4 Bill (old Grokkert),38 credits,G05 take 3
+2026-09-29T22:58:27,elevenlabs,tts eleven_v4 Brian (the Voice),6 credits,V06 take 1
+2026-09-29T22:58:28,elevenlabs,tts eleven_v4 Brian (the Voice),6 credits,V06 take 2
+2026-09-29T22:58:29,elevenlabs,tts eleven_v4 Brian (the Voice),6 credits,V06 take 3
+2026-09-29T22:58:31,elevenlabs,tts eleven_v4 Brian (the Voice),51 credits,V07 take 1
+2026-09-29T22:58:32,elevenlabs,tts eleven_v4 Brian (the Voice),51 credits,V07 take 2
+2026-09-29T22:58:34,elevenlabs,tts eleven_v4 Brian (the Voice),51 credits,V07 take 3
+2026-09-29T22:58:35,elevenlabs,tts eleven_v4 Bill (old Grokkert),45 credits,G06 take 1
+2026-09-29T22:58:37,elevenlabs,tts eleven_v4 Bill (old Grokkert),45 credits,G06 take 2
+2026-09-29T22:58:38,elevenlabs,tts eleven_v4 Bill (old Grokkert),45 credits,G06 take 3
+2026-09-29T22:58:39,elevenlabs,tts eleven_v4 Brian (the Voice),36 credits,V08 take 1
+2026-09-29T22:58:40,elevenlabs,tts eleven_v4 Brian (the Voice),36 credits,V08 take 2
+2026-09-29T22:58:42,elevenlabs,tts eleven_v4 Brian (the Voice),36 credits,V08 take 3
+2026-09-29T22:58:43,elevenlabs,tts eleven_v4 Bill (old Grokkert),22 credits,G07 take 1
+2026-09-29T22:58:44,elevenlabs,tts eleven_v4 Bill (old Grokkert),22 credits,G07 take 2
+2026-09-29T22:58:46,elevenlabs,tts eleven_v4 Bill (old Grokkert),22 credits,G07 take 3
+2026-09-29T22:58:47,elevenlabs,tts eleven_v4 Brian (the Voice),6 credits,V09 take 1
+2026-09-29T22:58:48,elevenlabs,tts eleven_v4 Brian (the Voice),6 credits,V09 take 2
+2026-09-29T22:58:48,elevenlabs,tts eleven_v4 Brian (the Voice),6 credits,V09 take 3
+2026-09-29T22:58:53,elevenlabs,tts eleven_v4 Brian (the Voice),160 credits,V10 take 1
+2026-09-29T22:58:57,elevenlabs,tts eleven_v4 Brian (the Voice),160 credits,V10 take 2
+2026-09-29T22:59:01,elevenlabs,tts eleven_v4 Brian (the Voice),160 credits,V10 take 3
+2026-09-29T22:59:02,elevenlabs,tts eleven_v4 Bill (old Grokkert),62 credits,G08 take 1
+2026-09-29T22:59:04,elevenlabs,tts eleven_v4 Bill (old Grokkert),62 credits,G08 take 2
+2026-09-29T22:59:06,elevenlabs,tts eleven_v4 Bill (old Grokkert),62 credits,G08 take 3

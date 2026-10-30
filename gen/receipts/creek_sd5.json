@@ -1,0 +1,22 @@
+{
+ "status": "IN_QUEUE",
+ "request_id": "01a0e9d9-6aff-79a0-b86a-cfdb8334c1c7",
+ "response_url": "https://queue.fal.run/bytedance/seedream/requests/01a0e9d9-6aff-79a0-b86a-cfdb8334c1c7",
+ "status_url": "https://queue.fal.run/bytedance/seedream/requests/01a0e9d9-6aff-79a0-b86a-cfdb8334c1c7/status",
+ "cancel_url": "https://queue.fal.run/bytedance/seedream/requests/01a0e9d9-6aff-79a0-b86a-cfdb8334c1c7/cancel",
+ "logs": null,
+ "metrics": {},
+ "queue_position": 0,
+ "user_queue_position": 0,
+ "user_queued_count": 1,
+ "endpoint": "bytedance/seedream/v5/pro/text-to-image",
+ "input": {
+  "prompt": "A hand-painted Japanese watercolor and sumi ink painting on handmade washi paper. A quiet creek bank seen at ground level: pale indigo water painted with a few horizontal brushed strokes that leave white paper as glare; a misty far bank in pale grey ink washed wet-in-wet; a few dark ink reeds on the right; a pale ochre sandy near bank that fades out to bare paper at the bottom; a few small grey pebbles. The upper half is empty unpainted paper. Transparent washes, visible pigment granulation, darker dried edges, soft nijimi bleeding into the paper fibers, loose confident sumi-e brush lines, lots of empty space, in the manner of sumi-e and nihonga. The lower-left third of the image is open sandy ground with nothing painted on it. No text, no letters, no signature, no seal stamp, no people, no animals, no frame or border.",
+  "image_size": {
+   "width": 2560,
+   "height": 1440
+  },
+  "num_images": 1,
+  "output_format": "png"
+ }
+}

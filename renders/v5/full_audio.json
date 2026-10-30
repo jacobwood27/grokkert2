@@ -1,0 +1,3709 @@
+{
+ "dur": 356.3,
+ "lufs": -16.0,
+ "sfx_ref_lufs": -20.0,
+ "voice": [
+  {
+   "file": "gen/voices/lines/N01_t1.wav",
+   "t": 3.971
+  },
+  {
+   "file": "gen/voices/lines/N02_t1.wav",
+   "t": 13.114
+  },
+  {
+   "file": "gen/voices/lines/N03_t1.wav",
+   "t": 19.301
+  },
+  {
+   "file": "gen/voices/lines/N04_t1.wav",
+   "t": 26.177
+  },
+  {
+   "file": "gen/voices/lines/N05_t1.wav",
+   "t": 32.259
+  },
+  {
+   "file": "gen/voices/lines/N06a_t1.wav",
+   "t": 38.437
+  },
+  {
+   "file": "gen/voices/lines/N06b_t1.wav",
+   "t": 41.663
+  },
+  {
+   "file": "gen/voices/lines/N06c_t1.wav",
+   "t": 44.978
+  },
+  {
+   "file": "gen/voices/lines/N06d_t1.wav",
+   "t": 48.363
+  },
+  {
+   "file": "gen/voices/lines/N07_t1.wav",
+   "t": 53.616
+  },
+  {
+   "file": "gen/voices/lines/N08_t1.wav",
+   "t": 60.252
+  },
+  {
+   "file": "gen/voices/lines/G01_t2.wav",
+   "t": 66.382
+  },
+  {
+   "file": "gen/voices/lines/N09_t1.wav",
+   "t": 72.598
+  },
+  {
+   "file": "gen/voices/lines/N10_t1.wav",
+   "t": 75.163
+  },
+  {
+   "file": "gen/voices/lines/N11_t1.wav",
+   "t": 81.646
+  },
+  {
+   "file": "gen/voices/lines/N12_t1.wav",
+   "t": 89.476
+  },
+  {
+   "file": "gen/voices/lines/P01_t1.wav",
+   "t": 103.261
+  },
+  {
+   "file": "gen/voices/lines/N13_t1.wav",
+   "t": 108.448
+  },
+  {
+   "file": "gen/voices/lines/N14_t1.wav",
+   "t": 113.37
+  },
+  {
+   "file": "gen/voices/lines/N15_t1.wav",
+   "t": 122.167
+  },
+  {
+   "file": "gen/voices/lines/B01_t1.wav",
+   "t": 129.691
+  },
+  {
+   "file": "gen/voices/lines/N16_t1.wav",
+   "t": 133.147
+  },
+  {
+   "file": "gen/voices/lines/N17_t1.wav",
+   "t": 136.101
+  },
+  {
+   "file": "gen/voices/lines/N18_t1.wav",
+   "t": 140.812
+  },
+  {
+   "file": "gen/voices/lines/N19_t1.wav",
+   "t": 148.255
+  },
+  {
+   "file": "gen/voices/lines/B02_t1.wav",
+   "t": 154.179
+  },
+  {
+   "file": "gen/voices/lines/N20_t1.wav",
+   "t": 160.593
+  },
+  {
+   "file": "gen/voices/lines/M01_t1.wav",
+   "t": 166.407
+  },
+  {
+   "file": "gen/voices/lines/M02_t1.wav",
+   "t": 175.578
+  },
+  {
+   "file": "gen/voices/lines/N21_t1.wav",
+   "t": 185.397
+  },
+  {
+   "file": "gen/voices/lines/N22_t1.wav",
+   "t": 188.644
+  },
+  {
+   "file": "gen/voices/lines/N23_t1.wav",
+   "t": 196.596
+  },
+  {
+   "file": "gen/voices/lines/N24_t1.wav",
+   "t": 203.549
+  },
+  {
+   "file": "gen/voices/lines/G02_t1.wav",
+   "t": 207.533
+  },
+  {
+   "file": "gen/voices/lines/N25_t1.wav",
+   "t": 210.456
+  },
+  {
+   "file": "gen/voices/lines/N26_t1.wav",
+   "t": 237.071
+  },
+  {
+   "file": "gen/voices/lines/V01_t1.wav",
+   "t": 245.143
+  },
+  {
+   "file": "gen/voices/lines/V02_t1.wav",
+   "t": 252.077
+  },
+  {
+   "file": "gen/voices/lines/G03_t3.wav",
+   "t": 260.795
+  },
+  {
+   "file": "gen/voices/lines/V03_t2.wav",
+   "t": 263.187
+  },
+  {
+   "file": "gen/voices/lines/V04_t2.wav",
+   "t": 270.711
+  },
+  {
+   "file": "gen/voices/lines/G04_t2.wav",
+   "t": 275.111
+  },
+  {
+   "file": "gen/voices/lines/V05_t3.wav",
+   "t": 284.42
+  },
+  {
+   "file": "gen/voices/lines/G05_t3.wav",
+   "t": 287.016
+  },
+  {
+   "file": "gen/voices/lines/V06_t1.wav",
+   "t": 292.111
+  },
+  {
+   "file": "gen/voices/lines/V07_t1.wav",
+   "t": 297.349
+  },
+  {
+   "file": "gen/voices/lines/G06_t1.wav",
+   "t": 301.631
+  },
+  {
+   "file": "gen/voices/lines/V08_t1.wav",
+   "t": 305.029
+  },
+  {
+   "file": "gen/voices/lines/G07_t1.wav",
+   "t": 308.529
+  },
+  {
+   "file": "gen/voices/lines/V09_t1.wav",
+   "t": 311.149
+  },
+  {
+   "file": "gen/voices/lines/V10_t1.wav",
+   "t": 313.577
+  },
+  {
+   "file": "gen/voices/lines/G08_t1.wav",
+   "t": 328.222
+  }
+ ],
+ "beds": [
+  {
+   "file": "gen/sfx/amb_rain_light.wav",
+   "t0": 215.8,
+   "t1": 229.4,
+   "db": 16,
+   "fade_in": 0.5,
+   "fade_out": 1.2,
+   "env": [
+    [
+     214.3,
+     -40.0
+    ],
+    [
+     214.4,
+     -40.0
+    ],
+    [
+     214.5,
+     -40.0
+    ],
+    [
+     214.6,
+     -40.0
+    ],
+    [
+     214.7,
+     -40.0
+    ],
+    [
+     214.8,
+     -40.0
+    ],
+    [
+     214.9,
+     -40.0
+    ],
+    [
+     215.0,
+     -40.0
+    ],
+    [
+     215.1,
+     -40.0
+    ],
+    [
+     215.2,
+     -40.0
+    ],
+    [
+     215.3,
+     -40.0
+    ],
+    [
+     215.4,
+     -40.0
+    ],
+    [
+     215.5,
+     -40.0
+    ],
+    [
+     215.6,
+     -40.0
+    ],
+    [
+     215.7,
+     -40.0
+    ],
+    [
+     215.8,
+     -40.0
+    ],
+    [
+     215.9,
+     -40.0
+    ],
+    [
+     216.0,
+     -40.0
+    ],
+    [
+     216.1,
+     -40.0
+    ],
+    [
+     216.2,
+     -40.0
+    ],
+    [
+     216.3,
+     -40.0
+    ],
+    [
+     216.4,
+     -40.0
+    ],
+    [
+     216.5,
+     -40.0
+    ],
+    [
+     216.6,
+     -40.0
+    ],
+    [
+     216.7,
+     -40.0
+    ],
+    [
+     216.8,
+     -40.0
+    ],
+    [
+     216.9,
+     -40.0
+    ],
+    [
+     217.0,
+     -40.0
+    ],
+    [
+     217.1,
+     -40.0
+    ],
+    [
+     217.2,
+     -40.0
+    ],
+    [
+     217.3,
+     -40.0
+    ],
+    [
+     217.4,
+     -40.0
+    ],
+    [
+     217.5,
+     -40.0
+    ],
+    [
+     217.6,
+     -40.0
+    ],
+    [
+     217.7,
+     -37.2
+    ],
+    [
+     217.8,
+     -37.2
+    ],
+    [
+     217.9,
+     -37.2
+    ],
+    [
+     218.0,
+     -37.2
+    ],
+    [
+     218.1,
+     -37.2
+    ],
+    [
+     218.2,
+     -37.2
+    ],
+    [
+     218.3,
+     -40.0
+    ],
+    [
+     218.4,
+     -37.2
+    ],
+    [
+     218.5,
+     -37.2
+    ],
+    [
+     218.6,
+     -37.2
+    ],
+    [
+     218.7,
+     -34.9
+    ],
+    [
+     218.8,
+     -32.9
+    ],
+    [
+     218.9,
+     -32.9
+    ],
+    [
+     219.0,
+     -29.6
+    ],
+    [
+     219.1,
+     -28.2
+    ],
+    [
+     219.2,
+     -27.0
+    ],
+    [
+     219.3,
+     -24.8
+    ],
+    [
+     219.4,
+     -24.8
+    ],
+    [
+     219.5,
+     -22.8
+    ],
+    [
+     219.6,
+     -22.0
+    ],
+    [
+     219.7,
+     -20.4
+    ],
+    [
+     219.8,
+     -18.3
+    ],
+    [
+     219.9,
+     -17.7
+    ],
+    [
+     220.0,
+     -18.3
+    ],
+    [
+     220.1,
+     -15.9
+    ],
+    [
+     220.2,
+     -15.9
+    ],
+    [
+     220.3,
+     -15.4
+    ],
+    [
+     220.4,
+     -13.9
+    ],
+    [
+     220.5,
+     -12.2
+    ],
+    [
+     220.6,
+     -11.8
+    ],
+    [
+     220.7,
+     -10.6
+    ],
+    [
+     220.8,
+     -9.9
+    ],
+    [
+     220.9,
+     -9.2
+    ],
+    [
+     221.0,
+     -8.5
+    ],
+    [
+     221.1,
+     -7.9
+    ],
+    [
+     221.2,
+     -6.5
+    ],
+    [
+     221.3,
+     -5.2
+    ],
+    [
+     221.4,
+     -3.7
+    ],
+    [
+     221.5,
+     -3.3
+    ],
+    [
+     221.6,
+     -1.8
+    ],
+    [
+     221.7,
+     -0.9
+    ],
+    [
+     221.8,
+     -0.2
+    ],
+    [
+     221.9,
+     0.0
+    ],
+    [
+     222.0,
+     0.0
+    ],
+    [
+     222.1,
+     0.0
+    ],
+    [
+     222.2,
+     0.0
+    ],
+    [
+     222.3,
+     0.0
+    ],
+    [
+     222.4,
+     0.0
+    ],
+    [
+     222.5,
+     0.0
+    ],
+    [
+     222.6,
+     0.0
+    ],
+    [
+     222.7,
+     0.0
+    ],
+    [
+     222.8,
+     0.0
+    ],
+    [
+     222.9,
+     0.0
+    ],
+    [
+     223.0,
+     0.0
+    ],
+    [
+     223.1,
+     0.0
+    ],
+    [
+     223.2,
+     0.0
+    ],
+    [
+     223.3,
+     0.0
+    ],
+    [
+     223.4,
+     0.0
+    ],
+    [
+     223.5,
+     0.0
+    ],
+    [
+     223.6,
+     0.0
+    ],
+    [
+     223.7,
+     0.0
+    ],
+    [
+     223.8,
+     0.0
+    ],
+    [
+     223.9,
+     0.0
+    ],
+    [
+     224.0,
+     0.0
+    ],
+    [
+     224.1,
+     0.0
+    ],
+    [
+     224.2,
+     0.0
+    ],
+    [
+     224.3,
+     0.0
+    ],
+    [
+     224.4,
+     0.0
+    ],
+    [
+     224.5,
+     0.0
+    ],
+    [
+     224.6,
+     0.0
+    ],
+    [
+     224.7,
+     0.0
+    ],
+    [
+     224.8,
+     0.0
+    ],
+    [
+     224.9,
+     0.0
+    ],
+    [
+     225.0,
+     0.0
+    ],
+    [
+     225.1,
+     0.0
+    ],
+    [
+     225.2,
+     0.0
+    ],
+    [
+     225.3,
+     0.0
+    ],
+    [
+     225.4,
+     0.0
+    ],
+    [
+     225.5,
+     0.0
+    ],
+    [
+     225.6,
+     0.0
+    ],
+    [
+     225.7,
+     0.0
+    ],
+    [
+     225.8,
+     0.0
+    ],
+    [
+     225.9,
+     0.0
+    ],
+    [
+     226.0,
+     0.0
+    ],
+    [
+     226.1,
+     0.0
+    ],
+    [
+     226.2,
+     0.0
+    ],
+    [
+     226.3,
+     0.0
+    ],
+    [
+     226.4,
+     0.0
+    ],
+    [
+     226.5,
+     0.0
+    ],
+    [
+     226.6,
+     0.0
+    ],
+    [
+     226.7,
+     0.0
+    ],
+    [
+     226.8,
+     0.0
+    ],
+    [
+     226.9,
+     0.0
+    ],
+    [
+     227.0,
+     0.0
+    ],
+    [
+     227.1,
+     0.0
+    ],
+    [
+     227.2,
+     0.0
+    ],
+    [
+     227.3,
+     0.0
+    ],
+    [
+     227.4,
+     0.0
+    ],
+    [
+     227.5,
+     0.0
+    ],
+    [
+     227.6,
+     0.0
+    ],
+    [
+     227.7,
+     0.0
+    ],
+    [
+     227.8,
+     0.0
+    ],
+    [
+     227.9,
+     0.0
+    ],
+    [
+     228.0,
+     0.0
+    ],
+    [
+     228.1,
+     0.0
+    ],
+    [
+     228.2,
+     0.0
+    ],
+    [
+     228.3,
+     0.0
+    ],
+    [
+     228.4,
+     0.0
+    ],
+    [
+     228.5,
+     -3.7
+    ],
+    [
+     228.6,
+     -8.5
+    ],
+    [
+     228.7,
+     -14.9
+    ],
+    [
+     228.8,
+     -24.8
+    ],
+    [
+     228.9,
+     -37.2
+    ],
+    [
+     229.0,
+     -40.0
+    ],
+    [
+     229.1,
+     -40.0
+    ],
+    [
+     229.2,
+     -40.0
+    ],
+    [
+     229.3,
+     -40.0
+    ],
+    [
+     229.4,
+     -40.0
+    ],
+    [
+     229.5,
+     -40.0
+    ],
+    [
+     229.6,
+     -40.0
+    ],
+    [
+     229.7,
+     -40.0
+    ]
+   ]
+  },
+  {
+   "file": "gen/sfx/amb_rain_heavy.wav",
+   "t0": 218.8,
+   "t1": 229.4,
+   "db": 12,
+   "fade_in": 0.5,
+   "fade_out": 1.2,
+   "env": [
+    [
+     214.3,
+     -40.0
+    ],
+    [
+     214.4,
+     -40.0
+    ],
+    [
+     214.5,
+     -40.0
+    ],
+    [
+     214.6,
+     -40.0
+    ],
+    [
+     214.7,
+     -40.0
+    ],
+    [
+     214.8,
+     -40.0
+    ],
+    [
+     214.9,
+     -40.0
+    ],
+    [
+     215.0,
+     -40.0
+    ],
+    [
+     215.1,
+     -40.0
+    ],
+    [
+     215.2,
+     -40.0
+    ],
+    [
+     215.3,
+     -40.0
+    ],
+    [
+     215.4,
+     -40.0
+    ],
+    [
+     215.5,
+     -40.0
+    ],
+    [
+     215.6,
+     -40.0
+    ],
+    [
+     215.7,
+     -40.0
+    ],
+    [
+     215.8,
+     -40.0
+    ],
+    [
+     215.9,
+     -40.0
+    ],
+    [
+     216.0,
+     -40.0
+    ],
+    [
+     216.1,
+     -40.0
+    ],
+    [
+     216.2,
+     -40.0
+    ],
+    [
+     216.3,
+     -40.0
+    ],
+    [
+     216.4,
+     -40.0
+    ],
+    [
+     216.5,
+     -40.0
+    ],
+    [
+     216.6,
+     -40.0
+    ],
+    [
+     216.7,
+     -40.0
+    ],
+    [
+     216.8,
+     -40.0
+    ],
+    [
+     216.9,
+     -40.0
+    ],
+    [
+     217.0,
+     -40.0
+    ],
+    [
+     217.1,
+     -40.0
+    ],
+    [
+     217.2,
+     -40.0
+    ],
+    [
+     217.3,
+     -40.0
+    ],
+    [
+     217.4,
+     -40.0
+    ],
+    [
+     217.5,
+     -40.0
+    ],
+    [
+     217.6,
+     -40.0
+    ],
+    [
+     217.7,
+     -40.0
+    ],
+    [
+     217.8,
+     -40.0
+    ],
+    [
+     217.9,
+     -40.0
+    ],
+    [
+     218.0,
+     -40.0
+    ],
+    [
+     218.1,
+     -40.0
+    ],
+    [
+     218.2,
+     -40.0
+    ],
+    [
+     218.3,
+     -40.0
+    ],
+    [
+     218.4,
+     -40.0
+    ],
+    [
+     218.5,
+     -40.0
+    ],
+    [
+     218.6,
+     -40.0
+    ],
+    [
+     218.7,
+     -40.0
+    ],
+    [
+     218.8,
+     -40.0
+    ],
+    [
+     218.9,
+     -40.0
+    ],
+    [
+     219.0,
+     -40.0
+    ],
+    [
+     219.1,
+     -40.0
+    ],
+    [
+     219.2,
+     -40.0
+    ],
+    [
+     219.3,
+     -40.0
+    ],
+    [
+     219.4,
+     -40.0
+    ],
+    [
+     219.5,
+     -40.0
+    ],
+    [
+     219.6,
+     -40.0
+    ],
+    [
+     219.7,
+     -40.0
+    ],
+    [
+     219.8,
+     -40.0
+    ],
+    [
+     219.9,
+     -40.0
+    ],
+    [
+     220.0,
+     -40.0
+    ],
+    [
+     220.1,
+     -40.0
+    ],
+    [
+     220.2,
+     -40.0
+    ],
+    [
+     220.3,
+     -40.0
+    ],
+    [
+     220.4,
+     -40.0
+    ],
+    [
+     220.5,
+     -40.0
+    ],
+    [
+     220.6,
+     -40.0
+    ],
+    [
+     220.7,
+     -39.0
+    ],
+    [
+     220.8,
+     -38.1
+    ],
+    [
+     220.9,
+     -37.2
+    ],
+    [
+     221.0,
+     -36.3
+    ],
+    [
+     221.1,
+     -35.5
+    ],
+    [
+     221.2,
+     -33.6
+    ],
+    [
+     221.3,
+     -31.9
+    ],
+    [
+     221.4,
+     -30.1
+    ],
+    [
+     221.5,
+     -29.5
+    ],
+    [
+     221.6,
+     -27.6
+    ],
+    [
+     221.7,
+     -26.4
+    ],
+    [
+     221.8,
+     -25.4
+    ],
+    [
+     221.9,
+     -24.6
+    ],
+    [
+     222.0,
+     -22.7
+    ],
+    [
+     222.1,
+     -21.8
+    ],
+    [
+     222.2,
+     -20.2
+    ],
+    [
+     222.3,
+     -18.7
+    ],
+    [
+     222.4,
+     -17.1
+    ],
+    [
+     222.5,
+     -15.8
+    ],
+    [
+     222.6,
+     -13.9
+    ],
+    [
+     222.7,
+     -13.1
+    ],
+    [
+     222.8,
+     -11.6
+    ],
+    [
+     222.9,
+     -10.6
+    ],
+    [
+     223.0,
+     -9.6
+    ],
+    [
+     223.1,
+     -8.5
+    ],
+    [
+     223.2,
+     -6.5
+    ],
+    [
+     223.3,
+     -5.4
+    ],
+    [
+     223.4,
+     -3.2
+    ],
+    [
+     223.5,
+     -1.5
+    ],
+    [
+     223.6,
+     -0.6
+    ],
+    [
+     223.7,
+     0.0
+    ],
+    [
+     223.8,
+     0.0
+    ],
+    [
+     223.9,
+     0.0
+    ],
+    [
+     224.0,
+     0.0
+    ],
+    [
+     224.1,
+     0.0
+    ],
+    [
+     224.2,
+     0.0
+    ],
+    [
+     224.3,
+     0.0
+    ],
+    [
+     224.4,
+     0.0
+    ],
+    [
+     224.5,
+     0.0
+    ],
+    [
+     224.6,
+     0.0
+    ],
+    [
+     224.7,
+     0.0
+    ],
+    [
+     224.8,
+     0.0
+    ],
+    [
+     224.9,
+     0.0
+    ],
+    [
+     225.0,
+     0.0
+    ],
+    [
+     225.1,
+     0.0
+    ],
+    [
+     225.2,
+     0.0
+    ],
+    [
+     225.3,
+     0.0
+    ],
+    [
+     225.4,
+     0.0
+    ],
+    [
+     225.5,
+     0.0
+    ],
+    [
+     225.6,
+     0.0
+    ],
+    [
+     225.7,
+     0.0
+    ],
+    [
+     225.8,
+     0.0
+    ],
+    [
+     225.9,
+     0.0
+    ],
+    [
+     226.0,
+     0.0
+    ],
+    [
+     226.1,
+     0.0
+    ],
+    [
+     226.2,
+     0.0
+    ],
+    [
+     226.3,
+     0.0
+    ],
+    [
+     226.4,
+     0.0
+    ],
+    [
+     226.5,
+     0.0
+    ],
+    [
+     226.6,
+     0.0
+    ],
+    [
+     226.7,
+     0.0
+    ],
+    [
+     226.8,
+     0.0
+    ],
+    [
+     226.9,
+     0.0
+    ],
+    [
+     227.0,
+     0.0
+    ],
+    [
+     227.1,
+     0.0
+    ],
+    [
+     227.2,
+     0.0
+    ],
+    [
+     227.3,
+     -0.3
+    ],
+    [
+     227.4,
+     -1.6
+    ],
+    [
+     227.5,
+     -2.9
+    ],
+    [
+     227.6,
+     -4.2
+    ],
+    [
+     227.7,
+     -5.4
+    ],
+    [
+     227.8,
+     -6.9
+    ],
+    [
+     227.9,
+     -8.9
+    ],
+    [
+     228.0,
+     -10.9
+    ],
+    [
+     228.1,
+     -13.8
+    ],
+    [
+     228.2,
+     -17.5
+    ],
+    [
+     228.3,
+     -20.5
+    ],
+    [
+     228.4,
+     -24.6
+    ],
+    [
+     228.5,
+     -30.1
+    ],
+    [
+     228.6,
+     -36.3
+    ],
+    [
+     228.7,
+     -40.0
+    ],
+    [
+     228.8,
+     -40.0
+    ],
+    [
+     228.9,
+     -40.0
+    ],
+    [
+     229.0,
+     -40.0
+    ],
+    [
+     229.1,
+     -40.0
+    ],
+    [
+     229.2,
+     -40.0
+    ],
+    [
+     229.3,
+     -40.0
+    ],
+    [
+     229.4,
+     -40.0
+    ],
+    [
+     229.5,
+     -40.0
+    ],
+    [
+     229.6,
+     -40.0
+    ],
+    [
+     229.7,
+     -40.0
+    ]
+   ]
+  },
+  {
+   "file": "gen/sfx/amb_drip.wav",
+   "t0": 228.2,
+   "t1": 232.4,
+   "db": -8,
+   "fade_in": 1.0,
+   "fade_out": 2.0
+  }
+ ],
+ "sfx": [
+  {
+   "file": "gen/sfx/sfx_brush_stroke.wav",
+   "t": 0.12,
+   "db": -7,
+   "why": "the wide brush wets the paper"
+  },
+  {
+   "file": "gen/sfx/sfx_brush_stroke.wav",
+   "t": 0.45,
+   "db": -10,
+   "why": "second pass"
+  },
+  {
+   "file": "gen/sfx/sfx_brush_stroke.wav",
+   "t": 0.8,
+   "db": -9,
+   "why": "color laid into the wet sky"
+  },
+  {
+   "file": "gen/sfx/sfx_brush_circle.wav",
+   "t": 2.32,
+   "db": -7,
+   "why": "the sun, one circling stroke"
+  },
+  {
+   "file": "gen/sfx/sfx_brush_stroke.wav",
+   "t": 2.55,
+   "db": -10,
+   "why": "far mountains"
+  },
+  {
+   "file": "gen/sfx/sfx_brush_stroke.wav",
+   "t": 3.55,
+   "db": -9,
+   "why": "near mountains"
+  },
+  {
+   "file": "gen/sfx/sfx_brush_stroke.wav",
+   "t": 4.45,
+   "db": -4,
+   "why": "the tree: one bold stroke up from the ground"
+  },
+  {
+   "file": "gen/sfx/sfx_brush_stroke.wav",
+   "t": 5.45,
+   "db": -10,
+   "why": "the lake"
+  },
+  {
+   "file": "gen/sfx/sfx_brush_stroke.wav",
+   "t": 5.8,
+   "db": -11,
+   "why": "the bank"
+  },
+  {
+   "file": "gen/sfx/sfx_brush_stroke.wav",
+   "t": 6.6,
+   "db": -8,
+   "why": "she is painted"
+  },
+  {
+   "file": "gen/sfx/sfx_brush_stroke.wav",
+   "t": 8.05,
+   "db": -8,
+   "why": "he is painted"
+  },
+  {
+   "file": "gen/sfx/sfx_stone_knock.wav",
+   "t": 14.154,
+   "db": -17,
+   "why": "she scoots up beside him"
+  },
+  {
+   "file": "gen/sfx/sfx_stone_knock.wav",
+   "t": 14.634,
+   "db": -10,
+   "why": "she bumps him"
+  },
+  {
+   "file": "gen/sfx/sfx_stone_knock.wav",
+   "t": 15.154,
+   "db": -11,
+   "why": "and again"
+  },
+  {
+   "file": "gen/sfx/sfx_stone_knock.wav",
+   "t": 16.354,
+   "db": -13,
+   "why": "he hops back to her"
+  },
+  {
+   "file": "gen/sfx/sfx_brush_stroke.wav",
+   "t": 16.164,
+   "db": -7,
+   "why": "the branch shoots out over them"
+  },
+  {
+   "file": "gen/sfx/sfx_gust.wav",
+   "t": 18.9,
+   "db": -6,
+   "why": "the petals fly past (the years)"
+  },
+  {
+   "file": "gen/sfx/sfx_drop_paper.wav",
+   "t": 20.851,
+   "db": -6,
+   "why": "a drop of water lands"
+  },
+  {
+   "file": "gen/sfx/sfx_brush_stroke.wav",
+   "t": 26.3,
+   "db": -9,
+   "why": "the title, word 1"
+  },
+  {
+   "file": "gen/sfx/sfx_brush_stroke.wav",
+   "t": 26.793,
+   "db": -10,
+   "why": "the title, word 2"
+  },
+  {
+   "file": "gen/sfx/sfx_brush_stroke.wav",
+   "t": 27.727,
+   "db": -11,
+   "why": "the title, word 3"
+  },
+  {
+   "file": "gen/sfx/sfx_brush_stroke.wav",
+   "t": 30.65,
+   "db": -10,
+   "why": "the meadow spreads out from him"
+  },
+  {
+   "file": "gen/sfx/sfx_brush_stroke.wav",
+   "t": 31.5,
+   "db": -6,
+   "why": "the tree, one stroke"
+  },
+  {
+   "file": "gen/sfx/sfx_brush_stroke.wav",
+   "t": 32.7,
+   "db": -11,
+   "why": "the hills"
+  },
+  {
+   "file": "gen/sfx/sfx_brush_stroke.wav",
+   "t": 33.7,
+   "db": -9,
+   "why": "the sky"
+  },
+  {
+   "file": "gen/sfx/sfx_stone_knock.wav",
+   "t": 33.409,
+   "db": -13,
+   "why": "a little hop: special"
+  },
+  {
+   "file": "gen/sfx/sfx_stone_settle.wav",
+   "t": 36.879,
+   "db": -2,
+   "why": "the thump"
+  },
+  {
+   "file": "gen/sfx/sfx_stone_knock.wav",
+   "t": 38.777,
+   "db": -6,
+   "why": "the chestnut bonks him"
+  },
+  {
+   "file": "gen/sfx/sfx_stone_knock.wav",
+   "t": 39.297,
+   "db": -14,
+   "why": "it bounces"
+  },
+  {
+   "file": "gen/sfx/sfx_stone_knock.wav",
+   "t": 39.627,
+   "db": -18,
+   "why": "and rolls"
+  },
+  {
+   "file": "gen/sfx/sfx_stone_knock.wav",
+   "t": 45.878,
+   "db": -9,
+   "why": "he lands from the tumble"
+  },
+  {
+   "file": "gen/sfx/sfx_stone_knock.wav",
+   "t": 54.816,
+   "db": -14,
+   "why": "his parents hop in"
+  },
+  {
+   "file": "gen/sfx/sfx_stone_knock.wav",
+   "t": 55.266,
+   "db": -14,
+   "why": "hop"
+  },
+  {
+   "file": "gen/sfx/sfx_stone_knock.wav",
+   "t": 60.5,
+   "db": -16,
+   "why": "a hop along the path"
+  },
+  {
+   "file": "gen/sfx/sfx_stone_knock.wav",
+   "t": 60.95,
+   "db": -16,
+   "why": "a hop along the path"
+  },
+  {
+   "file": "gen/sfx/sfx_stone_knock.wav",
+   "t": 61.4,
+   "db": -16,
+   "why": "a hop along the path"
+  },
+  {
+   "file": "gen/sfx/sfx_stone_knock.wav",
+   "t": 61.8,
+   "db": -16,
+   "why": "a hop along the path"
+  },
+  {
+   "file": "gen/sfx/sfx_gold_flow.wav",
+   "t": 62.192,
+   "db": -14,
+   "why": "the gold ribbon"
+  },
+  {
+   "file": "gen/sfx/sfx_stone_knock.wav",
+   "t": 75.25,
+   "db": -16,
+   "why": "a hop"
+  },
+  {
+   "file": "gen/sfx/sfx_stone_knock.wav",
+   "t": 75.75,
+   "db": -16,
+   "why": "a hop"
+  },
+  {
+   "file": "gen/sfx/sfx_stone_knock.wav",
+   "t": 76.25,
+   "db": -16,
+   "why": "a hop"
+  },
+  {
+   "file": "gen/sfx/sfx_stone_knock.wav",
+   "t": 76.75,
+   "db": -16,
+   "why": "a hop"
+  },
+  {
+   "file": "gen/sfx/sfx_stone_knock.wav",
+   "t": 83.416,
+   "db": -17,
+   "why": "he bounds along the path"
+  },
+  {
+   "file": "gen/sfx/sfx_stone_knock.wav",
+   "t": 83.916,
+   "db": -17,
+   "why": "he bounds along the path"
+  },
+  {
+   "file": "gen/sfx/sfx_stone_knock.wav",
+   "t": 84.416,
+   "db": -17,
+   "why": "he bounds along the path"
+  },
+  {
+   "file": "gen/sfx/sfx_stone_knock.wav",
+   "t": 84.916,
+   "db": -17,
+   "why": "he bounds along the path"
+  },
+  {
+   "file": "gen/sfx/sfx_stone_knock.wav",
+   "t": 85.416,
+   "db": -17,
+   "why": "he bounds along the path"
+  },
+  {
+   "file": "gen/sfx/sfx_brush_stroke.wav",
+   "t": 88.4,
+   "db": -12,
+   "why": "a season painted on the page"
+  },
+  {
+   "file": "gen/sfx/sfx_brush_stroke.wav",
+   "t": 90.8,
+   "db": -12,
+   "why": "a season painted on the page"
+  },
+  {
+   "file": "gen/sfx/sfx_brush_stroke.wav",
+   "t": 94.1,
+   "db": -12,
+   "why": "a season painted on the page"
+  },
+  {
+   "file": "gen/sfx/sfx_brush_stroke.wav",
+   "t": 97.1,
+   "db": -12,
+   "why": "a season painted on the page"
+  },
+  {
+   "file": "gen/sfx/sfx_stone_knock.wav",
+   "t": 88.25,
+   "db": -16,
+   "why": "spring: a hop to the tree"
+  },
+  {
+   "file": "gen/sfx/sfx_stone_knock.wav",
+   "t": 88.7,
+   "db": -16,
+   "why": "spring: a hop to the tree"
+  },
+  {
+   "file": "gen/sfx/sfx_stone_knock.wav",
+   "t": 88.92,
+   "db": -14,
+   "why": "he jumps"
+  },
+  {
+   "file": "gen/sfx/sfx_gust.wav",
+   "t": 89.23,
+   "db": -19,
+   "why": "the blossom shaken loose"
+  },
+  {
+   "file": "gen/sfx/sfx_paper_flutter.wav",
+   "t": 89.26,
+   "db": -17,
+   "why": "the kite tumbles onto his head"
+  },
+  {
+   "file": "gen/sfx/sfx_stone_knock.wav",
+   "t": 89.55,
+   "db": -13,
+   "why": "he lands"
+  },
+  {
+   "file": "gen/sfx/sfx_stone_knock.wav",
+   "t": 90.0,
+   "db": -18,
+   "why": "a hop over to the child"
+  },
+  {
+   "file": "gen/sfx/sfx_stone_knock.wav",
+   "t": 90.33,
+   "db": -22,
+   "why": "the child hops for joy"
+  },
+  {
+   "file": "gen/sfx/sfx_stone_knock.wav",
+   "t": 90.73,
+   "db": -22,
+   "why": "the child hops for joy"
+  },
+  {
+   "file": "gen/sfx/sfx_stone_knock.wav",
+   "t": 91.9,
+   "db": -14,
+   "why": "the old rock lands on his crown"
+  },
+  {
+   "file": "gen/sfx/sfx_splash_small.wav",
+   "t": 91.92,
+   "db": -18,
+   "why": "the stream laps round him"
+  },
+  {
+   "file": "gen/sfx/sfx_stone_knock.wav",
+   "t": 92.9,
+   "db": -16,
+   "why": "and on the far bank"
+  },
+  {
+   "file": "gen/sfx/sfx_stone_knock.wav",
+   "t": 95.6,
+   "db": -12,
+   "why": "autumn: he pushes the cosmos up"
+  },
+  {
+   "file": "gen/sfx/sfx_cloth.wav",
+   "t": 97.55,
+   "db": -16,
+   "why": "winter: a push through the snow"
+  },
+  {
+   "file": "gen/sfx/sfx_cloth.wav",
+   "t": 98.25,
+   "db": -16,
+   "why": "winter: a push through the snow"
+  },
+  {
+   "file": "gen/sfx/sfx_cloth.wav",
+   "t": 98.95,
+   "db": -16,
+   "why": "winter: a push through the snow"
+  },
+  {
+   "file": "gen/sfx/sfx_stone_knock.wav",
+   "t": 97.9,
+   "db": -26,
+   "why": "little hops behind him"
+  },
+  {
+   "file": "gen/sfx/sfx_stone_knock.wav",
+   "t": 98.12,
+   "db": -26,
+   "why": "little hops behind him"
+  },
+  {
+   "file": "gen/sfx/sfx_stone_knock.wav",
+   "t": 98.6,
+   "db": -26,
+   "why": "little hops behind him"
+  },
+  {
+   "file": "gen/sfx/sfx_stone_knock.wav",
+   "t": 98.82,
+   "db": -26,
+   "why": "little hops behind him"
+  },
+  {
+   "file": "gen/sfx/sfx_stone_knock.wav",
+   "t": 99.3,
+   "db": -26,
+   "why": "little hops behind him"
+  },
+  {
+   "file": "gen/sfx/sfx_stone_knock.wav",
+   "t": 99.5,
+   "db": -26,
+   "why": "little hops behind him"
+  },
+  {
+   "file": "gen/sfx/sfx_stone_knock.wav",
+   "t": 102.85,
+   "db": -20,
+   "why": "a pebble lands"
+  },
+  {
+   "file": "gen/sfx/sfx_stone_knock.wav",
+   "t": 103.4,
+   "db": -20,
+   "why": "a pebble lands"
+  },
+  {
+   "file": "gen/sfx/sfx_stone_knock.wav",
+   "t": 103.03,
+   "db": -20,
+   "why": "a pebble lands"
+  },
+  {
+   "file": "gen/sfx/sfx_stone_knock.wav",
+   "t": 103.58,
+   "db": -20,
+   "why": "a pebble lands"
+  },
+  {
+   "file": "gen/sfx/sfx_stone_knock.wav",
+   "t": 103.21,
+   "db": -20,
+   "why": "a pebble lands"
+  },
+  {
+   "file": "gen/sfx/sfx_stone_knock.wav",
+   "t": 103.76,
+   "db": -20,
+   "why": "a pebble lands"
+  },
+  {
+   "file": "gen/sfx/sfx_stone_knock.wav",
+   "t": 103.39,
+   "db": -20,
+   "why": "a pebble lands"
+  },
+  {
+   "file": "gen/sfx/sfx_stone_knock.wav",
+   "t": 103.94,
+   "db": -20,
+   "why": "a pebble lands"
+  },
+  {
+   "file": "gen/sfx/sfx_stone_knock.wav",
+   "t": 103.57,
+   "db": -20,
+   "why": "a pebble lands"
+  },
+  {
+   "file": "gen/sfx/sfx_stone_knock.wav",
+   "t": 104.12,
+   "db": -20,
+   "why": "a pebble lands"
+  },
+  {
+   "file": "gen/sfx/sfx_stone_knock.wav",
+   "t": 102.9,
+   "db": -14,
+   "why": "their mother hops in"
+  },
+  {
+   "file": "gen/sfx/sfx_stone_knock.wav",
+   "t": 103.25,
+   "db": -14,
+   "why": "their mother hops in"
+  },
+  {
+   "file": "gen/sfx/sfx_stone_knock.wav",
+   "t": 104.9,
+   "db": -23,
+   "why": "a pebble fidgets"
+  },
+  {
+   "file": "gen/sfx/sfx_stone_knock.wav",
+   "t": 105.55,
+   "db": -23,
+   "why": "a pebble fidgets"
+  },
+  {
+   "file": "gen/sfx/sfx_stone_knock.wav",
+   "t": 106.2,
+   "db": -23,
+   "why": "a pebble fidgets"
+  },
+  {
+   "file": "gen/sfx/sfx_stone_knock.wav",
+   "t": 105.2,
+   "db": -23,
+   "why": "a pebble fidgets"
+  },
+  {
+   "file": "gen/sfx/sfx_stone_knock.wav",
+   "t": 106.921,
+   "db": -18,
+   "why": "the pebbles bounce"
+  },
+  {
+   "file": "gen/sfx/sfx_stone_knock.wav",
+   "t": 106.961,
+   "db": -18,
+   "why": "the pebbles bounce"
+  },
+  {
+   "file": "gen/sfx/sfx_stone_knock.wav",
+   "t": 107.001,
+   "db": -18,
+   "why": "the pebbles bounce"
+  },
+  {
+   "file": "gen/sfx/sfx_stone_knock.wav",
+   "t": 107.041,
+   "db": -18,
+   "why": "the pebbles bounce"
+  },
+  {
+   "file": "gen/sfx/steps/walk_00.wav",
+   "t": 114.707,
+   "db": -20.3,
+   "rate": 1.004,
+   "pan": 0.7,
+   "why": "the boy's feet: walking in, walking over, running off"
+  },
+  {
+   "file": "gen/sfx/steps/walk_01.wav",
+   "t": 115.26,
+   "db": -21.9,
+   "rate": 1.033,
+   "pan": 0.7,
+   "why": "the boy's feet: walking in, walking over, running off"
+  },
+  {
+   "file": "gen/sfx/steps/walk_02.wav",
+   "t": 115.767,
+   "db": -19.7,
+   "rate": 0.976,
+   "pan": 0.7,
+   "why": "the boy's feet: walking in, walking over, running off"
+  },
+  {
+   "file": "gen/sfx/steps/walk_03.wav",
+   "t": 116.273,
+   "db": -15.8,
+   "rate": 1.007,
+   "pan": 0.7,
+   "why": "the boy's feet: walking in, walking over, running off"
+  },
+  {
+   "file": "gen/sfx/steps/walk_04.wav",
+   "t": 116.78,
+   "db": -16.1,
+   "rate": 0.96,
+   "pan": 0.7,
+   "why": "the boy's feet: walking in, walking over, running off"
+  },
+  {
+   "file": "gen/sfx/steps/walk_05.wav",
+   "t": 117.286,
+   "db": -13.7,
+   "rate": 0.952,
+   "pan": 0.69,
+   "why": "the boy's feet: walking in, walking over, running off"
+  },
+  {
+   "file": "gen/sfx/steps/walk_00.wav",
+   "t": 117.793,
+   "db": -15.4,
+   "rate": 1.021,
+   "pan": 0.61,
+   "why": "the boy's feet: walking in, walking over, running off"
+  },
+  {
+   "file": "gen/sfx/steps/walk_01.wav",
+   "t": 118.299,
+   "db": -13.8,
+   "rate": 1.041,
+   "pan": 0.52,
+   "why": "the boy's feet: walking in, walking over, running off"
+  },
+  {
+   "file": "gen/sfx/steps/walk_02.wav",
+   "t": 118.806,
+   "db": -15.8,
+   "rate": 0.959,
+   "pan": 0.44,
+   "why": "the boy's feet: walking in, walking over, running off"
+  },
+  {
+   "file": "gen/sfx/steps/walk_03.wav",
+   "t": 119.312,
+   "db": -15.1,
+   "rate": 1.008,
+   "pan": 0.36,
+   "why": "the boy's feet: walking in, walking over, running off"
+  },
+  {
+   "file": "gen/sfx/steps/walk_04.wav",
+   "t": 119.877,
+   "db": -15.8,
+   "rate": 0.978,
+   "pan": 0.32,
+   "why": "the boy's feet: walking in, walking over, running off"
+  },
+  {
+   "file": "gen/sfx/steps/walk_05.wav",
+   "t": 120.655,
+   "db": -19.0,
+   "rate": 0.961,
+   "pan": 0.3,
+   "why": "the boy's feet: walking in, walking over, running off"
+  },
+  {
+   "file": "gen/sfx/steps/walk_00.wav",
+   "t": 124.907,
+   "db": -16.0,
+   "rate": 1.046,
+   "pan": 0.26,
+   "why": "the boy's feet: walking in, walking over, running off"
+  },
+  {
+   "file": "gen/sfx/steps/walk_01.wav",
+   "t": 125.473,
+   "db": -14.2,
+   "rate": 0.974,
+   "pan": 0.18,
+   "why": "the boy's feet: walking in, walking over, running off"
+  },
+  {
+   "file": "gen/sfx/steps/walk_02.wav",
+   "t": 125.98,
+   "db": -13.6,
+   "rate": 0.993,
+   "pan": 0.1,
+   "why": "the boy's feet: walking in, walking over, running off"
+  },
+  {
+   "file": "gen/sfx/steps/walk_03.wav",
+   "t": 126.513,
+   "db": -15.1,
+   "rate": 0.991,
+   "pan": 0.03,
+   "why": "the boy's feet: walking in, walking over, running off"
+  },
+  {
+   "file": "gen/sfx/steps/walk_04.wav",
+   "t": 127.405,
+   "db": -19.2,
+   "rate": 1.002,
+   "pan": 0.04,
+   "why": "the boy's feet: walking in, walking over, running off"
+  },
+  {
+   "file": "gen/sfx/steps/walk_05.wav",
+   "t": 131.705,
+   "db": -20.4,
+   "rate": 1.025,
+   "pan": 0.7,
+   "why": "the boy's feet: walking in, walking over, running off"
+  },
+  {
+   "file": "gen/sfx/steps/walk_00.wav",
+   "t": 132.054,
+   "db": -19.3,
+   "rate": 0.993,
+   "pan": 0.7,
+   "why": "the boy's feet: walking in, walking over, running off"
+  },
+  {
+   "file": "gen/sfx/steps/run_01.wav",
+   "t": 132.295,
+   "db": -12.0,
+   "rate": 0.971,
+   "pan": 0.19,
+   "why": "the boy's feet: walking in, walking over, running off"
+  },
+  {
+   "file": "gen/sfx/steps/walk_02.wav",
+   "t": 132.539,
+   "db": -21.2,
+   "rate": 1.017,
+   "pan": 0.65,
+   "why": "the boy's feet: walking in, walking over, running off"
+  },
+  {
+   "file": "gen/sfx/steps/run_03.wav",
+   "t": 132.61,
+   "db": -12.1,
+   "rate": 0.973,
+   "pan": 0.34,
+   "why": "the boy's feet: walking in, walking over, running off"
+  },
+  {
+   "file": "gen/sfx/steps/run_04.wav",
+   "t": 132.878,
+   "db": -11.8,
+   "rate": 1.042,
+   "pan": 0.48,
+   "why": "the boy's feet: walking in, walking over, running off"
+  },
+  {
+   "file": "gen/sfx/steps/walk_05.wav",
+   "t": 132.935,
+   "db": -21.1,
+   "rate": 0.952,
+   "pan": 0.62,
+   "why": "the boy's feet: walking in, walking over, running off"
+  },
+  {
+   "file": "gen/sfx/steps/walk_00.wav",
+   "t": 133.186,
+   "db": -14.3,
+   "rate": 1.025,
+   "pan": 0.56,
+   "why": "the boy's feet: walking in, walking over, running off"
+  },
+  {
+   "file": "gen/sfx/steps/walk_01.wav",
+   "t": 133.531,
+   "db": -20.5,
+   "rate": 1.014,
+   "pan": 0.54,
+   "why": "the boy's feet: walking in, walking over, running off"
+  },
+  {
+   "file": "gen/sfx/sfx_sniffles.wav",
+   "t": 118.45,
+   "db": -17,
+   "why": "crying as he walks, his sleeve at his eyes"
+  },
+  {
+   "file": "gen/sfx/sfx_sniffles.wav",
+   "t": 122.766,
+   "db": -12,
+   "why": "the sniffle, standing lost"
+  },
+  {
+   "file": "gen/sfx/sfx_glass_chime.wav",
+   "t": 128.6,
+   "db": -22,
+   "why": "the filings close into a ring on his crown"
+  },
+  {
+   "file": "gen/sfx/sfx_iron_flow.wav",
+   "t": 127.497,
+   "db": -14,
+   "why": "filings stream up round him to his crown"
+  },
+  {
+   "file": "gen/sfx/sfx_compass.wav",
+   "t": 127.918,
+   "db": -16,
+   "why": "the compass forms on his crown"
+  },
+  {
+   "file": "gen/sfx/sfx_compass.wav",
+   "t": 128.488,
+   "db": -11,
+   "why": "it lands in his hands"
+  },
+  {
+   "file": "gen/sfx/steps/walk_00.wav",
+   "t": 140.407,
+   "db": -21.2,
+   "rate": 0.943,
+   "pan": 0.7,
+   "why": "the teen's feet: walking in, a step back to the rock, running off"
+  },
+  {
+   "file": "gen/sfx/steps/walk_01.wav",
+   "t": 141.005,
+   "db": -22.0,
+   "rate": 0.874,
+   "pan": 0.7,
+   "why": "the teen's feet: walking in, a step back to the rock, running off"
+  },
+  {
+   "file": "gen/sfx/steps/walk_02.wav",
+   "t": 141.568,
+   "db": -21.6,
+   "rate": 0.892,
+   "pan": 0.7,
+   "why": "the teen's feet: walking in, a step back to the rock, running off"
+  },
+  {
+   "file": "gen/sfx/steps/walk_03.wav",
+   "t": 142.132,
+   "db": -14.3,
+   "rate": 0.886,
+   "pan": 0.7,
+   "why": "the teen's feet: walking in, a step back to the rock, running off"
+  },
+  {
+   "file": "gen/sfx/steps/walk_04.wav",
+   "t": 142.696,
+   "db": -16.4,
+   "rate": 0.87,
+   "pan": 0.7,
+   "why": "the teen's feet: walking in, a step back to the rock, running off"
+  },
+  {
+   "file": "gen/sfx/steps/walk_05.wav",
+   "t": 143.26,
+   "db": -14.4,
+   "rate": 0.928,
+   "pan": 0.6,
+   "why": "the teen's feet: walking in, a step back to the rock, running off"
+  },
+  {
+   "file": "gen/sfx/steps/walk_00.wav",
+   "t": 143.823,
+   "db": -16.1,
+   "rate": 0.868,
+   "pan": 0.48,
+   "why": "the teen's feet: walking in, a step back to the rock, running off"
+  },
+  {
+   "file": "gen/sfx/steps/walk_01.wav",
+   "t": 144.387,
+   "db": -14.9,
+   "rate": 0.869,
+   "pan": 0.36,
+   "why": "the teen's feet: walking in, a step back to the rock, running off"
+  },
+  {
+   "file": "gen/sfx/steps/walk_02.wav",
+   "t": 144.951,
+   "db": -16.2,
+   "rate": 0.932,
+   "pan": 0.23,
+   "why": "the teen's feet: walking in, a step back to the rock, running off"
+  },
+  {
+   "file": "gen/sfx/steps/walk_03.wav",
+   "t": 145.514,
+   "db": -13.6,
+   "rate": 0.873,
+   "pan": 0.11,
+   "why": "the teen's feet: walking in, a step back to the rock, running off"
+  },
+  {
+   "file": "gen/sfx/steps/walk_04.wav",
+   "t": 146.078,
+   "db": -14.9,
+   "rate": 0.925,
+   "pan": -0.01,
+   "why": "the teen's feet: walking in, a step back to the rock, running off"
+  },
+  {
+   "file": "gen/sfx/steps/walk_05.wav",
+   "t": 146.717,
+   "db": -15.5,
+   "rate": 0.904,
+   "pan": -0.08,
+   "why": "the teen's feet: walking in, a step back to the rock, running off"
+  },
+  {
+   "file": "gen/sfx/steps/walk_00.wav",
+   "t": 147.405,
+   "db": -21.2,
+   "rate": 0.897,
+   "pan": -0.06,
+   "why": "the teen's feet: walking in, a step back to the rock, running off"
+  },
+  {
+   "file": "gen/sfx/steps/walk_01.wav",
+   "t": 148.005,
+   "db": -15.5,
+   "rate": 0.856,
+   "pan": -0.1,
+   "why": "the teen's feet: walking in, a step back to the rock, running off"
+  },
+  {
+   "file": "gen/sfx/steps/walk_02.wav",
+   "t": 148.363,
+   "db": -20.5,
+   "rate": 0.877,
+   "pan": -0.12,
+   "why": "the teen's feet: walking in, a step back to the rock, running off"
+  },
+  {
+   "file": "gen/sfx/sfx_kneel.wav",
+   "t": 155.937,
+   "db": -12,
+   "why": "he lands, hopping down",
+   "pan": -0.07
+  },
+  {
+   "file": "gen/sfx/steps/run_04.wav",
+   "t": 157.208,
+   "db": -11.4,
+   "rate": 0.875,
+   "pan": 0.17,
+   "why": "the teen's feet: walking in, a step back to the rock, running off"
+  },
+  {
+   "file": "gen/sfx/steps/run_05.wav",
+   "t": 157.581,
+   "db": -13.4,
+   "rate": 0.92,
+   "pan": 0.42,
+   "why": "the teen's feet: walking in, a step back to the rock, running off"
+  },
+  {
+   "file": "gen/sfx/steps/run_00.wav",
+   "t": 157.908,
+   "db": -11.1,
+   "rate": 0.896,
+   "pan": 0.65,
+   "why": "the teen's feet: walking in, a step back to the rock, running off"
+  },
+  {
+   "file": "gen/sfx/steps/run_01.wav",
+   "t": 158.235,
+   "db": -12.1,
+   "rate": 0.856,
+   "pan": 0.7,
+   "why": "the teen's feet: walking in, a step back to the rock, running off"
+  },
+  {
+   "file": "gen/sfx/steps/run_02.wav",
+   "t": 158.562,
+   "db": -18.4,
+   "rate": 0.902,
+   "pan": 0.7,
+   "why": "the teen's feet: walking in, a step back to the rock, running off"
+  },
+  {
+   "file": "gen/sfx/steps/run_03.wav",
+   "t": 158.889,
+   "db": -19.4,
+   "rate": 0.907,
+   "pan": 0.7,
+   "why": "the teen's feet: walking in, a step back to the rock, running off"
+  },
+  {
+   "file": "gen/sfx/steps/run_04.wav",
+   "t": 159.216,
+   "db": -17.9,
+   "rate": 0.937,
+   "pan": 0.7,
+   "why": "the teen's feet: walking in, a step back to the rock, running off"
+  },
+  {
+   "file": "gen/sfx/steps/walk_05.wav",
+   "t": 159.675,
+   "db": -20.6,
+   "rate": 0.889,
+   "pan": 0.7,
+   "why": "the teen's feet: walking in, a step back to the rock, running off"
+  },
+  {
+   "file": "gen/sfx/steps/walk_00.wav",
+   "t": 160.101,
+   "db": -25.3,
+   "rate": 0.878,
+   "pan": 0.7,
+   "why": "the teen's feet: walking in, a step back to the rock, running off"
+  },
+  {
+   "file": "gen/sfx/sfx_sit_cloth.wav",
+   "t": 148.426,
+   "db": -12,
+   "why": "he sits on Grokkert"
+  },
+  {
+   "file": "gen/sfx/sfx_turq_flow.wav",
+   "t": 152.35,
+   "db": -14,
+   "why": "the flow"
+  },
+  {
+   "file": "gen/sfx/sfx_glass_chime.wav",
+   "t": 153.873,
+   "db": -13,
+   "why": "the pendant sets in his palm"
+  },
+  {
+   "file": "gen/sfx/steps/walk_00.wav",
+   "t": 160.707,
+   "db": -23.0,
+   "rate": 0.783,
+   "pan": 0.7,
+   "why": "the man's feet: tired, walking in; down on one knee; backing away"
+  },
+  {
+   "file": "gen/sfx/steps/walk_01.wav",
+   "t": 161.26,
+   "db": -22.2,
+   "rate": 0.8,
+   "pan": 0.7,
+   "why": "the man's feet: tired, walking in; down on one knee; backing away"
+  },
+  {
+   "file": "gen/sfx/steps/walk_02.wav",
+   "t": 161.767,
+   "db": -21.2,
+   "rate": 0.848,
+   "pan": 0.7,
+   "why": "the man's feet: tired, walking in; down on one knee; backing away"
+  },
+  {
+   "file": "gen/sfx/steps/walk_03.wav",
+   "t": 162.273,
+   "db": -16.7,
+   "rate": 0.788,
+   "pan": 0.7,
+   "why": "the man's feet: tired, walking in; down on one knee; backing away"
+  },
+  {
+   "file": "gen/sfx/steps/walk_04.wav",
+   "t": 162.78,
+   "db": -16.1,
+   "rate": 0.785,
+   "pan": 0.69,
+   "why": "the man's feet: tired, walking in; down on one knee; backing away"
+  },
+  {
+   "file": "gen/sfx/steps/walk_05.wav",
+   "t": 163.287,
+   "db": -17.4,
+   "rate": 0.842,
+   "pan": 0.57,
+   "why": "the man's feet: tired, walking in; down on one knee; backing away"
+  },
+  {
+   "file": "gen/sfx/steps/walk_00.wav",
+   "t": 163.793,
+   "db": -15.8,
+   "rate": 0.791,
+   "pan": 0.46,
+   "why": "the man's feet: tired, walking in; down on one knee; backing away"
+  },
+  {
+   "file": "gen/sfx/steps/walk_01.wav",
+   "t": 164.3,
+   "db": -15.6,
+   "rate": 0.855,
+   "pan": 0.34,
+   "why": "the man's feet: tired, walking in; down on one knee; backing away"
+  },
+  {
+   "file": "gen/sfx/steps/walk_02.wav",
+   "t": 164.806,
+   "db": -15.8,
+   "rate": 0.849,
+   "pan": 0.22,
+   "why": "the man's feet: tired, walking in; down on one knee; backing away"
+  },
+  {
+   "file": "gen/sfx/steps/walk_03.wav",
+   "t": 165.341,
+   "db": -14.7,
+   "rate": 0.843,
+   "pan": 0.11,
+   "why": "the man's feet: tired, walking in; down on one knee; backing away"
+  },
+  {
+   "file": "gen/sfx/steps/walk_04.wav",
+   "t": 166.205,
+   "db": -22.3,
+   "rate": 0.813,
+   "pan": 0.14,
+   "why": "the man's feet: tired, walking in; down on one knee; backing away"
+  },
+  {
+   "file": "gen/sfx/sfx_kneel.wav",
+   "t": 166.007,
+   "db": -12,
+   "why": "down on one knee",
+   "pan": 0.13
+  },
+  {
+   "file": "gen/sfx/sfx_cloth.wav",
+   "t": 175.023,
+   "db": -18,
+   "why": "he gets up",
+   "pan": 0.13
+  },
+  {
+   "file": "gen/sfx/steps/walk_01.wav",
+   "t": 182.343,
+   "db": -15.5,
+   "rate": 0.818,
+   "pan": 0.19,
+   "why": "the man's feet: tired, walking in; down on one knee; backing away"
+  },
+  {
+   "file": "gen/sfx/steps/walk_02.wav",
+   "t": 182.818,
+   "db": -17.3,
+   "rate": 0.851,
+   "pan": 0.27,
+   "why": "the man's feet: tired, walking in; down on one knee; backing away"
+  },
+  {
+   "file": "gen/sfx/steps/walk_03.wav",
+   "t": 183.248,
+   "db": -15.6,
+   "rate": 0.814,
+   "pan": 0.34,
+   "why": "the man's feet: tired, walking in; down on one knee; backing away"
+  },
+  {
+   "file": "gen/sfx/steps/walk_04.wav",
+   "t": 183.677,
+   "db": -15.6,
+   "rate": 0.785,
+   "pan": 0.41,
+   "why": "the man's feet: tired, walking in; down on one knee; backing away"
+  },
+  {
+   "file": "gen/sfx/steps/walk_05.wav",
+   "t": 184.107,
+   "db": -16.5,
+   "rate": 0.82,
+   "pan": 0.48,
+   "why": "the man's feet: tired, walking in; down on one knee; backing away"
+  },
+  {
+   "file": "gen/sfx/steps/walk_00.wav",
+   "t": 184.536,
+   "db": -17.1,
+   "rate": 0.859,
+   "pan": 0.55,
+   "why": "the man's feet: tired, walking in; down on one knee; backing away"
+  },
+  {
+   "file": "gen/sfx/steps/walk_01.wav",
+   "t": 184.965,
+   "db": -14.8,
+   "rate": 0.797,
+   "pan": 0.61,
+   "why": "the man's feet: tired, walking in; down on one knee; backing away"
+  },
+  {
+   "file": "gen/sfx/steps/walk_02.wav",
+   "t": 185.395,
+   "db": -15.8,
+   "rate": 0.795,
+   "pan": 0.68,
+   "why": "the man's feet: tired, walking in; down on one knee; backing away"
+  },
+  {
+   "file": "gen/sfx/steps/walk_03.wav",
+   "t": 185.894,
+   "db": -16.1,
+   "rate": 0.841,
+   "pan": 0.7,
+   "why": "the man's feet: tired, walking in; down on one knee; backing away"
+  },
+  {
+   "file": "gen/sfx/steps/walk_04.wav",
+   "t": 186.405,
+   "db": -22.5,
+   "rate": 0.837,
+   "pan": 0.7,
+   "why": "the man's feet: tired, walking in; down on one knee; backing away"
+  },
+  {
+   "file": "gen/sfx/sfx_gold_flow.wav",
+   "t": 172.247,
+   "db": -14,
+   "why": "the flow"
+  },
+  {
+   "file": "gen/sfx/sfx_metal_ingots.wav",
+   "t": 174.651,
+   "db": -15,
+   "why": "the ingots set on his crown"
+  },
+  {
+   "file": "gen/sfx/sfx_metal_ingots.wav",
+   "t": 175.221,
+   "db": -10,
+   "why": "they land in his hands"
+  },
+  {
+   "file": "gen/sfx/sfx_drop_paper.wav",
+   "t": 214.793,
+   "db": -4.4,
+   "why": "a drop lands",
+   "pan": 0.39,
+   "rate": 1.058
+  },
+  {
+   "file": "gen/sfx/sfx_drop_paper.wav",
+   "t": 215.54,
+   "db": -11.7,
+   "why": "a drop lands",
+   "pan": 0.26,
+   "rate": 0.883
+  },
+  {
+   "file": "gen/sfx/sfx_drop_paper.wav",
+   "t": 216.289,
+   "db": -9.8,
+   "why": "a drop lands",
+   "pan": 0.56,
+   "rate": 1.099
+  },
+  {
+   "file": "gen/sfx/sfx_drop_paper.wav",
+   "t": 216.476,
+   "db": -10.1,
+   "why": "a drop lands",
+   "pan": 0.79,
+   "rate": 1.031
+  },
+  {
+   "file": "gen/sfx/sfx_drop_paper.wav",
+   "t": 217.057,
+   "db": -12.7,
+   "why": "a drop lands",
+   "pan": 0.06,
+   "rate": 0.999
+  },
+  {
+   "file": "gen/sfx/sfx_drop_paper.wav",
+   "t": 217.34,
+   "db": -9.7,
+   "why": "a drop lands",
+   "pan": -0.42,
+   "rate": 0.896
+  },
+  {
+   "file": "gen/sfx/sfx_drop_paper.wav",
+   "t": 217.443,
+   "db": -12.0,
+   "why": "a drop lands",
+   "pan": 0.8,
+   "rate": 1.065
+  },
+  {
+   "file": "gen/sfx/sfx_drop_paper.wav",
+   "t": 217.58,
+   "db": -10.5,
+   "why": "a drop lands",
+   "pan": 0.55,
+   "rate": 1.107
+  },
+  {
+   "file": "gen/sfx/sfx_drop_paper.wav",
+   "t": 217.675,
+   "db": -14.8,
+   "why": "a drop lands",
+   "pan": 0.42,
+   "rate": 1.127
+  },
+  {
+   "file": "gen/sfx/sfx_drop_paper.wav",
+   "t": 217.795,
+   "db": -13.1,
+   "why": "a drop lands",
+   "pan": -0.01,
+   "rate": 1.147
+  },
+  {
+   "file": "gen/sfx/sfx_drop_paper.wav",
+   "t": 217.966,
+   "db": -12.4,
+   "why": "a drop lands",
+   "pan": -0.8,
+   "rate": 0.916
+  },
+  {
+   "file": "gen/sfx/sfx_drop_paper.wav",
+   "t": 218.131,
+   "db": -11.6,
+   "why": "a drop lands",
+   "pan": 0.09,
+   "rate": 0.924
+  },
+  {
+   "file": "gen/sfx/sfx_drop_paper.wav",
+   "t": 218.23,
+   "db": -13.9,
+   "why": "a drop lands",
+   "pan": 0.59,
+   "rate": 0.926
+  },
+  {
+   "file": "gen/sfx/sfx_drop_paper.wav",
+   "t": 218.263,
+   "db": -12.4,
+   "why": "a drop lands",
+   "pan": 0.8,
+   "rate": 0.993
+  },
+  {
+   "file": "gen/sfx/sfx_drop_paper.wav",
+   "t": 218.415,
+   "db": -12.2,
+   "why": "a drop lands",
+   "pan": 0.75,
+   "rate": 0.984
+  },
+  {
+   "file": "gen/sfx/sfx_drop_paper.wav",
+   "t": 218.547,
+   "db": -13.4,
+   "why": "a drop lands",
+   "pan": -0.48,
+   "rate": 1.141
+  },
+  {
+   "file": "gen/sfx/sfx_drop_paper.wav",
+   "t": 218.763,
+   "db": -14.9,
+   "why": "a drop lands",
+   "pan": -0.72,
+   "rate": 1.066
+  },
+  {
+   "file": "gen/sfx/sfx_drop_paper.wav",
+   "t": 218.942,
+   "db": -14.3,
+   "why": "a drop lands",
+   "pan": -0.54,
+   "rate": 0.978
+  },
+  {
+   "file": "gen/sfx/sfx_drop_paper.wav",
+   "t": 219.168,
+   "db": -15.4,
+   "why": "a drop lands",
+   "pan": -0.38,
+   "rate": 0.996
+  },
+  {
+   "file": "gen/sfx/sfx_drop_paper.wav",
+   "t": 219.213,
+   "db": -16.4,
+   "why": "a drop lands",
+   "pan": -0.55,
+   "rate": 0.985
+  },
+  {
+   "file": "gen/sfx/sfx_drop_paper.wav",
+   "t": 219.323,
+   "db": -17.1,
+   "why": "a drop lands",
+   "pan": 0.8,
+   "rate": 0.928
+  },
+  {
+   "file": "gen/sfx/sfx_drop_paper.wav",
+   "t": 219.411,
+   "db": -16.5,
+   "why": "a drop lands",
+   "pan": 0.8,
+   "rate": 0.973
+  },
+  {
+   "file": "gen/sfx/sfx_drop_paper.wav",
+   "t": 219.461,
+   "db": -17.1,
+   "why": "a drop lands",
+   "pan": 0.51,
+   "rate": 0.936
+  },
+  {
+   "file": "gen/sfx/sfx_drop_paper.wav",
+   "t": 219.663,
+   "db": -15.8,
+   "why": "a drop lands",
+   "pan": 0.64,
+   "rate": 0.978
+  },
+  {
+   "file": "gen/sfx/sfx_drop_paper.wav",
+   "t": 219.696,
+   "db": -16.5,
+   "why": "a drop lands",
+   "pan": -0.38,
+   "rate": 1.126
+  },
+  {
+   "file": "gen/sfx/sfx_drop_paper.wav",
+   "t": 219.73,
+   "db": -17.5,
+   "why": "a drop lands",
+   "pan": 0.8,
+   "rate": 1.088
+  },
+  {
+   "file": "gen/sfx/sfx_drop_paper.wav",
+   "t": 219.794,
+   "db": -19.2,
+   "why": "a drop lands",
+   "pan": 0.03,
+   "rate": 1.047
+  },
+  {
+   "file": "gen/sfx/sfx_drop_paper.wav",
+   "t": 219.926,
+   "db": -17.2,
+   "why": "a drop lands",
+   "pan": -0.07,
+   "rate": 1.093
+  },
+  {
+   "file": "gen/sfx/sfx_drop_paper.wav",
+   "t": 220.67,
+   "db": -17.5,
+   "why": "a drop lands",
+   "pan": -0.67,
+   "rate": 1.124
+  },
+  {
+   "file": "gen/sfx/sfx_drop_paper.wav",
+   "t": 221.039,
+   "db": -16.5,
+   "why": "a drop lands",
+   "pan": 0.55,
+   "rate": 1.0
+  },
+  {
+   "file": "gen/sfx/sfx_drop_paper.wav",
+   "t": 221.128,
+   "db": -18.6,
+   "why": "a drop lands",
+   "pan": -0.8,
+   "rate": 0.956
+  },
+  {
+   "file": "gen/sfx/sfx_drop_paper.wav",
+   "t": 221.442,
+   "db": -15.8,
+   "why": "a drop lands",
+   "pan": 0.28,
+   "rate": 0.957
+  },
+  {
+   "file": "gen/sfx/sfx_drop_paper.wav",
+   "t": 221.711,
+   "db": -18.1,
+   "why": "a drop lands",
+   "pan": 0.64,
+   "rate": 0.883
+  },
+  {
+   "file": "gen/sfx/sfx_drop_paper.wav",
+   "t": 335.66,
+   "db": -8,
+   "why": "a tear lands on the paper"
+  }
+ ],
+ "stones": [
+  {
+   "name": "granite_high",
+   "t": 7.87,
+   "vel": 0.5,
+   "db": -11,
+   "seed": 0,
+   "why": "her eyes open: her voice"
+  },
+  {
+   "name": "granite_low",
+   "t": 9.37,
+   "vel": 0.55,
+   "db": -11,
+   "seed": 1,
+   "why": "his eyes open: his voice"
+  },
+  {
+   "name": "granite_high",
+   "t": 11.401,
+   "vel": 0.3,
+   "db": -16,
+   "seed": 2,
+   "why": "they smile"
+  },
+  {
+   "name": "granite_low",
+   "t": 11.531,
+   "vel": 0.3,
+   "db": -16,
+   "seed": 3,
+   "why": "they smile"
+  },
+  {
+   "name": "iron",
+   "t": 21.791,
+   "vel": 0.35,
+   "db": -15,
+   "seed": 4,
+   "why": "iron red blooms into him"
+  },
+  {
+   "name": "turquoise",
+   "t": 21.911,
+   "vel": 0.35,
+   "db": -15,
+   "seed": 5,
+   "why": "turquoise blooms"
+  },
+  {
+   "name": "gold",
+   "t": 22.341,
+   "vel": 0.3,
+   "db": -16,
+   "seed": 6,
+   "why": "a vein of gold"
+  },
+  {
+   "name": "silver",
+   "t": 22.631,
+   "vel": 0.28,
+   "db": -17,
+   "seed": 7,
+   "why": "a thread of silver"
+  },
+  {
+   "name": "gold",
+   "t": 24.151,
+   "vel": 0.55,
+   "db": -11,
+   "seed": 8,
+   "why": "his name: his eyes open"
+  },
+  {
+   "name": "granite_high",
+   "t": 24.581,
+   "vel": 0.3,
+   "db": -16,
+   "seed": 9,
+   "why": "his mother smiles"
+  },
+  {
+   "name": "granite_low",
+   "t": 24.721,
+   "vel": 0.3,
+   "db": -16,
+   "seed": 10,
+   "why": "his father smiles"
+  },
+  {
+   "name": "granite_low",
+   "t": 36.859,
+   "vel": 0.95,
+   "db": -6,
+   "seed": 11,
+   "why": "five hundred pounds: the thump"
+  },
+  {
+   "name": "gold",
+   "t": 49.523,
+   "vel": 0.4,
+   "db": -14,
+   "seed": 12,
+   "why": "his gold"
+  },
+  {
+   "name": "silver",
+   "t": 51.103,
+   "vel": 0.35,
+   "db": -16,
+   "seed": 13,
+   "why": "his silver"
+  },
+  {
+   "name": "granite_low",
+   "t": 55.666,
+   "vel": 0.4,
+   "db": -14,
+   "seed": 14,
+   "why": "his father arrives"
+  },
+  {
+   "name": "granite_high",
+   "t": 55.666,
+   "vel": 0.4,
+   "db": -14,
+   "seed": 15,
+   "why": "his mother arrives"
+  },
+  {
+   "name": "gold",
+   "t": 62.192,
+   "vel": 0.45,
+   "db": -12,
+   "seed": 16,
+   "why": "his gold leaves him"
+  },
+  {
+   "name": "gold",
+   "t": 63.642,
+   "vel": 0.35,
+   "db": -15,
+   "seed": 17,
+   "why": "it arrives in her"
+  },
+  {
+   "name": "turquoise",
+   "t": 70.802,
+   "vel": 0.4,
+   "db": -14,
+   "seed": 18,
+   "why": "she smiles"
+  },
+  {
+   "name": "gold",
+   "t": 76.733,
+   "vel": 0.35,
+   "db": -15,
+   "seed": 19,
+   "why": "his gold glints"
+  },
+  {
+   "name": "granite_high",
+   "t": 82.686,
+   "vel": 0.3,
+   "db": -17,
+   "seed": 20,
+   "why": "flowers open round a gray rock as he passes, and it smiles"
+  },
+  {
+   "name": "turquoise",
+   "t": 83.664,
+   "vel": 0.3,
+   "db": -17,
+   "seed": 21,
+   "why": "flowers open round a gray rock as he passes, and it smiles"
+  },
+  {
+   "name": "granite_high",
+   "t": 84.067,
+   "vel": 0.3,
+   "db": -17,
+   "seed": 22,
+   "why": "flowers open round a gray rock as he passes, and it smiles"
+  },
+  {
+   "name": "gold",
+   "t": 84.456,
+   "vel": 0.3,
+   "db": -17,
+   "seed": 23,
+   "why": "flowers open round a gray rock as he passes, and it smiles"
+  },
+  {
+   "name": "granite_high",
+   "t": 89.23,
+   "vel": 0.35,
+   "db": -16,
+   "seed": 24,
+   "why": "his crown knocks the kite free"
+  },
+  {
+   "name": "gold",
+   "t": 103.0,
+   "vel": 0.3,
+   "db": -17,
+   "seed": 25,
+   "why": "his glint"
+  },
+  {
+   "name": "gold",
+   "t": 107.4,
+   "vel": 0.3,
+   "db": -18,
+   "seed": 26,
+   "why": "a glint"
+  },
+  {
+   "name": "iron",
+   "t": 127.497,
+   "vel": 0.45,
+   "db": -12,
+   "seed": 27,
+   "why": "the iron in him stirs"
+  },
+  {
+   "name": "iron",
+   "t": 133.607,
+   "vel": 0.3,
+   "db": -17,
+   "seed": 28,
+   "why": "another soul helped"
+  },
+  {
+   "name": "gold",
+   "t": 145.612,
+   "vel": 0.3,
+   "db": -17,
+   "seed": 29,
+   "why": "Grokkert knows him"
+  },
+  {
+   "name": "turquoise",
+   "t": 152.35,
+   "vel": 0.45,
+   "db": -12,
+   "seed": 30,
+   "why": "turquoise leaves him"
+  },
+  {
+   "name": "gold",
+   "t": 172.247,
+   "vel": 0.45,
+   "db": -12,
+   "seed": 31,
+   "why": "gold leaves him"
+  },
+  {
+   "name": "silver",
+   "t": 172.447,
+   "vel": 0.4,
+   "db": -13,
+   "seed": 32,
+   "why": "silver leaves him"
+  },
+  {
+   "name": "iron",
+   "t": 191.1,
+   "vel": 0.35,
+   "db": -14.0,
+   "seed": 33,
+   "why": "a gift, and he pales"
+  },
+  {
+   "name": "gold",
+   "t": 193.5,
+   "vel": 0.31,
+   "db": -15.5,
+   "seed": 34,
+   "why": "a gift, and he pales"
+  },
+  {
+   "name": "turquoise",
+   "t": 196.0,
+   "vel": 0.26999999999999996,
+   "db": -17.0,
+   "seed": 35,
+   "why": "a gift, and he pales"
+  },
+  {
+   "name": "silver",
+   "t": 198.4,
+   "vel": 0.22999999999999998,
+   "db": -18.5,
+   "seed": 36,
+   "why": "a gift, and he pales"
+  },
+  {
+   "name": "gold",
+   "t": 200.8,
+   "vel": 0.18999999999999997,
+   "db": -20.0,
+   "seed": 37,
+   "why": "a gift, and he pales"
+  }
+ ],
+ "koto": [
+  {
+   "note": 74,
+   "t": 9.941,
+   "vel": 0.4,
+   "technique": null,
+   "db": -17,
+   "pan": 0.2,
+   "seed": 0,
+   "why": "loved"
+  },
+  {
+   "note": 76,
+   "t": 10.341,
+   "vel": 0.38,
+   "technique": null,
+   "db": -17,
+   "pan": 0.25,
+   "seed": 1,
+   "why": "each other"
+  },
+  {
+   "note": 79,
+   "t": 10.741,
+   "vel": 0.4,
+   "technique": null,
+   "db": -17,
+   "pan": 0.3,
+   "seed": 2,
+   "why": "very"
+  },
+  {
+   "note": 81,
+   "t": 11.181,
+   "vel": 0.42,
+   "technique": "yuri",
+   "db": -17,
+   "pan": 0.3,
+   "seed": 3,
+   "why": "much"
+  },
+  {
+   "note": 81,
+   "t": 16.134,
+   "vel": 0.42,
+   "technique": "sararin",
+   "db": -17,
+   "pan": 0.25,
+   "seed": 4,
+   "why": "the arch rises"
+  },
+  {
+   "note": 69,
+   "t": 18.95,
+   "vel": 0.38,
+   "technique": "sararin",
+   "db": -18,
+   "pan": 0.3,
+   "seed": 5,
+   "why": "the years go by"
+  },
+  {
+   "note": 74,
+   "t": 28.407,
+   "vel": 0.45,
+   "technique": "yuri",
+   "db": -16,
+   "pan": -0.1,
+   "seed": 6,
+   "why": "the story begins"
+  },
+  {
+   "note": 76,
+   "t": 33.309,
+   "vel": 0.35,
+   "technique": "sararin",
+   "db": -18,
+   "pan": 0.0,
+   "seed": 7,
+   "why": "the meadow blooms round him"
+  },
+  {
+   "note": 74,
+   "t": 55.116,
+   "vel": 0.38,
+   "technique": null,
+   "db": -17,
+   "pan": 0.2,
+   "seed": 8,
+   "why": "wonderful"
+  },
+  {
+   "note": 76,
+   "t": 55.396,
+   "vel": 0.38,
+   "technique": null,
+   "db": -17,
+   "pan": 0.2,
+   "seed": 9,
+   "why": "wonderful"
+  },
+  {
+   "note": 79,
+   "t": 55.676,
+   "vel": 0.38,
+   "technique": null,
+   "db": -17,
+   "pan": 0.2,
+   "seed": 10,
+   "why": "wonderful"
+  },
+  {
+   "note": 81,
+   "t": 55.956,
+   "vel": 0.38,
+   "technique": "yuri",
+   "db": -17,
+   "pan": 0.2,
+   "seed": 11,
+   "why": "wonderful"
+  },
+  {
+   "note": 79,
+   "t": 70.902,
+   "vel": 0.35,
+   "technique": "sararin",
+   "db": -18,
+   "pan": 0.0,
+   "seed": 12,
+   "why": "her patch flowers"
+  },
+  {
+   "note": 74,
+   "t": 72.598,
+   "vel": 0.4,
+   "technique": "yuri",
+   "db": -17,
+   "pan": 0.0,
+   "seed": 13,
+   "why": "bless his soul"
+  },
+  {
+   "note": 62,
+   "t": 78.343,
+   "vel": 0.35,
+   "technique": "oshide",
+   "db": -16,
+   "pan": 0.0,
+   "seed": 14,
+   "why": "guilty: a low pressed note"
+  },
+  {
+   "note": 69,
+   "t": 82.266,
+   "vel": 0.4,
+   "technique": "sararin",
+   "db": -17,
+   "pan": 0.0,
+   "seed": 15,
+   "why": "he decides"
+  },
+  {
+   "note": 67,
+   "t": 88.4,
+   "vel": 0.35,
+   "technique": null,
+   "db": -18,
+   "pan": 0.0,
+   "seed": 16,
+   "why": "the run of his life"
+  },
+  {
+   "note": 69,
+   "t": 89.85,
+   "vel": 0.37,
+   "technique": null,
+   "db": -18,
+   "pan": 0.0,
+   "seed": 17,
+   "why": "the run of his life"
+  },
+  {
+   "note": 71,
+   "t": 91.3,
+   "vel": 0.38999999999999996,
+   "technique": null,
+   "db": -18,
+   "pan": 0.0,
+   "seed": 18,
+   "why": "the run of his life"
+  },
+  {
+   "note": 74,
+   "t": 92.75,
+   "vel": 0.41,
+   "technique": null,
+   "db": -18,
+   "pan": 0.0,
+   "seed": 19,
+   "why": "the run of his life"
+  },
+  {
+   "note": 76,
+   "t": 94.2,
+   "vel": 0.43,
+   "technique": null,
+   "db": -18,
+   "pan": 0.0,
+   "seed": 20,
+   "why": "the run of his life"
+  },
+  {
+   "note": 79,
+   "t": 95.65,
+   "vel": 0.44999999999999996,
+   "technique": null,
+   "db": -18,
+   "pan": 0.0,
+   "seed": 21,
+   "why": "the run of his life"
+  },
+  {
+   "note": 81,
+   "t": 97.1,
+   "vel": 0.47,
+   "technique": null,
+   "db": -18,
+   "pan": 0.0,
+   "seed": 22,
+   "why": "the run of his life"
+  },
+  {
+   "note": 81,
+   "t": 98.55,
+   "vel": 0.49,
+   "technique": null,
+   "db": -18,
+   "pan": 0.0,
+   "seed": 23,
+   "why": "the run of his life"
+  },
+  {
+   "note": 74,
+   "t": 101.6,
+   "vel": 0.32,
+   "technique": "yuri",
+   "db": -19,
+   "pan": 0.0,
+   "seed": 24,
+   "why": "into summer"
+  },
+  {
+   "note": 81,
+   "t": 90.28,
+   "vel": 0.3,
+   "technique": "sararin",
+   "db": -20,
+   "pan": 0.0,
+   "seed": 25,
+   "why": "the child has its kite"
+  },
+  {
+   "note": 76,
+   "t": 93.25,
+   "vel": 0.28,
+   "technique": null,
+   "db": -21,
+   "pan": 0.0,
+   "seed": 26,
+   "why": "it bows its thanks"
+  },
+  {
+   "note": 74,
+   "t": 108.448,
+   "vel": 0.33,
+   "technique": "yuri",
+   "db": -18,
+   "pan": 0.0,
+   "seed": 27,
+   "why": "if only"
+  },
+  {
+   "note": 74,
+   "t": 186.157,
+   "vel": 0.35,
+   "technique": "yuri",
+   "db": -17,
+   "pan": 0.0,
+   "seed": 28,
+   "why": "and Grokkert smiled"
+  },
+  {
+   "note": 74,
+   "t": 197.736,
+   "vel": 0.3,
+   "technique": "yuri",
+   "db": -19,
+   "pan": 0.0,
+   "seed": 29,
+   "why": "with a smile"
+  },
+  {
+   "note": 74,
+   "t": 348.4,
+   "vel": 0.35,
+   "technique": "yuri",
+   "db": -18,
+   "pan": 0.0,
+   "seed": 30,
+   "why": "the title"
+  }
+ ],
+ "bells": [
+  {
+   "freq": 587.3,
+   "t": 2.52,
+   "vel": 0.35,
+   "db": -17,
+   "pan": -0.25,
+   "dur": 7.0,
+   "why": "the sun"
+  },
+  {
+   "freq": 880.0,
+   "t": 17.394,
+   "vel": 0.4,
+   "db": -17,
+   "pan": 0.1,
+   "dur": 7.0,
+   "why": "his wife"
+  },
+  {
+   "freq": 1320,
+   "t": 41.913,
+   "vel": 0.3,
+   "db": -18,
+   "pan": 0.0,
+   "dur": 7.0,
+   "why": "a glint"
+  },
+  {
+   "freq": 1760,
+   "t": 42.983,
+   "vel": 0.25,
+   "db": -21,
+   "pan": 0.0,
+   "dur": 7.0,
+   "why": "another glint"
+  },
+  {
+   "freq": 1320,
+   "t": 99.45,
+   "vel": 0.25,
+   "db": -21,
+   "pan": 0.0,
+   "dur": 7.0,
+   "why": "the window glows"
+  },
+  {
+   "freq": 880,
+   "t": 99.8,
+   "vel": 0.35,
+   "db": -18,
+   "pan": 0.0,
+   "dur": 7.0,
+   "why": "the whole page of his life"
+  },
+  {
+   "freq": 660,
+   "t": 123.147,
+   "vel": 0.3,
+   "db": -19,
+   "pan": 0.0,
+   "dur": 7.0,
+   "why": "Grokkert calls: a pulse of blooms across the grass"
+  },
+  {
+   "freq": 770,
+   "t": 123.497,
+   "vel": 0.26,
+   "db": -19,
+   "pan": 0.0,
+   "dur": 7.0,
+   "why": "Grokkert calls: a pulse of blooms across the grass"
+  },
+  {
+   "freq": 880,
+   "t": 123.847,
+   "vel": 0.24,
+   "db": -19,
+   "pan": 0.0,
+   "dur": 7.0,
+   "why": "Grokkert calls: a pulse of blooms across the grass"
+  },
+  {
+   "freq": 1100,
+   "t": 237.531,
+   "vel": 0.2,
+   "db": -24,
+   "pan": 0.0,
+   "dur": 7.0,
+   "why": "white"
+  },
+  {
+   "freq": 440.0,
+   "t": 336.9,
+   "vel": 0.16,
+   "db": -27,
+   "pan": 0.0,
+   "dur": 7.0,
+   "why": "the tear spreads through the paper: one low bell, left to fade"
+  }
+ ],
+ "offsets": {
+  "v2d": 0.0,
+  "s02_special": 30.5,
+  "s03_gift": 58.5,
+  "s04_lucky": 74.3,
+  "s05_racing": 87.5,
+  "s06_belike": 102.0,
+  "s07_spring": 112.2,
+  "s09_summer": 135.0,
+  "s10_autumn": 159.5,
+  "s11_fading": 187.5,
+  "s12_rain": 202.1,
+  "s14_white": 233.1
+ }
+}

@@ -1,0 +1,347 @@
+{
+ "voices": {
+  "NARRATOR": {
+   "id": "0lp4RIz96WD1RUtvEu3Q",
+   "name": "Grandfather Joe",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.3,
+    "use_speaker_boost": true
+   }
+  },
+  "VOICE": {
+   "id": "nPczCjzI2devNBz1zQrb",
+   "name": "Brian (the Voice)",
+   "settings": {
+    "stability": 0.55,
+    "similarity_boost": 0.8,
+    "style": 0.2,
+    "use_speaker_boost": true
+   }
+  },
+  "GROKKERT": {
+   "id": "pqHfZKP75CvOlQylNhV4",
+   "name": "Bill (old Grokkert)",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.3,
+    "use_speaker_boost": true
+   }
+  },
+  "GROKKERT3": {
+   "id": "VyTe5Cy1ZXnpHrKVrxwk",
+   "name": "A-Chan (baby Grokkert)",
+   "settings": {
+    "stability": 0.45,
+    "similarity_boost": 0.75,
+    "style": 0.35,
+    "use_speaker_boost": true
+   }
+  },
+  "BOY7": {
+   "id": "XjGYkUkzth8BPs29fmcV",
+   "name": "Teddy Twinkle",
+   "settings": {
+    "stability": 0.4,
+    "similarity_boost": 0.75,
+    "style": 0.4,
+    "use_speaker_boost": true
+   }
+  },
+  "TEEN": {
+   "id": "wGSNAQwhUbFf1J43d5Tw",
+   "name": "Toru",
+   "settings": {
+    "stability": 0.4,
+    "similarity_boost": 0.75,
+    "style": 0.4,
+    "use_speaker_boost": true
+   }
+  },
+  "MAN": {
+   "id": "TX3LPaxmHKxFdv7VOQHJ",
+   "name": "Liam",
+   "settings": {
+    "stability": 0.4,
+    "similarity_boost": 0.75,
+    "style": 0.4,
+    "use_speaker_boost": true
+   }
+  },
+  "PARENT": {
+   "id": "qSeXEcewz7tA0Q0qk9fH",
+   "name": "Victoria",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.75,
+    "style": 0.3,
+    "use_speaker_boost": true
+   }
+  }
+ },
+ "model": "eleven_v4",
+ "lines": [
+  {
+   "id": "N01",
+   "who": "NARRATOR",
+   "text": "Once upon a time, there was a lovely girl rock, and a wonderful boy rock, who loved each other very much."
+  },
+  {
+   "id": "N02",
+   "who": "NARRATOR",
+   "text": "After much nagging on her part... he asked her to be his wife."
+  },
+  {
+   "id": "N03",
+   "who": "NARRATOR",
+   "text": "A few years later, they welcomed their first son into the world. Grokkert."
+  },
+  {
+   "id": "N04",
+   "who": "NARRATOR",
+   "text": "And this is where our story begins."
+  },
+  {
+   "id": "N05",
+   "who": "NARRATOR",
+   "text": "Grokkert was special. He was born exactly five hundred pounds."
+  },
+  {
+   "id": "N06a",
+   "who": "NARRATOR",
+   "text": "He was hard, but not too hard."
+  },
+  {
+   "id": "N06b",
+   "who": "NARRATOR",
+   "text": "Shiny, but not too shiny."
+  },
+  {
+   "id": "N06c",
+   "who": "NARRATOR",
+   "text": "Angular, but not too angular."
+  },
+  {
+   "id": "N06d",
+   "who": "NARRATOR",
+   "text": "He had veins of precious ore, but not so much as to be gaudy."
+  },
+  {
+   "id": "N07",
+   "who": "NARRATOR",
+   "text": "In short, he was wonderful. What a lucky boy."
+  },
+  {
+   "id": "N08",
+   "who": "NARRATOR",
+   "text": "When he was only three, he gave some of his gold to a neighbor who was born with none."
+  },
+  {
+   "id": "G01",
+   "who": "GROKKERT3",
+   "text": "[gently, earnest] I still have more to share. No one in this world should be left so haveless."
+  },
+  {
+   "id": "N09",
+   "who": "NARRATOR",
+   "text": "Bless his soul."
+  },
+  {
+   "id": "N10",
+   "who": "NARRATOR",
+   "text": "Grokkert could tell he was lucky. And he felt guilty, for being so special."
+  },
+  {
+   "id": "N11",
+   "who": "NARRATOR",
+   "text": "So he decided to make other people's lives a little better, whenever he could."
+  },
+  {
+   "id": "N12",
+   "who": "NARRATOR",
+   "text": "It became his essence. And with singular focus, he raced through his life."
+  },
+  {
+   "id": "P01",
+   "who": "PARENT",
+   "text": "Grow up and be like Grokkert, and you'll live a long and happy life."
+  },
+  {
+   "id": "N13",
+   "who": "NARRATOR",
+   "text": "If only all of us could be like Grokkert."
+  },
+  {
+   "id": "N14",
+   "who": "NARRATOR",
+   "text": "One day, at his usual spot by the stream, Grokkert saw a human. The little human had lost his way."
+  },
+  {
+   "id": "N15",
+   "who": "NARRATOR",
+   "text": "How did a rock call to a human? I have no idea. But the boy heard."
+  },
+  {
+   "id": "B01",
+   "who": "BOY7",
+   "text": "[through happy tears] Thank you, Grokkert!"
+  },
+  {
+   "id": "N16",
+   "who": "NARRATOR",
+   "text": "Another soul helped."
+  },
+  {
+   "id": "N17",
+   "who": "NARRATOR",
+   "text": "After that, Grokkert found himself at the creek more often."
+  },
+  {
+   "id": "N18",
+   "who": "NARRATOR",
+   "text": "And one day, the boy came back. Much larger now, but unmistakably his boy."
+  },
+  {
+   "id": "N19",
+   "who": "NARRATOR",
+   "text": "He sat down on Grokkert, and he talked. There was a girl."
+  },
+  {
+   "id": "B02",
+   "who": "TEEN",
+   "text": "[excited] Thank you, Grokkert! This is perfect!"
+  },
+  {
+   "id": "N20",
+   "who": "NARRATOR",
+   "text": "It was a few years before Grokkert saw him again. The boy was a man now."
+  },
+  {
+   "id": "M01",
+   "who": "MAN",
+   "text": "[tired, pleading] Can you help me, Grokkert? I work, but there's never enough. Is there anything you can do?"
+  },
+  {
+   "id": "M02",
+   "who": "MAN",
+   "text": "[overjoyed] Thank you, Grokkert! You're the best, the most amazing, most generous rock that ever existed! Thank you, thank you, thank you!"
+  },
+  {
+   "id": "N21",
+   "who": "NARRATOR",
+   "text": "And Grokkert smiled."
+  },
+  {
+   "id": "N22",
+   "who": "NARRATOR",
+   "text": "His life went on this way. The more he gave, the more he withered, and his brilliant colors faded."
+  },
+  {
+   "id": "N23",
+   "who": "NARRATOR",
+   "text": "But he did it with a smile. It was right to help someone less fortunate."
+  },
+  {
+   "id": "N24",
+   "who": "NARRATOR",
+   "text": "Eventually, the days wore too thin."
+  },
+  {
+   "id": "G02",
+   "who": "GROKKERT",
+   "text": "[softly] I have been so blessed."
+  },
+  {
+   "id": "N25",
+   "who": "NARRATOR",
+   "text": "Grokkert closed his eyes, and never woke up."
+  },
+  {
+   "id": "N26",
+   "who": "NARRATOR",
+   "text": "Grokkert opened his eyes to unending white. Although... he no longer had eyes."
+  },
+  {
+   "id": "V01",
+   "who": "VOICE",
+   "text": "Grokkert! Welcome to Heaven. You lived quite a wonderful life. You were adored by all."
+  },
+  {
+   "id": "V02",
+   "who": "VOICE",
+   "text": "Your mother and father were very proud of you, and they still are. No, no, you weren't perfect. But you did well, son."
+  },
+  {
+   "id": "G03",
+   "who": "GROKKERT",
+   "text": "[shyly] ...Thank you."
+  },
+  {
+   "id": "V03",
+   "who": "VOICE",
+   "text": "Not at all. It was you who lived it. You even made friends with a human, a feat not many rocks accomplish."
+  },
+  {
+   "id": "V04",
+   "who": "VOICE",
+   "text": "Now let me ask you something. Were you happy?"
+  },
+  {
+   "id": "G04",
+   "who": "GROKKERT",
+   "text": "I lived a very fortunate life. I'm thankful for so many things. And I'm glad I was able to help those around me."
+  },
+  {
+   "id": "V05",
+   "who": "VOICE",
+   "text": "But were you happy?"
+  },
+  {
+   "id": "G05",
+   "who": "GROKKERT",
+   "text": "Yes. [pause] Well... I wasn't unhappy."
+  },
+  {
+   "id": "V06",
+   "who": "VOICE",
+   "text": "I see."
+  },
+  {
+   "id": "V07",
+   "who": "VOICE",
+   "text": "Grokkert. What was the most important thing to you?"
+  },
+  {
+   "id": "G06",
+   "who": "GROKKERT",
+   "text": "To make sure the people around me were happy."
+  },
+  {
+   "id": "V08",
+   "who": "VOICE",
+   "text": "Very noble. Did that make you happy?"
+  },
+  {
+   "id": "G07",
+   "who": "GROKKERT",
+   "text": "[hesitant] I think so."
+  },
+  {
+   "id": "V09",
+   "who": "VOICE",
+   "text": "I see."
+  },
+  {
+   "id": "V10",
+   "who": "VOICE",
+   "text": "Grokkert... if I could promise you that everyone you care about would be taken care of, and happy... what would you want? Specifically. Selfishly. For yourself."
+  },
+  {
+   "id": "G08",
+   "who": "GROKKERT",
+   "text": "[quietly, searching, a long thoughtful pause] ...I don't know."
+  }
+ ]
+}

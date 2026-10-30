@@ -1,0 +1,843 @@
+{
+ "_doc": "Storyboard as data. Items advance a cursor: {hold:s} waits; {cue:name} marks the cursor; {line:id, gap:s, cues:{name: word}} places a voice line whose speech starts at the cursor and advances by its speech length + gap; word cues mark the start of that word. Scene t1 = cursor after the last item.",
+ "scenes": [
+  {
+   "id": "s00_open",
+   "plate": "riverbank_dusk",
+   "beat": "Water: a drop on blank washi blooms into two rocks by a river",
+   "items": [
+    {
+     "cue": "start"
+    },
+    {
+     "hold": 1.3
+    },
+    {
+     "cue": "drop"
+    },
+    {
+     "hold": 0.6
+    },
+    {
+     "cue": "bloom"
+    },
+    {
+     "hold": 2.6
+    },
+    {
+     "line": "N01",
+     "gap": 0.7,
+     "cues": {
+      "lovely": "lovely",
+      "wonderful": "wonderful",
+      "loved": "loved"
+     }
+    },
+    {
+     "line": "N02",
+     "gap": 1.4,
+     "cues": {
+      "nag": "much",
+      "part": "part",
+      "ask": "asked",
+      "wife": "wife"
+     }
+    },
+    {
+     "cue": "out"
+    },
+    {
+     "hold": 1.2
+    }
+   ]
+  },
+  {
+   "id": "s01_wedding",
+   "plate": "riverbank_night",
+   "beat": "A simple ceremony: the rope ties them, moonlight, pebble guests",
+   "items": [
+    {
+     "cue": "in"
+    },
+    {
+     "hold": 1.2
+    },
+    {
+     "cue": "rope"
+    },
+    {
+     "hold": 3.2
+    },
+    {
+     "cue": "shide"
+    },
+    {
+     "hold": 1.6
+    },
+    {
+     "cue": "guests"
+    },
+    {
+     "hold": 2.6
+    },
+    {
+     "cue": "out"
+    },
+    {
+     "hold": 1.0
+    }
+   ]
+  },
+  {
+   "id": "s02_birth",
+   "plate": "riverbank_dawn",
+   "beat": "Dawn: a bloom of real color between them; Grokkert opens his eyes; title",
+   "items": [
+    {
+     "cue": "in"
+    },
+    {
+     "hold": 1.0
+    },
+    {
+     "line": "N03",
+     "gap": 1.0,
+     "cues": {
+      "born": "welcomed",
+      "world": "world",
+      "name": "Grokkert"
+     }
+    },
+    {
+     "line": "N04",
+     "gap": 0.4,
+     "cues": {
+      "begins": "begins"
+     }
+    },
+    {
+     "cue": "title"
+    },
+    {
+     "hold": 4.0
+    },
+    {
+     "cue": "out"
+    },
+    {
+     "hold": 0.6
+    }
+   ]
+  },
+  {
+   "id": "s03_special",
+   "plate": null,
+   "beat": "Displayed like a prized stone; each 'but not too' gets a detail",
+   "items": [
+    {
+     "cue": "in"
+    },
+    {
+     "hold": 0.8
+    },
+    {
+     "line": "N05",
+     "gap": 0.7,
+     "cues": {
+      "special": "special",
+      "pounds": "pounds"
+     }
+    },
+    {
+     "line": "N06a",
+     "gap": 0.5,
+     "cues": {
+      "hard": "hard"
+     }
+    },
+    {
+     "line": "N06b",
+     "gap": 0.5,
+     "cues": {
+      "shiny": "Shiny"
+     }
+    },
+    {
+     "line": "N06c",
+     "gap": 0.5,
+     "cues": {
+      "angular": "Angular"
+     }
+    },
+    {
+     "line": "N06d",
+     "gap": 0.7,
+     "cues": {
+      "veins": "veins",
+      "gaudy": "gaudy"
+     }
+    },
+    {
+     "line": "N07",
+     "gap": 1.3,
+     "cues": {
+      "wonderful": "wonderful",
+      "lucky": "lucky"
+     }
+    },
+    {
+     "cue": "out"
+    },
+    {
+     "hold": 0.4
+    }
+   ]
+  },
+  {
+   "id": "s04_gift",
+   "plate": "garden_moss",
+   "beat": "Age three: his gold flows like ink through water into a plain neighbor",
+   "items": [
+    {
+     "cue": "in"
+    },
+    {
+     "hold": 1.6
+    },
+    {
+     "line": "N08",
+     "gap": 0.6,
+     "cues": {
+      "gave": "gave",
+      "gold": "gold",
+      "none": "none"
+     }
+    },
+    {
+     "line": "G01",
+     "gap": 0.9,
+     "cues": {
+      "share": "share"
+     }
+    },
+    {
+     "line": "N09",
+     "gap": 1.4
+    },
+    {
+     "cue": "out"
+    },
+    {
+     "hold": 0.6
+    }
+   ]
+  },
+  {
+   "id": "s05_lucky",
+   "plate": "village_field",
+   "beat": "He looks from his own shine to the cracked rocks around him; his posture sinks",
+   "items": [
+    {
+     "cue": "in"
+    },
+    {
+     "hold": 1.0
+    },
+    {
+     "line": "N10",
+     "gap": 0.8,
+     "cues": {
+      "lucky": "lucky",
+      "guilty": "guilty"
+     }
+    },
+    {
+     "line": "N11",
+     "gap": 1.0,
+     "cues": {
+      "decided": "decided",
+      "better": "better"
+     }
+    },
+    {
+     "cue": "out"
+    },
+    {
+     "hold": 0.4
+    }
+   ]
+  },
+  {
+   "id": "s06_racing",
+   "plate": "montage_scroll",
+   "beat": "He raced through his life: the fast montage",
+   "items": [
+    {
+     "cue": "in"
+    },
+    {
+     "hold": 0.4
+    },
+    {
+     "line": "N12",
+     "gap": 0.2,
+     "cues": {
+      "essence": "essence",
+      "raced": "raced"
+     }
+    },
+    {
+     "cue": "v1"
+    },
+    {
+     "hold": 3.0
+    },
+    {
+     "cue": "v2"
+    },
+    {
+     "hold": 3.0
+    },
+    {
+     "cue": "v3"
+    },
+    {
+     "hold": 3.0
+    },
+    {
+     "cue": "v4"
+    },
+    {
+     "hold": 3.2
+    },
+    {
+     "cue": "v5"
+    },
+    {
+     "hold": 3.0
+    },
+    {
+     "cue": "v6"
+    },
+    {
+     "hold": 3.0
+    },
+    {
+     "cue": "v7"
+    },
+    {
+     "hold": 3.0
+    },
+    {
+     "cue": "out"
+    },
+    {
+     "hold": 0.5
+    }
+   ]
+  },
+  {
+   "id": "s07_belike",
+   "plate": "village_field",
+   "beat": "'Grow up and be like Grokkert'",
+   "items": [
+    {
+     "cue": "in"
+    },
+    {
+     "hold": 1.0
+    },
+    {
+     "line": "P01",
+     "gap": 0.8,
+     "cues": {
+      "like": "like",
+      "happy": "happy"
+     }
+    },
+    {
+     "cue": "sideeye"
+    },
+    {
+     "hold": 0.6
+    },
+    {
+     "line": "N13",
+     "gap": 1.6
+    },
+    {
+     "cue": "out"
+    },
+    {
+     "hold": 0.4
+    }
+   ]
+  },
+  {
+   "id": "s08_spring",
+   "plate": "creek_A",
+   "beat": "Spring: a lost, crying child; his iron red becomes a compass",
+   "items": [
+    {
+     "cue": "in"
+    },
+    {
+     "hold": 5.0
+    },
+    {
+     "line": "N14",
+     "gap": 0.9,
+     "cues": {
+      "human": "human",
+      "lost": "lost"
+     }
+    },
+    {
+     "cue": "silence"
+    },
+    {
+     "hold": 1.4
+    },
+    {
+     "cue": "compass"
+    },
+    {
+     "hold": 3.8
+    },
+    {
+     "line": "N15",
+     "gap": 0.4,
+     "cues": {
+      "idea": "idea",
+      "heard": "heard"
+     }
+    },
+    {
+     "hold": 1.7
+    },
+    {
+     "cue": "beam"
+    },
+    {
+     "hold": 0.6
+    },
+    {
+     "line": "B01",
+     "gap": 0.7
+    },
+    {
+     "line": "N16",
+     "gap": 0.6
+    },
+    {
+     "cue": "runoff"
+    },
+    {
+     "hold": 2.6
+    },
+    {
+     "cue": "out"
+    },
+    {
+     "hold": 0.5
+    }
+   ]
+  },
+  {
+   "id": "s09_waiting",
+   "plate": "creek_A",
+   "beat": "He waits by the creek; mist bands pass; spring turns to summer",
+   "items": [
+    {
+     "cue": "in"
+    },
+    {
+     "hold": 1.0
+    },
+    {
+     "line": "N17",
+     "gap": 0.5
+    },
+    {
+     "cue": "mist"
+    },
+    {
+     "hold": 4.0
+    },
+    {
+     "cue": "out"
+    },
+    {
+     "hold": 0.5
+    }
+   ]
+  },
+  {
+   "id": "s10_summer",
+   "plate": "creek_summer",
+   "beat": "Summer: the teenager sits on him and talks; the last turquoise becomes a pendant",
+   "items": [
+    {
+     "cue": "in"
+    },
+    {
+     "hold": 2.0
+    },
+    {
+     "line": "N18",
+     "gap": 0.5,
+     "cues": {
+      "back": "back",
+      "larger": "larger",
+      "his": "unmistakably"
+     }
+    },
+    {
+     "line": "N19",
+     "gap": 0.9,
+     "cues": {
+      "sat": "sat",
+      "talked": "talked",
+      "girl": "girl"
+     }
+    },
+    {
+     "cue": "pendant"
+    },
+    {
+     "hold": 3.4
+    },
+    {
+     "line": "B02",
+     "gap": 1.2
+    },
+    {
+     "cue": "leave"
+    },
+    {
+     "hold": 2.0
+    },
+    {
+     "cue": "out"
+    },
+    {
+     "hold": 0.5
+    }
+   ]
+  },
+  {
+   "id": "s11_autumn",
+   "plate": "creek_autumn",
+   "beat": "Autumn: the man; the last gold and silver become ingots",
+   "items": [
+    {
+     "cue": "in"
+    },
+    {
+     "hold": 1.6
+    },
+    {
+     "line": "N20",
+     "gap": 0.5,
+     "cues": {
+      "man": "man"
+     }
+    },
+    {
+     "line": "M01",
+     "gap": 0.9,
+     "cues": {
+      "help": "help",
+      "enough": "enough"
+     }
+    },
+    {
+     "cue": "ingots"
+    },
+    {
+     "hold": 3.8
+    },
+    {
+     "line": "M02",
+     "gap": 0.7
+    },
+    {
+     "line": "N21",
+     "gap": 1.6,
+     "cues": {
+      "smiled": "smiled"
+     }
+    },
+    {
+     "cue": "out"
+    },
+    {
+     "hold": 0.5
+    }
+   ]
+  },
+  {
+   "id": "s12_fading",
+   "plate": "creek_late",
+   "beat": "Seasons pass over him; he fades to a thin wash, then mostly line",
+   "items": [
+    {
+     "cue": "in"
+    },
+    {
+     "hold": 1.2
+    },
+    {
+     "line": "N22",
+     "gap": 0.7,
+     "cues": {
+      "withered": "withered",
+      "faded": "faded"
+     }
+    },
+    {
+     "line": "N23",
+     "gap": 1.8,
+     "cues": {
+      "smile": "smile"
+     }
+    },
+    {
+     "cue": "out"
+    },
+    {
+     "hold": 0.4
+    }
+   ]
+  },
+  {
+   "id": "s13_blessed",
+   "plate": "creek_late",
+   "beat": "'I have been so blessed.' He closes his eyes.",
+   "items": [
+    {
+     "cue": "in"
+    },
+    {
+     "hold": 2.2
+    },
+    {
+     "line": "N24",
+     "gap": 1.3
+    },
+    {
+     "line": "G02",
+     "gap": 1.4
+    },
+    {
+     "line": "N25",
+     "gap": 0.2,
+     "cues": {
+      "closed": "closed",
+      "never": "never"
+     }
+    },
+    {
+     "cue": "silence"
+    },
+    {
+     "hold": 2.4
+    },
+    {
+     "cue": "out"
+    }
+   ]
+  },
+  {
+   "id": "s14_rain",
+   "plate": "creek_late",
+   "beat": "The rain lifts the painting off the page",
+   "items": [
+    {
+     "cue": "drop1"
+    },
+    {
+     "hold": 1.6
+    },
+    {
+     "cue": "rain"
+    },
+    {
+     "hold": 9.0
+    },
+    {
+     "cue": "flow"
+    },
+    {
+     "hold": 7.0
+    },
+    {
+     "cue": "dry"
+    },
+    {
+     "hold": 4.0
+    },
+    {
+     "cue": "out"
+    }
+   ]
+  },
+  {
+   "id": "s15_white",
+   "plate": null,
+   "beat": "Unending white. The Voice asks.",
+   "items": [
+    {
+     "cue": "in"
+    },
+    {
+     "hold": 4.0
+    },
+    {
+     "line": "N26",
+     "gap": 1.4,
+     "cues": {
+      "white": "white",
+      "noeyes": "longer"
+     }
+    },
+    {
+     "line": "V01",
+     "gap": 0.6
+    },
+    {
+     "line": "V02",
+     "gap": 0.9,
+     "cues": {
+      "son": "son"
+     }
+    },
+    {
+     "line": "G03",
+     "gap": 0.2
+    },
+    {
+     "cue": "smile"
+    },
+    {
+     "hold": 1.2
+    },
+    {
+     "line": "V03",
+     "gap": 0.7
+    },
+    {
+     "line": "V04",
+     "gap": 1.6,
+     "cues": {
+      "happy1": "happy"
+     }
+    },
+    {
+     "line": "G04",
+     "gap": 1.2
+    },
+    {
+     "line": "V05",
+     "gap": 1.3
+    },
+    {
+     "line": "G05",
+     "gap": 0.9
+    },
+    {
+     "line": "V06",
+     "gap": 0.1
+    },
+    {
+     "cue": "longpause"
+    },
+    {
+     "hold": 4.5
+    },
+    {
+     "line": "V07",
+     "gap": 1.3
+    },
+    {
+     "line": "G06",
+     "gap": 0.9
+    },
+    {
+     "line": "V08",
+     "gap": 1.1
+    },
+    {
+     "line": "G07",
+     "gap": 0.9
+    },
+    {
+     "line": "V09",
+     "gap": 1.8
+    },
+    {
+     "line": "V10",
+     "gap": 0.1,
+     "cues": {
+      "want": "want",
+      "self": "yourself"
+     }
+    },
+    {
+     "cue": "eternity"
+    },
+    {
+     "hold": 3.8
+    },
+    {
+     "line": "G08",
+     "gap": 0.1
+    },
+    {
+     "cue": "out"
+    }
+   ]
+  },
+  {
+   "id": "s16_tear",
+   "plate": null,
+   "beat": "A tear of clear water on the white page",
+   "items": [
+    {
+     "cue": "fall"
+    },
+    {
+     "hold": 0.8
+    },
+    {
+     "cue": "land"
+    },
+    {
+     "hold": 9.5
+    },
+    {
+     "cue": "out"
+    },
+    {
+     "hold": 1.0
+    }
+   ]
+  },
+  {
+   "id": "s17_credits",
+   "plate": null,
+   "beat": "Credits in sumi on paper",
+   "items": [
+    {
+     "cue": "in"
+    },
+    {
+     "hold": 14.0
+    },
+    {
+     "cue": "out"
+    }
+   ]
+  }
+ ]
+}

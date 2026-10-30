@@ -1,0 +1,6 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    { "name": "grokkert-engine", "runtimeExecutable": "node", "runtimeArgs": ["tools/server.mjs"], "port": 8766, "autoPort": true }
+  ]
+}

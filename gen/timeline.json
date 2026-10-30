@@ -1,0 +1,3901 @@
+{
+ "fps": 24,
+ "dur": 421.327,
+ "scenes": [
+  {
+   "id": "s00_open",
+   "plate": "riverbank_dusk",
+   "beat": "Water: a drop on blank washi blooms into two rocks by a river",
+   "t0": 0.0,
+   "t1": 20.277,
+   "cues": {
+    "start": 0.0,
+    "drop": 1.3,
+    "bloom": 1.9,
+    "lovely": 6.451,
+    "wonderful": 8.331,
+    "loved": 10.351,
+    "line:N01": 4.5,
+    "end:N01": 12.374,
+    "nag": 13.328,
+    "part": 14.888,
+    "ask": 15.948,
+    "wife": 17.108,
+    "line:N02": 13.074,
+    "end:N02": 17.677,
+    "out": 19.077
+   }
+  },
+  {
+   "id": "s01_wedding",
+   "plate": "riverbank_night",
+   "beat": "A simple ceremony: the rope ties them, moonlight, pebble guests",
+   "t0": 20.277,
+   "t1": 29.877,
+   "cues": {
+    "in": 20.277,
+    "rope": 21.477,
+    "shide": 24.677,
+    "guests": 26.277,
+    "out": 28.877
+   }
+  },
+  {
+   "id": "s02_birth",
+   "plate": "riverbank_dawn",
+   "beat": "Dawn: a bloom of real color between them; Grokkert opens his eyes; title",
+   "t0": 29.877,
+   "t1": 44.846,
+   "cues": {
+    "in": 29.877,
+    "born": 32.378,
+    "world": 34.458,
+    "name": 35.518,
+    "line:N03": 30.877,
+    "end:N03": 36.102,
+    "begins": 38.919,
+    "line:N04": 37.102,
+    "end:N04": 39.846,
+    "title": 40.246,
+    "out": 44.246
+   }
+  },
+  {
+   "id": "s03_special",
+   "plate": null,
+   "beat": "Displayed like a prized stone; each 'but not too' gets a detail",
+   "t0": 44.846,
+   "t1": 71.963,
+   "cues": {
+    "in": 44.846,
+    "special": 46.465,
+    "pounds": 50.165,
+    "line:N05": 45.646,
+    "end:N05": 50.919,
+    "hard": 51.856,
+    "line:N06a": 51.619,
+    "end:N06a": 54.265,
+    "shiny": 54.728,
+    "line:N06b": 54.765,
+    "end:N06b": 57.385,
+    "angular": 57.863,
+    "line:N06c": 57.885,
+    "end:N06c": 60.47,
+    "veins": 61.273,
+    "gaudy": 64.853,
+    "line:N06d": 60.97,
+    "end:N06d": 65.445,
+    "wonderful": 67.521,
+    "lucky": 69.261,
+    "line:N07": 66.145,
+    "end:N07": 70.263,
+    "out": 71.563
+   }
+  },
+  {
+   "id": "s04_gift",
+   "plate": "garden_moss",
+   "beat": "Age three: his gold flows like ink through water into a plain neighbor",
+   "t0": 71.963,
+   "t1": 88.791,
+   "cues": {
+    "in": 71.963,
+    "gave": 75.315,
+    "gold": 76.155,
+    "none": 78.415,
+    "line:N08": 73.563,
+    "end:N08": 78.902,
+    "share": 80.648,
+    "line:G01": 79.502,
+    "end:G01": 84.75,
+    "line:N09": 85.65,
+    "end:N09": 86.791,
+    "out": 88.191
+   }
+  },
+  {
+   "id": "s05_lucky",
+   "plate": "village_field",
+   "beat": "He looks from his own shine to the cracked rocks around him; his posture sinks",
+   "t0": 88.791,
+   "t1": 102.574,
+   "cues": {
+    "in": 88.791,
+    "lucky": 91.234,
+    "guilty": 92.894,
+    "line:N10": 89.791,
+    "end:N10": 95.46,
+    "decided": 96.786,
+    "better": 99.246,
+    "line:N11": 96.26,
+    "end:N11": 101.174,
+    "out": 102.174
+   }
+  },
+  {
+   "id": "s06_racing",
+   "plate": "montage_scroll",
+   "beat": "He raced through his life: the fast montage",
+   "t0": 102.574,
+   "t1": 130.605,
+   "cues": {
+    "in": 102.574,
+    "essence": 103.89,
+    "raced": 107.19,
+    "line:N12": 102.974,
+    "end:N12": 108.705,
+    "v1": 108.905,
+    "v2": 111.905,
+    "v3": 114.905,
+    "v4": 117.905,
+    "v5": 121.105,
+    "v6": 124.105,
+    "v7": 127.105,
+    "out": 130.105
+   }
+  },
+  {
+   "id": "s07_belike",
+   "plate": "village_field",
+   "beat": "'Grow up and be like Grokkert'",
+   "t0": 130.605,
+   "t1": 142.193,
+   "cues": {
+    "in": 130.605,
+    "like": 132.526,
+    "happy": 134.886,
+    "line:P01": 131.605,
+    "end:P01": 135.842,
+    "sideeye": 136.642,
+    "line:N13": 137.242,
+    "end:N13": 140.193,
+    "out": 141.793
+   }
+  },
+  {
+   "id": "s08_spring",
+   "plate": "creek_A",
+   "beat": "Spring: a lost, crying child; his iron red becomes a compass",
+   "t0": 142.193,
+   "t1": 176.988,
+   "cues": {
+    "in": 142.193,
+    "human": 151.703,
+    "lost": 153.903,
+    "line:N14": 147.193,
+    "end:N14": 154.944,
+    "silence": 155.844,
+    "compass": 157.244,
+    "idea": 164.551,
+    "heard": 166.351,
+    "line:N15": 161.044,
+    "end:N15": 166.956,
+    "beam": 169.056,
+    "line:B01": 169.656,
+    "end:B01": 171.168,
+    "line:N16": 171.868,
+    "end:N16": 173.288,
+    "runoff": 173.888,
+    "out": 176.488
+   }
+  },
+  {
+   "id": "s09_waiting",
+   "plate": "creek_A",
+   "beat": "He waits by the creek; mist bands pass; spring turns to summer",
+   "t0": 176.988,
+   "t1": 186.781,
+   "cues": {
+    "in": 176.988,
+    "line:N17": 177.988,
+    "end:N17": 181.781,
+    "mist": 182.281,
+    "out": 186.281
+   }
+  },
+  {
+   "id": "s10_summer",
+   "plate": "creek_summer",
+   "beat": "Summer: the teenager sits on him and talks; the last turquoise becomes a pendant",
+   "t0": 186.781,
+   "t1": 210.931,
+   "cues": {
+    "in": 186.781,
+    "back": 190.633,
+    "larger": 191.893,
+    "his": 193.253,
+    "line:N18": 188.781,
+    "end:N18": 195.351,
+    "sat": 195.946,
+    "talked": 197.886,
+    "girl": 199.586,
+    "line:N19": 195.851,
+    "end:N19": 200.122,
+    "pendant": 201.022,
+    "line:B02": 204.422,
+    "end:B02": 207.231,
+    "leave": 208.431,
+    "out": 210.431
+   }
+  },
+  {
+   "id": "s11_autumn",
+   "plate": "creek_autumn",
+   "beat": "Autumn: the man; the last gold and silver become ingots",
+   "t0": 210.931,
+   "t1": 241.651,
+   "cues": {
+    "in": 210.931,
+    "man": 216.844,
+    "line:N20": 212.531,
+    "end:N20": 217.602,
+    "help": 218.389,
+    "enough": 221.369,
+    "line:M01": 218.102,
+    "end:M01": 223.865,
+    "ingots": 224.765,
+    "line:M02": 228.565,
+    "end:M02": 237.347,
+    "smiled": 238.664,
+    "line:N21": 238.047,
+    "end:N21": 239.551,
+    "out": 241.151
+   }
+  },
+  {
+   "id": "s12_fading",
+   "plate": "creek_late",
+   "beat": "Seasons pass over him; he fades to a thin wash, then mostly line",
+   "t0": 241.651,
+   "t1": 257.602,
+   "cues": {
+    "in": 241.651,
+    "withered": 247.055,
+    "faded": 249.215,
+    "line:N22": 242.851,
+    "end:N22": 250.033,
+    "smile": 251.729,
+    "line:N23": 250.733,
+    "end:N23": 255.402,
+    "out": 257.202
+   }
+  },
+  {
+   "id": "s13_blessed",
+   "plate": "creek_late",
+   "beat": "'I have been so blessed.' He closes his eyes.",
+   "t0": 257.602,
+   "t1": 273.019,
+   "cues": {
+    "in": 257.602,
+    "line:N24": 259.802,
+    "end:N24": 262.619,
+    "line:G02": 263.919,
+    "end:G02": 265.564,
+    "closed": 267.38,
+    "never": 269.26,
+    "line:N25": 266.964,
+    "end:N25": 270.419,
+    "silence": 270.619,
+    "out": 273.019
+   }
+  },
+  {
+   "id": "s14_rain",
+   "plate": "creek_late",
+   "beat": "The rain lifts the painting off the page",
+   "t0": 273.019,
+   "t1": 294.619,
+   "cues": {
+    "drop1": 273.019,
+    "rain": 274.619,
+    "flow": 283.619,
+    "dry": 290.619,
+    "out": 294.619
+   }
+  },
+  {
+   "id": "s15_white",
+   "plate": null,
+   "beat": "Unending white. The Voice asks.",
+   "t0": 294.619,
+   "t1": 396.027,
+   "cues": {
+    "in": 294.619,
+    "white": 301.09,
+    "noeyes": 303.91,
+    "line:N26": 298.619,
+    "end:N26": 305.299,
+    "line:V01": 306.699,
+    "end:V01": 314.056,
+    "son": 323.496,
+    "line:V02": 314.656,
+    "end:V02": 323.747,
+    "line:G03": 324.647,
+    "end:G03": 325.506,
+    "smile": 325.706,
+    "line:V03": 326.906,
+    "end:V03": 334.827,
+    "happy1": 338.082,
+    "line:V04": 335.527,
+    "end:V04": 338.766,
+    "line:G04": 340.366,
+    "end:G04": 347.473,
+    "line:V05": 348.673,
+    "end:V05": 350.162,
+    "line:G05": 351.462,
+    "end:G05": 355.614,
+    "line:V06": 356.514,
+    "end:V06": 357.24,
+    "longpause": 357.34,
+    "line:V07": 361.84,
+    "end:V07": 365.409,
+    "line:G06": 366.709,
+    "end:G06": 368.853,
+    "line:V08": 369.753,
+    "end:V08": 372.61,
+    "line:G07": 373.71,
+    "end:G07": 375.179,
+    "line:V09": 376.079,
+    "end:V09": 376.812,
+    "want": 386.131,
+    "self": 389.611,
+    "line:V10": 378.612,
+    "end:V10": 390.383,
+    "eternity": 390.483,
+    "line:G08": 394.283,
+    "end:G08": 395.927,
+    "out": 396.027
+   }
+  },
+  {
+   "id": "s16_tear",
+   "plate": null,
+   "beat": "A tear of clear water on the white page",
+   "t0": 396.027,
+   "t1": 407.327,
+   "cues": {
+    "fall": 396.027,
+    "land": 396.827,
+    "out": 406.327
+   }
+  },
+  {
+   "id": "s17_credits",
+   "plate": null,
+   "beat": "Credits in sumi on paper",
+   "t0": 407.327,
+   "t1": 421.327,
+   "cues": {
+    "in": 407.327,
+    "out": 421.327
+   }
+  }
+ ],
+ "lines": [
+  {
+   "id": "N01",
+   "who": "NARRATOR",
+   "file": "gen/voices/lines/N01_t1.wav",
+   "t_file": 4.471,
+   "t0": 4.5,
+   "t1": 12.374,
+   "text": "Once upon a time, there was a lovely girl rock, and a wonderful boy rock, who loved each other very much.",
+   "scene": "s00_open",
+   "words": [
+    [
+     "Once",
+     4.471,
+     4.751
+    ],
+    [
+     "upon",
+     4.751,
+     5.051
+    ],
+    [
+     "a",
+     5.051,
+     5.231
+    ],
+    [
+     "time,",
+     5.231,
+     5.671
+    ],
+    [
+     "there",
+     6.051,
+     6.171
+    ],
+    [
+     "was",
+     6.171,
+     6.311
+    ],
+    [
+     "a",
+     6.311,
+     6.491
+    ],
+    [
+     "lovely",
+     6.491,
+     7.031
+    ],
+    [
+     "girl",
+     7.031,
+     7.371
+    ],
+    [
+     "rock",
+     7.371,
+     7.731
+    ],
+    [
+     "and",
+     7.731,
+     8.211
+    ],
+    [
+     "a",
+     8.211,
+     8.371
+    ],
+    [
+     "wonderful",
+     8.371,
+     8.931
+    ],
+    [
+     "boy",
+     8.931,
+     9.491
+    ],
+    [
+     "rock",
+     9.491,
+     9.951
+    ],
+    [
+     "who",
+     9.951,
+     10.391
+    ],
+    [
+     "loved",
+     10.391,
+     10.791
+    ],
+    [
+     "each",
+     10.791,
+     11.011
+    ],
+    [
+     "other",
+     11.011,
+     11.291
+    ],
+    [
+     "very",
+     11.291,
+     11.731
+    ],
+    [
+     "much.",
+     11.731,
+     12.151
+    ]
+   ]
+  },
+  {
+   "id": "N02",
+   "who": "NARRATOR",
+   "file": "gen/voices/lines/N02_t1.wav",
+   "t_file": 12.988,
+   "t0": 13.074,
+   "t1": 17.677,
+   "text": "After much nagging on her part... he asked her to be his wife.",
+   "scene": "s00_open",
+   "words": [
+    [
+     "After",
+     12.988,
+     13.368
+    ],
+    [
+     "much",
+     13.368,
+     13.808
+    ],
+    [
+     "nagging",
+     13.808,
+     14.408
+    ],
+    [
+     "on",
+     14.408,
+     14.688
+    ],
+    [
+     "her",
+     14.688,
+     14.928
+    ],
+    [
+     "part,",
+     14.928,
+     15.388
+    ],
+    [
+     "he",
+     15.828,
+     15.988
+    ],
+    [
+     "asked",
+     15.988,
+     16.328
+    ],
+    [
+     "her",
+     16.328,
+     16.588
+    ],
+    [
+     "to",
+     16.588,
+     16.748
+    ],
+    [
+     "be",
+     16.748,
+     16.948
+    ],
+    [
+     "his",
+     16.948,
+     17.148
+    ],
+    [
+     "wife.",
+     17.148,
+     17.448
+    ]
+   ]
+  },
+  {
+   "id": "N03",
+   "who": "NARRATOR",
+   "file": "gen/voices/lines/N03_t1.wav",
+   "t_file": 30.778,
+   "t0": 30.877,
+   "t1": 36.102,
+   "text": "A few years later, they welcomed their first son into the world. Grokkert.",
+   "scene": "s02_birth",
+   "words": [
+    [
+     "A",
+     30.778,
+     30.958
+    ],
+    [
+     "few",
+     30.958,
+     31.178
+    ],
+    [
+     "years",
+     31.178,
+     31.458
+    ],
+    [
+     "later,",
+     31.458,
+     31.938
+    ],
+    [
+     "they",
+     32.298,
+     32.418
+    ],
+    [
+     "welcomed",
+     32.418,
+     32.838
+    ],
+    [
+     "their",
+     32.838,
+     33.138
+    ],
+    [
+     "first",
+     33.138,
+     33.558
+    ],
+    [
+     "son",
+     33.558,
+     33.958
+    ],
+    [
+     "into",
+     33.958,
+     34.318
+    ],
+    [
+     "the",
+     34.318,
+     34.498
+    ],
+    [
+     "world,",
+     34.498,
+     34.898
+    ],
+    [
+     "Grokkert.",
+     35.558,
+     36.018
+    ]
+   ]
+  },
+  {
+   "id": "N04",
+   "who": "NARRATOR",
+   "file": "gen/voices/lines/N04_t1.wav",
+   "t_file": 37.079,
+   "t0": 37.102,
+   "t1": 39.846,
+   "text": "And this is where our story begins.",
+   "scene": "s02_birth",
+   "words": [
+    [
+     "And",
+     37.079,
+     37.319
+    ],
+    [
+     "this",
+     37.319,
+     37.699
+    ],
+    [
+     "is",
+     37.699,
+     38.119
+    ],
+    [
+     "where",
+     38.119,
+     38.399
+    ],
+    [
+     "our",
+     38.399,
+     38.619
+    ],
+    [
+     "story",
+     38.619,
+     38.959
+    ],
+    [
+     "begins.",
+     38.959,
+     39.499
+    ]
+   ]
+  },
+  {
+   "id": "N05",
+   "who": "NARRATOR",
+   "file": "gen/voices/lines/N05_t1.wav",
+   "t_file": 45.605,
+   "t0": 45.646,
+   "t1": 50.919,
+   "text": "Grokkert was special. He was born exactly five hundred pounds.",
+   "scene": "s03_special",
+   "words": [
+    [
+     "Grokkert",
+     45.605,
+     46.205
+    ],
+    [
+     "was",
+     46.205,
+     46.505
+    ],
+    [
+     "special.",
+     46.505,
+     47.125
+    ],
+    [
+     "He",
+     47.745,
+     47.925
+    ],
+    [
+     "was",
+     47.925,
+     48.105
+    ],
+    [
+     "born",
+     48.105,
+     48.405
+    ],
+    [
+     "exactly",
+     48.405,
+     49.225
+    ],
+    [
+     "500",
+     49.225,
+     50.205
+    ],
+    [
+     "pounds.",
+     50.205,
+     50.605
+    ]
+   ]
+  },
+  {
+   "id": "N06a",
+   "who": "NARRATOR",
+   "file": "gen/voices/lines/N06a_t1.wav",
+   "t_file": 51.556,
+   "t0": 51.619,
+   "t1": 54.265,
+   "text": "He was hard, but not too hard.",
+   "scene": "s03_special",
+   "words": [
+    [
+     "He",
+     51.556,
+     51.736
+    ],
+    [
+     "was",
+     51.736,
+     51.896
+    ],
+    [
+     "hard,",
+     51.896,
+     52.416
+    ],
+    [
+     "but",
+     52.816,
+     53.036
+    ],
+    [
+     "not",
+     53.036,
+     53.396
+    ],
+    [
+     "too",
+     53.396,
+     53.776
+    ],
+    [
+     "hard.",
+     53.776,
+     54.136
+    ]
+   ]
+  },
+  {
+   "id": "N06b",
+   "who": "NARRATOR",
+   "file": "gen/voices/lines/N06b_t1.wav",
+   "t_file": 54.728,
+   "t0": 54.765,
+   "t1": 57.385,
+   "text": "Shiny, but not too shiny.",
+   "scene": "s03_special",
+   "words": [
+    [
+     "Shiny,",
+     54.728,
+     55.248
+    ],
+    [
+     "but",
+     55.768,
+     55.948
+    ],
+    [
+     "not",
+     55.948,
+     56.348
+    ],
+    [
+     "too",
+     56.348,
+     56.728
+    ],
+    [
+     "shiny.",
+     56.728,
+     57.108
+    ]
+   ]
+  },
+  {
+   "id": "N06c",
+   "who": "NARRATOR",
+   "file": "gen/voices/lines/N06c_t1.wav",
+   "t_file": 57.863,
+   "t0": 57.885,
+   "t1": 60.47,
+   "text": "Angular, but not too angular.",
+   "scene": "s03_special",
+   "words": [
+    [
+     "Angular,",
+     57.863,
+     58.363
+    ],
+    [
+     "but",
+     58.863,
+     59.003
+    ],
+    [
+     "not",
+     59.003,
+     59.383
+    ],
+    [
+     "too",
+     59.383,
+     59.763
+    ],
+    [
+     "angular.",
+     59.763,
+     60.203
+    ]
+   ]
+  },
+  {
+   "id": "N06d",
+   "who": "NARRATOR",
+   "file": "gen/voices/lines/N06d_t1.wav",
+   "t_file": 60.933,
+   "t0": 60.97,
+   "t1": 65.445,
+   "text": "He had veins of precious ore, but not so much as to be gaudy.",
+   "scene": "s03_special",
+   "words": [
+    [
+     "He",
+     60.933,
+     61.093
+    ],
+    [
+     "had",
+     61.093,
+     61.313
+    ],
+    [
+     "veins",
+     61.313,
+     61.773
+    ],
+    [
+     "of",
+     61.773,
+     62.093
+    ],
+    [
+     "precious",
+     62.093,
+     62.593
+    ],
+    [
+     "awe,",
+     62.593,
+     63.093
+    ],
+    [
+     "but",
+     63.573,
+     63.673
+    ],
+    [
+     "not",
+     63.673,
+     63.873
+    ],
+    [
+     "so",
+     63.873,
+     64.113
+    ],
+    [
+     "much",
+     64.113,
+     64.373
+    ],
+    [
+     "as",
+     64.373,
+     64.613
+    ],
+    [
+     "to",
+     64.613,
+     64.753
+    ],
+    [
+     "be",
+     64.753,
+     64.893
+    ],
+    [
+     "gaudy.",
+     64.893,
+     65.393
+    ]
+   ]
+  },
+  {
+   "id": "N07",
+   "who": "NARRATOR",
+   "file": "gen/voices/lines/N07_t1.wav",
+   "t_file": 66.061,
+   "t0": 66.145,
+   "t1": 70.263,
+   "text": "In short, he was wonderful. What a lucky boy.",
+   "scene": "s03_special",
+   "words": [
+    [
+     "In",
+     66.061,
+     66.301
+    ],
+    [
+     "short,",
+     66.301,
+     66.681
+    ],
+    [
+     "he",
+     67.161,
+     67.321
+    ],
+    [
+     "was",
+     67.321,
+     67.561
+    ],
+    [
+     "wonderful.",
+     67.561,
+     68.221
+    ],
+    [
+     "What",
+     68.941,
+     69.101
+    ],
+    [
+     "a",
+     69.101,
+     69.301
+    ],
+    [
+     "lucky",
+     69.301,
+     69.721
+    ],
+    [
+     "boy.",
+     69.721,
+     70.121
+    ]
+   ]
+  },
+  {
+   "id": "N08",
+   "who": "NARRATOR",
+   "file": "gen/voices/lines/N08_t1.wav",
+   "t_file": 73.515,
+   "t0": 73.563,
+   "t1": 78.902,
+   "text": "When he was only three, he gave some of his gold to a neighbor who was born with none.",
+   "scene": "s04_gift",
+   "words": [
+    [
+     "When",
+     73.515,
+     73.695
+    ],
+    [
+     "he",
+     73.695,
+     73.855
+    ],
+    [
+     "was",
+     73.855,
+     74.015
+    ],
+    [
+     "only",
+     74.015,
+     74.355
+    ],
+    [
+     "three,",
+     74.355,
+     74.775
+    ],
+    [
+     "he",
+     75.255,
+     75.355
+    ],
+    [
+     "gave",
+     75.355,
+     75.575
+    ],
+    [
+     "some",
+     75.575,
+     75.875
+    ],
+    [
+     "of",
+     75.875,
+     76.015
+    ],
+    [
+     "his",
+     76.015,
+     76.195
+    ],
+    [
+     "gold",
+     76.195,
+     76.495
+    ],
+    [
+     "to",
+     76.495,
+     76.735
+    ],
+    [
+     "a",
+     76.735,
+     76.895
+    ],
+    [
+     "neighbour",
+     76.895,
+     77.175
+    ],
+    [
+     "who",
+     77.175,
+     77.675
+    ],
+    [
+     "was",
+     77.675,
+     77.835
+    ],
+    [
+     "born",
+     77.835,
+     78.175
+    ],
+    [
+     "with",
+     78.175,
+     78.455
+    ],
+    [
+     "none.",
+     78.455,
+     78.735
+    ]
+   ]
+  },
+  {
+   "id": "G01",
+   "who": "GROKKERT3",
+   "file": "gen/voices/lines/G01_t1.wav",
+   "t_file": 79.468,
+   "t0": 79.502,
+   "t1": 84.75,
+   "text": "I still have more to share. No one in this world should be left so haveless.",
+   "scene": "s04_gift",
+   "words": [
+    [
+     "I",
+     79.468,
+     79.648
+    ],
+    [
+     "still",
+     79.648,
+     79.948
+    ],
+    [
+     "have",
+     79.948,
+     80.188
+    ],
+    [
+     "more",
+     80.188,
+     80.468
+    ],
+    [
+     "to",
+     80.468,
+     80.688
+    ],
+    [
+     "share.",
+     80.688,
+     81.148
+    ],
+    [
+     "No",
+     81.768,
+     81.908
+    ],
+    [
+     "one",
+     81.908,
+     82.128
+    ],
+    [
+     "in",
+     82.128,
+     82.248
+    ],
+    [
+     "this",
+     82.248,
+     82.448
+    ],
+    [
+     "world",
+     82.448,
+     82.768
+    ],
+    [
+     "should",
+     82.768,
+     83.008
+    ],
+    [
+     "be",
+     83.008,
+     83.208
+    ],
+    [
+     "left",
+     83.208,
+     83.448
+    ],
+    [
+     "so",
+     83.448,
+     83.868
+    ],
+    [
+     "haveless.",
+     83.868,
+     84.568
+    ]
+   ]
+  },
+  {
+   "id": "N09",
+   "who": "NARRATOR",
+   "file": "gen/voices/lines/N09_t1.wav",
+   "t_file": 85.548,
+   "t0": 85.65,
+   "t1": 86.791,
+   "text": "Bless his soul.",
+   "scene": "s04_gift",
+   "words": [
+    [
+     "Bless",
+     85.548,
+     85.888
+    ],
+    [
+     "his",
+     85.888,
+     86.148
+    ],
+    [
+     "soul.",
+     86.148,
+     86.508
+    ]
+   ]
+  },
+  {
+   "id": "N10",
+   "who": "NARRATOR",
+   "file": "gen/voices/lines/N10_t1.wav",
+   "t_file": 89.754,
+   "t0": 89.791,
+   "t1": 95.46,
+   "text": "Grokkert could tell he was lucky. And he felt guilty, for being so special.",
+   "scene": "s05_lucky",
+   "words": [
+    [
+     "Grokkert",
+     89.754,
+     90.234
+    ],
+    [
+     "could",
+     90.234,
+     90.414
+    ],
+    [
+     "tell",
+     90.414,
+     90.794
+    ],
+    [
+     "he",
+     90.794,
+     91.094
+    ],
+    [
+     "was",
+     91.094,
+     91.274
+    ],
+    [
+     "lucky,",
+     91.274,
+     91.754
+    ],
+    [
+     "and",
+     92.374,
+     92.614
+    ],
+    [
+     "he",
+     92.614,
+     92.754
+    ],
+    [
+     "felt",
+     92.754,
+     92.934
+    ],
+    [
+     "guilty",
+     92.934,
+     93.574
+    ],
+    [
+     "for",
+     93.574,
+     94.134
+    ],
+    [
+     "being",
+     94.134,
+     94.354
+    ],
+    [
+     "so",
+     94.354,
+     94.674
+    ],
+    [
+     "special.",
+     94.674,
+     95.194
+    ]
+   ]
+  },
+  {
+   "id": "N11",
+   "who": "NARRATOR",
+   "file": "gen/voices/lines/N11_t1.wav",
+   "t_file": 96.206,
+   "t0": 96.26,
+   "t1": 101.174,
+   "text": "So he decided to make other people's lives a little better, whenever he could.",
+   "scene": "s05_lucky",
+   "words": [
+    [
+     "So",
+     96.206,
+     96.486
+    ],
+    [
+     "he",
+     96.486,
+     96.826
+    ],
+    [
+     "decided",
+     96.826,
+     97.186
+    ],
+    [
+     "to",
+     97.186,
+     97.506
+    ],
+    [
+     "make",
+     97.506,
+     97.666
+    ],
+    [
+     "other",
+     97.666,
+     98.046
+    ],
+    [
+     "people's",
+     98.046,
+     98.586
+    ],
+    [
+     "lives",
+     98.586,
+     98.846
+    ],
+    [
+     "a",
+     98.846,
+     99.086
+    ],
+    [
+     "little",
+     99.086,
+     99.286
+    ],
+    [
+     "better,",
+     99.286,
+     99.786
+    ],
+    [
+     "whenever",
+     100.166,
+     100.446
+    ],
+    [
+     "he",
+     100.446,
+     100.766
+    ],
+    [
+     "could.",
+     100.766,
+     101.026
+    ]
+   ]
+  },
+  {
+   "id": "N12",
+   "who": "NARRATOR",
+   "file": "gen/voices/lines/N12_t1.wav",
+   "t_file": 102.95,
+   "t0": 102.974,
+   "t1": 108.705,
+   "text": "It became his essence. And with singular focus, he raced through his life.",
+   "scene": "s06_racing",
+   "words": [
+    [
+     "It",
+     102.95,
+     103.11
+    ],
+    [
+     "became",
+     103.11,
+     103.55
+    ],
+    [
+     "his",
+     103.55,
+     103.93
+    ],
+    [
+     "essence,",
+     103.93,
+     104.53
+    ],
+    [
+     "and",
+     105.17,
+     105.41
+    ],
+    [
+     "with",
+     105.41,
+     105.55
+    ],
+    [
+     "singular",
+     105.55,
+     106.09
+    ],
+    [
+     "focus,",
+     106.09,
+     106.75
+    ],
+    [
+     "he",
+     107.17,
+     107.23
+    ],
+    [
+     "raced",
+     107.23,
+     107.65
+    ],
+    [
+     "through",
+     107.65,
+     107.99
+    ],
+    [
+     "his",
+     107.99,
+     108.21
+    ],
+    [
+     "life.",
+     108.21,
+     108.51
+    ]
+   ]
+  },
+  {
+   "id": "P01",
+   "who": "PARENT",
+   "file": "gen/voices/lines/P01_t1.wav",
+   "t_file": 131.566,
+   "t0": 131.605,
+   "t1": 135.842,
+   "text": "Grow up and be like Grokkert, and you'll live a long and happy life.",
+   "scene": "s07_belike",
+   "words": [
+    [
+     "Grow",
+     131.566,
+     131.846
+    ],
+    [
+     "up",
+     131.846,
+     132.126
+    ],
+    [
+     "and",
+     132.126,
+     132.386
+    ],
+    [
+     "be",
+     132.386,
+     132.566
+    ],
+    [
+     "like",
+     132.566,
+     132.806
+    ],
+    [
+     "Grokkert,",
+     132.806,
+     133.366
+    ],
+    [
+     "and",
+     133.646,
+     133.746
+    ],
+    [
+     "you'll",
+     133.746,
+     133.966
+    ],
+    [
+     "live",
+     133.966,
+     134.086
+    ],
+    [
+     "a",
+     134.086,
+     134.306
+    ],
+    [
+     "long",
+     134.306,
+     134.626
+    ],
+    [
+     "and",
+     134.626,
+     134.926
+    ],
+    [
+     "happy",
+     134.926,
+     135.266
+    ],
+    [
+     "life.",
+     135.266,
+     135.626
+    ]
+   ]
+  },
+  {
+   "id": "N13",
+   "who": "NARRATOR",
+   "file": "gen/voices/lines/N13_t1.wav",
+   "t_file": 137.19,
+   "t0": 137.242,
+   "t1": 140.193,
+   "text": "If only all of us could be like Grokkert.",
+   "scene": "s07_belike",
+   "words": [
+    [
+     "If",
+     137.19,
+     137.41
+    ],
+    [
+     "only",
+     137.41,
+     137.87
+    ],
+    [
+     "all",
+     137.87,
+     138.35
+    ],
+    [
+     "of",
+     138.35,
+     138.55
+    ],
+    [
+     "us",
+     138.55,
+     138.81
+    ],
+    [
+     "could",
+     138.81,
+     139.03
+    ],
+    [
+     "be",
+     139.03,
+     139.25
+    ],
+    [
+     "like",
+     139.25,
+     139.51
+    ],
+    [
+     "Grokkert.",
+     139.51,
+     140.11
+    ]
+   ]
+  },
+  {
+   "id": "N14",
+   "who": "NARRATOR",
+   "file": "gen/voices/lines/N14_t1.wav",
+   "t_file": 147.163,
+   "t0": 147.193,
+   "t1": 154.944,
+   "text": "One day, at his usual spot by the stream, Grokkert saw a human. The little human had lost his way.",
+   "scene": "s08_spring",
+   "words": [
+    [
+     "One",
+     147.163,
+     147.383
+    ],
+    [
+     "day,",
+     147.383,
+     147.763
+    ],
+    [
+     "at",
+     148.143,
+     148.243
+    ],
+    [
+     "his",
+     148.243,
+     148.423
+    ],
+    [
+     "usual",
+     148.423,
+     148.803
+    ],
+    [
+     "spot",
+     148.803,
+     149.263
+    ],
+    [
+     "by",
+     149.263,
+     149.523
+    ],
+    [
+     "the",
+     149.523,
+     149.703
+    ],
+    [
+     "stream,",
+     149.703,
+     150.163
+    ],
+    [
+     "Grokkert",
+     150.803,
+     151.163
+    ],
+    [
+     "saw",
+     151.163,
+     151.523
+    ],
+    [
+     "a",
+     151.523,
+     151.743
+    ],
+    [
+     "human.",
+     151.743,
+     152.063
+    ],
+    [
+     "The",
+     152.763,
+     152.883
+    ],
+    [
+     "little",
+     152.883,
+     153.143
+    ],
+    [
+     "human",
+     153.143,
+     153.623
+    ],
+    [
+     "had",
+     153.623,
+     153.943
+    ],
+    [
+     "lost",
+     153.943,
+     154.183
+    ],
+    [
+     "his",
+     154.183,
+     154.463
+    ],
+    [
+     "way.",
+     154.463,
+     154.803
+    ]
+   ]
+  },
+  {
+   "id": "N15",
+   "who": "NARRATOR",
+   "file": "gen/voices/lines/N15_t1.wav",
+   "t_file": 161.011,
+   "t0": 161.044,
+   "t1": 166.956,
+   "text": "How did a rock call to a human? I have no idea. But the boy heard.",
+   "scene": "s08_spring",
+   "words": [
+    [
+     "How",
+     161.011,
+     161.251
+    ],
+    [
+     "did",
+     161.251,
+     161.431
+    ],
+    [
+     "a",
+     161.431,
+     161.611
+    ],
+    [
+     "rock",
+     161.611,
+     161.991
+    ],
+    [
+     "call",
+     161.991,
+     162.391
+    ],
+    [
+     "to",
+     162.391,
+     162.611
+    ],
+    [
+     "a",
+     162.611,
+     162.731
+    ],
+    [
+     "human?",
+     162.731,
+     163.211
+    ],
+    [
+     "I",
+     163.951,
+     164.091
+    ],
+    [
+     "have",
+     164.091,
+     164.291
+    ],
+    [
+     "no",
+     164.291,
+     164.591
+    ],
+    [
+     "idea,",
+     164.591,
+     165.091
+    ],
+    [
+     "but",
+     165.691,
+     165.931
+    ],
+    [
+     "the",
+     165.931,
+     166.091
+    ],
+    [
+     "boy",
+     166.091,
+     166.391
+    ],
+    [
+     "heard.",
+     166.391,
+     166.791
+    ]
+   ]
+  },
+  {
+   "id": "B01",
+   "who": "BOY7",
+   "file": "gen/voices/lines/B01_t1.wav",
+   "t_file": 169.547,
+   "t0": 169.656,
+   "t1": 171.168,
+   "text": "Thank you, Grokkert!",
+   "scene": "s08_spring",
+   "words": [
+    [
+     "Thank",
+     169.547,
+     170.007
+    ],
+    [
+     "you,",
+     170.007,
+     170.327
+    ],
+    [
+     "Grokkert.",
+     170.507,
+     171.027
+    ]
+   ]
+  },
+  {
+   "id": "N16",
+   "who": "NARRATOR",
+   "file": "gen/voices/lines/N16_t1.wav",
+   "t_file": 171.815,
+   "t0": 171.868,
+   "t1": 173.288,
+   "text": "Another soul helped.",
+   "scene": "s08_spring",
+   "words": [
+    [
+     "Another",
+     171.815,
+     172.275
+    ],
+    [
+     "soul",
+     172.275,
+     172.635
+    ],
+    [
+     "helped.",
+     172.635,
+     173.075
+    ]
+   ]
+  },
+  {
+   "id": "N17",
+   "who": "NARRATOR",
+   "file": "gen/voices/lines/N17_t1.wav",
+   "t_file": 177.889,
+   "t0": 177.988,
+   "t1": 181.781,
+   "text": "After that, Grokkert found himself at the creek more often.",
+   "scene": "s09_waiting",
+   "words": [
+    [
+     "After",
+     177.889,
+     178.249
+    ],
+    [
+     "that,",
+     178.249,
+     178.689
+    ],
+    [
+     "Grokkert",
+     179.169,
+     179.489
+    ],
+    [
+     "found",
+     179.489,
+     179.749
+    ],
+    [
+     "himself",
+     179.749,
+     180.229
+    ],
+    [
+     "at",
+     180.229,
+     180.469
+    ],
+    [
+     "the",
+     180.469,
+     180.609
+    ],
+    [
+     "creek",
+     180.609,
+     180.869
+    ],
+    [
+     "more",
+     180.869,
+     181.169
+    ],
+    [
+     "often.",
+     181.169,
+     181.529
+    ]
+   ]
+  },
+  {
+   "id": "N18",
+   "who": "NARRATOR",
+   "file": "gen/voices/lines/N18_t1.wav",
+   "t_file": 188.693,
+   "t0": 188.781,
+   "t1": 195.351,
+   "text": "And one day, the boy came back. Much larger now, but unmistakably his boy.",
+   "scene": "s10_summer",
+   "words": [
+    [
+     "And",
+     188.693,
+     188.913
+    ],
+    [
+     "one",
+     188.913,
+     189.153
+    ],
+    [
+     "day,",
+     189.153,
+     189.553
+    ],
+    [
+     "the",
+     189.933,
+     190.073
+    ],
+    [
+     "boy",
+     190.073,
+     190.353
+    ],
+    [
+     "came",
+     190.353,
+     190.673
+    ],
+    [
+     "back.",
+     190.673,
+     191.173
+    ],
+    [
+     "Much",
+     191.753,
+     191.933
+    ],
+    [
+     "larger",
+     191.933,
+     192.393
+    ],
+    [
+     "now,",
+     192.393,
+     192.773
+    ],
+    [
+     "but",
+     193.173,
+     193.293
+    ],
+    [
+     "unmistakably",
+     193.293,
+     194.393
+    ],
+    [
+     "his",
+     194.393,
+     194.793
+    ],
+    [
+     "boy.",
+     194.793,
+     195.213
+    ]
+   ]
+  },
+  {
+   "id": "N19",
+   "who": "NARRATOR",
+   "file": "gen/voices/lines/N19_t1.wav",
+   "t_file": 195.806,
+   "t0": 195.851,
+   "t1": 200.122,
+   "text": "He sat down on Grokkert, and he talked. There was a girl.",
+   "scene": "s10_summer",
+   "words": [
+    [
+     "He",
+     195.806,
+     195.986
+    ],
+    [
+     "sat",
+     195.986,
+     196.206
+    ],
+    [
+     "down",
+     196.206,
+     196.546
+    ],
+    [
+     "on",
+     196.546,
+     196.746
+    ],
+    [
+     "Grokkert",
+     196.746,
+     197.246
+    ],
+    [
+     "and",
+     197.246,
+     197.746
+    ],
+    [
+     "he",
+     197.746,
+     197.926
+    ],
+    [
+     "talked.",
+     197.926,
+     198.326
+    ],
+    [
+     "There",
+     199.086,
+     199.286
+    ],
+    [
+     "was",
+     199.286,
+     199.446
+    ],
+    [
+     "a",
+     199.446,
+     199.626
+    ],
+    [
+     "girl.",
+     199.626,
+     199.926
+    ]
+   ]
+  },
+  {
+   "id": "B02",
+   "who": "TEEN",
+   "file": "gen/voices/lines/B02_t1.wav",
+   "t_file": 204.401,
+   "t0": 204.422,
+   "t1": 207.231,
+   "text": "Thank you, Grokkert! This is perfect!",
+   "scene": "s10_summer",
+   "words": [
+    [
+     "Thank",
+     204.401,
+     204.801
+    ],
+    [
+     "you,",
+     204.801,
+     205.101
+    ],
+    [
+     "Grokkert.",
+     205.261,
+     205.641
+    ],
+    [
+     "This",
+     205.961,
+     206.121
+    ],
+    [
+     "is",
+     206.121,
+     206.341
+    ],
+    [
+     "perfect.",
+     206.341,
+     206.761
+    ]
+   ]
+  },
+  {
+   "id": "N20",
+   "who": "NARRATOR",
+   "file": "gen/voices/lines/N20_t1.wav",
+   "t_file": 212.424,
+   "t0": 212.531,
+   "t1": 217.602,
+   "text": "It was a few years before Grokkert saw him again. The boy was a man now.",
+   "scene": "s11_autumn",
+   "words": [
+    [
+     "It",
+     212.424,
+     212.624
+    ],
+    [
+     "was",
+     212.624,
+     212.764
+    ],
+    [
+     "a",
+     212.764,
+     212.944
+    ],
+    [
+     "few",
+     212.944,
+     213.164
+    ],
+    [
+     "years",
+     213.164,
+     213.524
+    ],
+    [
+     "before",
+     213.524,
+     214.044
+    ],
+    [
+     "Grokkert",
+     214.044,
+     214.484
+    ],
+    [
+     "saw",
+     214.484,
+     214.784
+    ],
+    [
+     "him",
+     214.784,
+     214.984
+    ],
+    [
+     "again.",
+     214.984,
+     215.344
+    ],
+    [
+     "The",
+     216.044,
+     216.164
+    ],
+    [
+     "boy",
+     216.164,
+     216.444
+    ],
+    [
+     "was",
+     216.444,
+     216.744
+    ],
+    [
+     "a",
+     216.744,
+     216.884
+    ],
+    [
+     "man",
+     216.884,
+     217.144
+    ],
+    [
+     "now.",
+     217.144,
+     217.504
+    ]
+   ]
+  },
+  {
+   "id": "M01",
+   "who": "MAN",
+   "file": "gen/voices/lines/M01_t1.wav",
+   "t_file": 218.009,
+   "t0": 218.102,
+   "t1": 223.865,
+   "text": "Can you help me, Grokkert? I work, but there's never enough. Is there anything you can do?",
+   "scene": "s11_autumn",
+   "words": [
+    [
+     "Can",
+     218.009,
+     218.289
+    ],
+    [
+     "you",
+     218.289,
+     218.429
+    ],
+    [
+     "help",
+     218.429,
+     218.709
+    ],
+    [
+     "me,",
+     218.709,
+     218.969
+    ],
+    [
+     "Grokkert?",
+     218.969,
+     219.389
+    ],
+    [
+     "I",
+     219.909,
+     220.089
+    ],
+    [
+     "work,",
+     220.089,
+     220.429
+    ],
+    [
+     "but",
+     220.669,
+     220.789
+    ],
+    [
+     "there's",
+     220.789,
+     221.109
+    ],
+    [
+     "never",
+     221.109,
+     221.409
+    ],
+    [
+     "enough.",
+     221.409,
+     221.769
+    ],
+    [
+     "Is",
+     222.529,
+     222.649
+    ],
+    [
+     "there",
+     222.649,
+     222.789
+    ],
+    [
+     "anything",
+     222.789,
+     223.149
+    ],
+    [
+     "you",
+     223.149,
+     223.409
+    ],
+    [
+     "can",
+     223.409,
+     223.549
+    ],
+    [
+     "do?",
+     223.549,
+     223.749
+    ]
+   ]
+  },
+  {
+   "id": "M02",
+   "who": "MAN",
+   "file": "gen/voices/lines/M02_t1.wav",
+   "t_file": 228.443,
+   "t0": 228.565,
+   "t1": 237.347,
+   "text": "Thank you, Grokkert! You're the best, the most amazing, most generous rock that ever existed! Thank you, thank you, thank you!",
+   "scene": "s11_autumn",
+   "words": [
+    [
+     "Thank",
+     228.443,
+     228.903
+    ],
+    [
+     "you,",
+     228.903,
+     229.183
+    ],
+    [
+     "Grokkert.",
+     229.363,
+     229.743
+    ],
+    [
+     "You're",
+     230.123,
+     230.343
+    ],
+    [
+     "the",
+     230.343,
+     230.483
+    ],
+    [
+     "best,",
+     230.483,
+     230.923
+    ],
+    [
+     "the",
+     231.403,
+     231.443
+    ],
+    [
+     "most",
+     231.443,
+     231.603
+    ],
+    [
+     "amazing,",
+     231.603,
+     232.303
+    ],
+    [
+     "most",
+     232.523,
+     232.603
+    ],
+    [
+     "generous",
+     232.603,
+     233.223
+    ],
+    [
+     "rock",
+     233.223,
+     233.543
+    ],
+    [
+     "that",
+     233.543,
+     233.743
+    ],
+    [
+     "ever",
+     233.743,
+     234.123
+    ],
+    [
+     "existed.",
+     234.123,
+     234.663
+    ],
+    [
+     "Thank",
+     235.443,
+     235.523
+    ],
+    [
+     "you,",
+     235.523,
+     235.743
+    ],
+    [
+     "thank",
+     235.943,
+     236.143
+    ],
+    [
+     "you,",
+     236.143,
+     236.383
+    ],
+    [
+     "thank",
+     236.623,
+     236.803
+    ],
+    [
+     "you!",
+     236.803,
+     237.183
+    ]
+   ]
+  },
+  {
+   "id": "N21",
+   "who": "NARRATOR",
+   "file": "gen/voices/lines/N21_t1.wav",
+   "t_file": 237.944,
+   "t0": 238.047,
+   "t1": 239.551,
+   "text": "And Grokkert smiled.",
+   "scene": "s11_autumn",
+   "words": [
+    [
+     "And",
+     237.944,
+     238.244
+    ],
+    [
+     "Grokkert",
+     238.244,
+     238.704
+    ],
+    [
+     "smiled.",
+     238.704,
+     239.164
+    ]
+   ]
+  },
+  {
+   "id": "N22",
+   "who": "NARRATOR",
+   "file": "gen/voices/lines/N22_t1.wav",
+   "t_file": 242.795,
+   "t0": 242.851,
+   "t1": 250.033,
+   "text": "His life went on this way. The more he gave, the more he withered, and his brilliant colors faded.",
+   "scene": "s12_fading",
+   "words": [
+    [
+     "His",
+     242.795,
+     243.015
+    ],
+    [
+     "life",
+     243.015,
+     243.295
+    ],
+    [
+     "went",
+     243.295,
+     243.575
+    ],
+    [
+     "on",
+     243.575,
+     243.815
+    ],
+    [
+     "this",
+     243.815,
+     244.035
+    ],
+    [
+     "way.",
+     244.035,
+     244.455
+    ],
+    [
+     "The",
+     244.975,
+     245.175
+    ],
+    [
+     "more",
+     245.175,
+     245.375
+    ],
+    [
+     "he",
+     245.375,
+     245.575
+    ],
+    [
+     "gave,",
+     245.575,
+     245.915
+    ],
+    [
+     "the",
+     246.475,
+     246.575
+    ],
+    [
+     "more",
+     246.575,
+     246.875
+    ],
+    [
+     "he",
+     246.875,
+     247.095
+    ],
+    [
+     "withered,",
+     247.095,
+     247.535
+    ],
+    [
+     "and",
+     247.995,
+     248.095
+    ],
+    [
+     "his",
+     248.095,
+     248.235
+    ],
+    [
+     "brilliant",
+     248.235,
+     248.735
+    ],
+    [
+     "colours",
+     248.735,
+     249.255
+    ],
+    [
+     "faded.",
+     249.255,
+     249.755
+    ]
+   ]
+  },
+  {
+   "id": "N23",
+   "who": "NARRATOR",
+   "file": "gen/voices/lines/N23_t1.wav",
+   "t_file": 250.629,
+   "t0": 250.733,
+   "t1": 255.402,
+   "text": "But he did it with a smile. It was right to help someone less fortunate.",
+   "scene": "s12_fading",
+   "words": [
+    [
+     "But",
+     250.629,
+     250.849
+    ],
+    [
+     "he",
+     250.849,
+     251.009
+    ],
+    [
+     "did",
+     251.009,
+     251.249
+    ],
+    [
+     "it",
+     251.249,
+     251.429
+    ],
+    [
+     "with",
+     251.429,
+     251.609
+    ],
+    [
+     "a",
+     251.609,
+     251.769
+    ],
+    [
+     "smile.",
+     251.769,
+     252.229
+    ],
+    [
+     "It",
+     252.949,
+     253.069
+    ],
+    [
+     "was",
+     253.069,
+     253.229
+    ],
+    [
+     "right",
+     253.229,
+     253.609
+    ],
+    [
+     "to",
+     253.609,
+     253.849
+    ],
+    [
+     "help",
+     253.849,
+     254.049
+    ],
+    [
+     "someone",
+     254.049,
+     254.429
+    ],
+    [
+     "less",
+     254.429,
+     254.689
+    ],
+    [
+     "fortunate.",
+     254.689,
+     255.129
+    ]
+   ]
+  },
+  {
+   "id": "N24",
+   "who": "NARRATOR",
+   "file": "gen/voices/lines/N24_t1.wav",
+   "t_file": 259.751,
+   "t0": 259.802,
+   "t1": 262.619,
+   "text": "Eventually, the days wore too thin.",
+   "scene": "s13_blessed",
+   "words": [
+    [
+     "Eventually,",
+     259.751,
+     260.391
+    ],
+    [
+     "the",
+     260.911,
+     260.991
+    ],
+    [
+     "days",
+     260.991,
+     261.271
+    ],
+    [
+     "wore",
+     261.271,
+     261.691
+    ],
+    [
+     "too",
+     261.691,
+     262.031
+    ],
+    [
+     "thin.",
+     262.031,
+     262.391
+    ]
+   ]
+  },
+  {
+   "id": "G02",
+   "who": "GROKKERT",
+   "file": "gen/voices/lines/G02_t1.wav",
+   "t_file": 263.805,
+   "t0": 263.919,
+   "t1": 265.564,
+   "text": "I have been so blessed.",
+   "scene": "s13_blessed",
+   "words": [
+    [
+     "I",
+     263.805,
+     264.105
+    ],
+    [
+     "have",
+     264.105,
+     264.265
+    ],
+    [
+     "been",
+     264.265,
+     264.445
+    ],
+    [
+     "so",
+     264.445,
+     264.845
+    ],
+    [
+     "blessed.",
+     264.845,
+     265.225
+    ]
+   ]
+  },
+  {
+   "id": "N25",
+   "who": "NARRATOR",
+   "file": "gen/voices/lines/N25_t1.wav",
+   "t_file": 266.92,
+   "t0": 266.964,
+   "t1": 270.419,
+   "text": "Grokkert closed his eyes, and never woke up.",
+   "scene": "s13_blessed",
+   "words": [
+    [
+     "Grokkert",
+     266.92,
+     267.42
+    ],
+    [
+     "closed",
+     267.42,
+     267.82
+    ],
+    [
+     "his",
+     267.82,
+     268.08
+    ],
+    [
+     "eyes",
+     268.08,
+     268.46
+    ],
+    [
+     "and",
+     268.46,
+     269.3
+    ],
+    [
+     "never",
+     269.3,
+     269.68
+    ],
+    [
+     "woke",
+     269.68,
+     269.98
+    ],
+    [
+     "up.",
+     269.98,
+     270.34
+    ]
+   ]
+  },
+  {
+   "id": "N26",
+   "who": "NARRATOR",
+   "file": "gen/voices/lines/N26_t1.wav",
+   "t_file": 298.59,
+   "t0": 298.619,
+   "t1": 305.299,
+   "text": "Grokkert opened his eyes to unending white. Although... he no longer had eyes.",
+   "scene": "s15_white",
+   "words": [
+    [
+     "Grokkert",
+     298.59,
+     299.05
+    ],
+    [
+     "opened",
+     299.05,
+     299.43
+    ],
+    [
+     "his",
+     299.43,
+     299.65
+    ],
+    [
+     "eyes",
+     299.65,
+     299.95
+    ],
+    [
+     "to",
+     299.95,
+     300.31
+    ],
+    [
+     "unending",
+     300.31,
+     301.13
+    ],
+    [
+     "white,",
+     301.13,
+     301.63
+    ],
+    [
+     "although",
+     302.35,
+     302.79
+    ],
+    [
+     "he",
+     302.79,
+     303.77
+    ],
+    [
+     "no",
+     303.77,
+     303.95
+    ],
+    [
+     "longer",
+     303.95,
+     304.25
+    ],
+    [
+     "had",
+     304.25,
+     304.63
+    ],
+    [
+     "eyes.",
+     304.63,
+     305.03
+    ]
+   ]
+  },
+  {
+   "id": "V01",
+   "who": "VOICE",
+   "file": "gen/voices/lines/V01_t1.wav",
+   "t_file": 306.653,
+   "t0": 306.699,
+   "t1": 314.056,
+   "text": "Grokkert! Welcome to Heaven. You lived quite a wonderful life. You were adored by all.",
+   "scene": "s15_white",
+   "words": [
+    [
+     "Grokkert,",
+     306.653,
+     307.353
+    ],
+    [
+     "welcome",
+     307.793,
+     308.173
+    ],
+    [
+     "to",
+     308.173,
+     308.693
+    ],
+    [
+     "heaven.",
+     308.693,
+     308.993
+    ],
+    [
+     "You",
+     309.713,
+     309.793
+    ],
+    [
+     "lived",
+     309.793,
+     310.073
+    ],
+    [
+     "quite",
+     310.073,
+     310.473
+    ],
+    [
+     "a",
+     310.473,
+     310.693
+    ],
+    [
+     "wonderful",
+     310.693,
+     311.253
+    ],
+    [
+     "life.",
+     311.253,
+     311.753
+    ],
+    [
+     "You",
+     312.333,
+     312.453
+    ],
+    [
+     "were",
+     312.453,
+     312.573
+    ],
+    [
+     "adored",
+     312.573,
+     313.153
+    ],
+    [
+     "by",
+     313.153,
+     313.473
+    ],
+    [
+     "all.",
+     313.473,
+     313.893
+    ]
+   ]
+  },
+  {
+   "id": "V02",
+   "who": "VOICE",
+   "file": "gen/voices/lines/V02_t1.wav",
+   "t_file": 314.616,
+   "t0": 314.656,
+   "t1": 323.747,
+   "text": "Your mother and father were very proud of you, and they still are. No, no, you weren't perfect. But you did well, son.",
+   "scene": "s15_white",
+   "words": [
+    [
+     "Your",
+     314.616,
+     314.856
+    ],
+    [
+     "mother",
+     314.856,
+     315.096
+    ],
+    [
+     "and",
+     315.096,
+     315.376
+    ],
+    [
+     "father",
+     315.376,
+     315.736
+    ],
+    [
+     "were",
+     315.736,
+     316.036
+    ],
+    [
+     "very",
+     316.036,
+     316.476
+    ],
+    [
+     "proud",
+     316.476,
+     316.836
+    ],
+    [
+     "of",
+     316.836,
+     317.036
+    ],
+    [
+     "you,",
+     317.036,
+     317.376
+    ],
+    [
+     "and",
+     317.696,
+     317.816
+    ],
+    [
+     "they",
+     317.816,
+     317.976
+    ],
+    [
+     "still",
+     317.976,
+     318.296
+    ],
+    [
+     "are.",
+     318.296,
+     318.736
+    ],
+    [
+     "No,",
+     319.316,
+     319.676
+    ],
+    [
+     "no,",
+     319.996,
+     320.076
+    ],
+    [
+     "you",
+     320.516,
+     320.716
+    ],
+    [
+     "weren't",
+     320.716,
+     321.116
+    ],
+    [
+     "perfect,",
+     321.116,
+     321.556
+    ],
+    [
+     "but",
+     322.156,
+     322.356
+    ],
+    [
+     "you",
+     322.356,
+     322.516
+    ],
+    [
+     "did",
+     322.516,
+     322.836
+    ],
+    [
+     "well,",
+     322.836,
+     323.236
+    ],
+    [
+     "son.",
+     323.536,
+     323.616
+    ]
+   ]
+  },
+  {
+   "id": "G03",
+   "who": "GROKKERT",
+   "file": "gen/voices/lines/G03_t2.wav",
+   "t_file": 324.478,
+   "t0": 324.647,
+   "t1": 325.506,
+   "text": "...Thank you.",
+   "scene": "s15_white",
+   "words": [
+    [
+     "Thank",
+     324.478,
+     324.958
+    ],
+    [
+     "you.",
+     324.958,
+     325.238
+    ]
+   ]
+  },
+  {
+   "id": "V03",
+   "who": "VOICE",
+   "file": "gen/voices/lines/V03_t1.wav",
+   "t_file": 326.854,
+   "t0": 326.906,
+   "t1": 334.827,
+   "text": "Not at all. It was you who lived it. You even made friends with a human, a feat not many rocks accomplish.",
+   "scene": "s15_white",
+   "words": [
+    [
+     "Not",
+     326.854,
+     327.154
+    ],
+    [
+     "at",
+     327.154,
+     327.294
+    ],
+    [
+     "all.",
+     327.294,
+     327.694
+    ],
+    [
+     "It",
+     328.214,
+     328.334
+    ],
+    [
+     "was",
+     328.334,
+     328.494
+    ],
+    [
+     "you",
+     328.494,
+     328.894
+    ],
+    [
+     "who",
+     328.894,
+     329.214
+    ],
+    [
+     "lived",
+     329.214,
+     329.534
+    ],
+    [
+     "it.",
+     329.534,
+     329.954
+    ],
+    [
+     "You",
+     330.354,
+     330.514
+    ],
+    [
+     "even",
+     330.514,
+     330.774
+    ],
+    [
+     "made",
+     330.774,
+     331.014
+    ],
+    [
+     "friends",
+     331.014,
+     331.394
+    ],
+    [
+     "with",
+     331.394,
+     331.654
+    ],
+    [
+     "a",
+     331.654,
+     331.814
+    ],
+    [
+     "human.",
+     331.814,
+     332.194
+    ],
+    [
+     "A",
+     332.814,
+     332.894
+    ],
+    [
+     "feat",
+     332.894,
+     333.094
+    ],
+    [
+     "not",
+     333.094,
+     333.374
+    ],
+    [
+     "many",
+     333.374,
+     333.714
+    ],
+    [
+     "rocks",
+     333.714,
+     334.014
+    ],
+    [
+     "accomplish.",
+     334.014,
+     334.494
+    ]
+   ]
+  },
+  {
+   "id": "V04",
+   "who": "VOICE",
+   "file": "gen/voices/lines/V04_t1.wav",
+   "t_file": 335.422,
+   "t0": 335.527,
+   "t1": 338.766,
+   "text": "Now let me ask you something. Were you happy?",
+   "scene": "s15_white",
+   "words": [
+    [
+     "Now",
+     335.422,
+     335.662
+    ],
+    [
+     "let",
+     335.662,
+     335.842
+    ],
+    [
+     "me",
+     335.842,
+     336.002
+    ],
+    [
+     "ask",
+     336.002,
+     336.342
+    ],
+    [
+     "you",
+     336.342,
+     336.562
+    ],
+    [
+     "something.",
+     336.562,
+     336.982
+    ],
+    [
+     "Were",
+     337.802,
+     337.882
+    ],
+    [
+     "you",
+     337.882,
+     338.122
+    ],
+    [
+     "happy?",
+     338.122,
+     338.482
+    ]
+   ]
+  },
+  {
+   "id": "G04",
+   "who": "GROKKERT",
+   "file": "gen/voices/lines/G04_t1.wav",
+   "t_file": 340.336,
+   "t0": 340.366,
+   "t1": 347.473,
+   "text": "I lived a very fortunate life. I'm thankful for so many things. And I'm glad I was able to help those around me.",
+   "scene": "s15_white",
+   "words": [
+    [
+     "I",
+     340.336,
+     340.496
+    ],
+    [
+     "lived",
+     340.496,
+     340.676
+    ],
+    [
+     "a",
+     340.676,
+     340.916
+    ],
+    [
+     "very",
+     340.916,
+     341.296
+    ],
+    [
+     "fortunate",
+     341.296,
+     341.756
+    ],
+    [
+     "life.",
+     341.756,
+     342.256
+    ],
+    [
+     "I'm",
+     342.896,
+     343.016
+    ],
+    [
+     "thankful",
+     343.016,
+     343.196
+    ],
+    [
+     "for",
+     343.196,
+     343.516
+    ],
+    [
+     "so",
+     343.516,
+     343.896
+    ],
+    [
+     "many",
+     343.896,
+     344.096
+    ],
+    [
+     "things,",
+     344.096,
+     344.616
+    ],
+    [
+     "and",
+     345.036,
+     345.376
+    ],
+    [
+     "I'm",
+     345.376,
+     345.656
+    ],
+    [
+     "glad",
+     345.656,
+     345.856
+    ],
+    [
+     "I",
+     345.856,
+     346.016
+    ],
+    [
+     "was",
+     346.016,
+     346.116
+    ],
+    [
+     "able",
+     346.116,
+     346.276
+    ],
+    [
+     "to",
+     346.276,
+     346.476
+    ],
+    [
+     "help",
+     346.476,
+     346.656
+    ],
+    [
+     "those",
+     346.656,
+     346.916
+    ],
+    [
+     "around",
+     346.916,
+     347.216
+    ],
+    [
+     "me.",
+     347.216,
+     347.416
+    ]
+   ]
+  },
+  {
+   "id": "V05",
+   "who": "VOICE",
+   "file": "gen/voices/lines/V05_t1.wav",
+   "t_file": 348.625,
+   "t0": 348.673,
+   "t1": 350.162,
+   "text": "But were you happy?",
+   "scene": "s15_white",
+   "words": [
+    [
+     "But",
+     348.625,
+     348.885
+    ],
+    [
+     "were",
+     348.885,
+     349.345
+    ],
+    [
+     "you",
+     349.345,
+     349.565
+    ],
+    [
+     "happy?",
+     349.565,
+     349.905
+    ]
+   ]
+  },
+  {
+   "id": "G05",
+   "who": "GROKKERT",
+   "file": "gen/voices/lines/G05_t1.wav",
+   "t_file": 351.411,
+   "t0": 351.462,
+   "t1": 355.614,
+   "text": "Yes. Well... I wasn't unhappy.",
+   "scene": "s15_white",
+   "words": [
+    [
+     "Yes.",
+     351.411,
+     351.831
+    ],
+    [
+     "Well,",
+     352.991,
+     353.431
+    ],
+    [
+     "I",
+     353.971,
+     354.371
+    ],
+    [
+     "wasn't",
+     354.371,
+     354.851
+    ],
+    [
+     "unhappy.",
+     354.851,
+     355.331
+    ]
+   ]
+  },
+  {
+   "id": "V06",
+   "who": "VOICE",
+   "file": "gen/voices/lines/V06_t1.wav",
+   "t_file": 356.467,
+   "t0": 356.514,
+   "t1": 357.24,
+   "text": "I see.",
+   "scene": "s15_white",
+   "words": [
+    [
+     "I",
+     356.467,
+     356.667
+    ],
+    [
+     "see.",
+     356.667,
+     356.967
+    ]
+   ]
+  },
+  {
+   "id": "V07",
+   "who": "VOICE",
+   "file": "gen/voices/lines/V07_t1.wav",
+   "t_file": 361.804,
+   "t0": 361.84,
+   "t1": 365.409,
+   "text": "Grokkert. What was the most important thing to you?",
+   "scene": "s15_white",
+   "words": [
+    [
+     "Grokkert,",
+     361.804,
+     362.424
+    ],
+    [
+     "what",
+     363.024,
+     363.184
+    ],
+    [
+     "was",
+     363.184,
+     363.384
+    ],
+    [
+     "the",
+     363.384,
+     363.564
+    ],
+    [
+     "most",
+     363.564,
+     363.784
+    ],
+    [
+     "important",
+     363.784,
+     364.384
+    ],
+    [
+     "thing",
+     364.384,
+     364.764
+    ],
+    [
+     "to",
+     364.764,
+     365.044
+    ],
+    [
+     "you?",
+     365.044,
+     365.324
+    ]
+   ]
+  },
+  {
+   "id": "G06",
+   "who": "GROKKERT",
+   "file": "gen/voices/lines/G06_t1.wav",
+   "t_file": 366.654,
+   "t0": 366.709,
+   "t1": 368.853,
+   "text": "To make sure the people around me were happy.",
+   "scene": "s15_white",
+   "words": [
+    [
+     "To",
+     366.654,
+     366.794
+    ],
+    [
+     "make",
+     366.794,
+     366.974
+    ],
+    [
+     "sure",
+     366.974,
+     367.194
+    ],
+    [
+     "the",
+     367.194,
+     367.374
+    ],
+    [
+     "people",
+     367.374,
+     367.634
+    ],
+    [
+     "around",
+     367.634,
+     367.954
+    ],
+    [
+     "me",
+     367.954,
+     368.214
+    ],
+    [
+     "were",
+     368.214,
+     368.374
+    ],
+    [
+     "happy.",
+     368.374,
+     368.714
+    ]
+   ]
+  },
+  {
+   "id": "V08",
+   "who": "VOICE",
+   "file": "gen/voices/lines/V08_t1.wav",
+   "t_file": 369.721,
+   "t0": 369.753,
+   "t1": 372.61,
+   "text": "Very noble. Did that make you happy?",
+   "scene": "s15_white",
+   "words": [
+    [
+     "Very",
+     369.721,
+     370.201
+    ],
+    [
+     "noble.",
+     370.201,
+     370.641
+    ],
+    [
+     "Did",
+     371.401,
+     371.501
+    ],
+    [
+     "that",
+     371.501,
+     371.701
+    ],
+    [
+     "make",
+     371.701,
+     371.921
+    ],
+    [
+     "you",
+     371.921,
+     372.141
+    ],
+    [
+     "happy?",
+     372.141,
+     372.381
+    ]
+   ]
+  },
+  {
+   "id": "G07",
+   "who": "GROKKERT",
+   "file": "gen/voices/lines/G07_t1.wav",
+   "t_file": 373.614,
+   "t0": 373.71,
+   "t1": 375.179,
+   "text": "I think so.",
+   "scene": "s15_white",
+   "words": [
+    [
+     "I",
+     373.614,
+     373.894
+    ],
+    [
+     "think",
+     373.894,
+     374.334
+    ],
+    [
+     "so.",
+     374.334,
+     374.794
+    ]
+   ]
+  },
+  {
+   "id": "V09",
+   "who": "VOICE",
+   "file": "gen/voices/lines/V09_t1.wav",
+   "t_file": 376.031,
+   "t0": 376.079,
+   "t1": 376.812,
+   "text": "I see.",
+   "scene": "s15_white",
+   "words": [
+    [
+     "I",
+     376.031,
+     376.231
+    ],
+    [
+     "see.",
+     376.231,
+     376.531
+    ]
+   ]
+  },
+  {
+   "id": "V10",
+   "who": "VOICE",
+   "file": "gen/voices/lines/V10_t1.wav",
+   "t_file": 378.571,
+   "t0": 378.612,
+   "t1": 390.383,
+   "text": "Grokkert... if I could promise you that everyone you care about would be taken care of, and happy... what would you want? Specifically. Selfishly. For yourself.",
+   "scene": "s15_white",
+   "words": [
+    [
+     "Grokkert,",
+     378.571,
+     379.191
+    ],
+    [
+     "if",
+     379.851,
+     380.011
+    ],
+    [
+     "I",
+     380.011,
+     380.171
+    ],
+    [
+     "could",
+     380.171,
+     380.371
+    ],
+    [
+     "promise",
+     380.371,
+     380.791
+    ],
+    [
+     "you",
+     380.791,
+     381.131
+    ],
+    [
+     "that",
+     381.131,
+     381.391
+    ],
+    [
+     "everyone",
+     381.391,
+     381.931
+    ],
+    [
+     "you",
+     381.931,
+     382.211
+    ],
+    [
+     "care",
+     382.211,
+     382.511
+    ],
+    [
+     "about",
+     382.511,
+     382.811
+    ],
+    [
+     "would",
+     382.811,
+     383.051
+    ],
+    [
+     "be",
+     383.051,
+     383.231
+    ],
+    [
+     "taken",
+     383.231,
+     383.491
+    ],
+    [
+     "care",
+     383.491,
+     383.851
+    ],
+    [
+     "of",
+     383.851,
+     384.131
+    ],
+    [
+     "and",
+     384.131,
+     384.591
+    ],
+    [
+     "happy,",
+     384.591,
+     385.051
+    ],
+    [
+     "what",
+     385.591,
+     385.851
+    ],
+    [
+     "would",
+     385.851,
+     386.011
+    ],
+    [
+     "you",
+     386.011,
+     386.171
+    ],
+    [
+     "want,",
+     386.171,
+     386.571
+    ],
+    [
+     "specifically,",
+     387.111,
+     387.771
+    ],
+    [
+     "selfishly,",
+     388.491,
+     389.211
+    ],
+    [
+     "for",
+     389.511,
+     389.651
+    ],
+    [
+     "yourself?",
+     389.651,
+     390.091
+    ]
+   ]
+  },
+  {
+   "id": "G08",
+   "who": "GROKKERT",
+   "file": "gen/voices/lines/G08_t2.wav",
+   "t_file": 394.147,
+   "t0": 394.283,
+   "t1": 395.927,
+   "text": "...I don't know.",
+   "scene": "s15_white",
+   "words": [
+    [
+     "I",
+     394.147,
+     395.027
+    ],
+    [
+     "don't",
+     395.027,
+     395.347
+    ],
+    [
+     "know.",
+     395.347,
+     395.607
+    ]
+   ]
+  }
+ ]
+}

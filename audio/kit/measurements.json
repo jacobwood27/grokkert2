@@ -1,0 +1,1661 @@
+{
+ "files": [
+  {
+   "file": "stone_granite_low_soft.wav",
+   "seconds": 2.812,
+   "channels": 1,
+   "sample_peak_dbfs": -1.01,
+   "true_peak_dbtp_4x": -1.0,
+   "dc_offset": 5.8382528799551505e-08,
+   "hf_above_19k5_db": -100.2,
+   "lufs": -19.8,
+   "lra": 0.0,
+   "true_peak_dbtp": -1.0,
+   "first_db": -200.0,
+   "last_db": -200.0,
+   "tail10ms_rms_db": -139.1,
+   "centroid_hz": 318.0,
+   "attack_centroid_hz": 351.0,
+   "ring_centroid_hz": 293.0,
+   "edt_s": 1.386,
+   "t60_s": 1.431,
+   "t60_fund_s": 1.437,
+   "attack_flatness": 0.0044,
+   "sustain_flatness": 0.0,
+   "attack_hf_db": -19.9896,
+   "partials": [
+    [
+     293.0,
+     0.0,
+     0.9994
+    ],
+    [
+     791.9,
+     -12.3,
+     2.7014
+    ],
+    [
+     1014.8,
+     -29.3,
+     3.4615
+    ],
+    [
+     1530.9,
+     -36.1,
+     5.2223
+    ],
+    [
+     2121.1,
+     -46.1,
+     7.2354
+    ],
+    [
+     2211.4,
+     -48.6,
+     7.5433
+    ],
+    [
+     2557.8,
+     -46.5,
+     8.725
+    ]
+   ],
+   "kind": "stone",
+   "stone": "granite_low",
+   "mallet": "soft",
+   "spectrogram": "spectrograms/stone_granite_low_soft.png"
+  },
+  {
+   "file": "stone_granite_low_hard.wav",
+   "seconds": 2.812,
+   "channels": 1,
+   "sample_peak_dbfs": -1.07,
+   "true_peak_dbtp_4x": -1.0,
+   "dc_offset": 5.9046568693938075e-08,
+   "hf_above_19k5_db": -100.6,
+   "lufs": -27.6,
+   "lra": 0.0,
+   "true_peak_dbtp": -1.0,
+   "first_db": -200.0,
+   "last_db": -200.0,
+   "tail10ms_rms_db": -140.9,
+   "centroid_hz": 401.0,
+   "attack_centroid_hz": 567.0,
+   "ring_centroid_hz": 293.0,
+   "edt_s": 1.285,
+   "t60_s": 1.41,
+   "t60_fund_s": 1.438,
+   "attack_flatness": 0.1023,
+   "sustain_flatness": 0.0,
+   "attack_hf_db": -6.3095,
+   "partials": [
+    [
+     98.3,
+     -33.7,
+     0.3354
+    ],
+    [
+     293.0,
+     0.0,
+     0.9994
+    ],
+    [
+     791.6,
+     -7.3,
+     2.7001
+    ],
+    [
+     1014.2,
+     -22.0,
+     3.4597
+    ],
+    [
+     1531.9,
+     -18.1,
+     5.2254
+    ],
+    [
+     2558.7,
+     -17.8,
+     8.7282
+    ],
+    [
+     2825.0,
+     -35.3,
+     9.6363
+    ],
+    [
+     4038.2,
+     -30.1,
+     13.7749
+    ]
+   ],
+   "kind": "stone",
+   "stone": "granite_low",
+   "mallet": "hard",
+   "spectrogram": "spectrograms/stone_granite_low_hard.png"
+  },
+  {
+   "file": "stone_granite_high_soft.wav",
+   "seconds": 2.375,
+   "channels": 1,
+   "sample_peak_dbfs": -1.01,
+   "true_peak_dbtp_4x": -1.0,
+   "dc_offset": 5.8024598841081584e-08,
+   "hf_above_19k5_db": -100.1,
+   "lufs": -19.1,
+   "lra": 0.0,
+   "true_peak_dbtp": -1.0,
+   "first_db": -200.0,
+   "last_db": -200.0,
+   "tail10ms_rms_db": -139.4,
+   "centroid_hz": 451.0,
+   "attack_centroid_hz": 461.0,
+   "ring_centroid_hz": 440.0,
+   "edt_s": 1.263,
+   "t60_s": 1.26,
+   "t60_fund_s": 1.26,
+   "attack_flatness": 0.002,
+   "sustain_flatness": 0.0,
+   "attack_hf_db": -20.5229,
+   "partials": [
+    [
+     440.4,
+     0.0,
+     0.9997
+    ],
+    [
+     646.9,
+     -18.8,
+     1.4686
+    ],
+    [
+     1006.5,
+     -30.7,
+     2.2849
+    ],
+    [
+     1227.9,
+     -19.6,
+     2.7875
+    ],
+    [
+     1866.2,
+     -44.1,
+     4.2365
+    ],
+    [
+     2135.9,
+     -48.8,
+     4.8488
+    ],
+    [
+     2388.1,
+     -49.2,
+     5.4211
+    ]
+   ],
+   "kind": "stone",
+   "stone": "granite_high",
+   "mallet": "soft",
+   "spectrogram": "spectrograms/stone_granite_high_soft.png"
+  },
+  {
+   "file": "stone_granite_high_hard.wav",
+   "seconds": 2.375,
+   "channels": 1,
+   "sample_peak_dbfs": -1.01,
+   "true_peak_dbtp_4x": -1.0,
+   "dc_offset": 5.9006506936591966e-08,
+   "hf_above_19k5_db": -99.7,
+   "lufs": -28.7,
+   "lra": 0.0,
+   "true_peak_dbtp": -1.0,
+   "first_db": -200.0,
+   "last_db": -200.0,
+   "tail10ms_rms_db": -141.0,
+   "centroid_hz": 567.0,
+   "attack_centroid_hz": 726.0,
+   "ring_centroid_hz": 441.0,
+   "edt_s": 1.178,
+   "t60_s": 1.257,
+   "t60_fund_s": 1.26,
+   "attack_flatness": 0.0443,
+   "sustain_flatness": 0.0,
+   "attack_hf_db": -6.8895,
+   "partials": [
+    [
+     440.4,
+     0.0,
+     0.9997
+    ],
+    [
+     646.5,
+     -15.0,
+     1.4677
+    ],
+    [
+     1227.9,
+     -9.2,
+     2.7875
+    ],
+    [
+     1666.1,
+     -22.9,
+     3.7822
+    ],
+    [
+     2137.8,
+     -22.3,
+     4.8529
+    ],
+    [
+     2391.5,
+     -21.3,
+     5.429
+    ],
+    [
+     2935.0,
+     -29.2,
+     6.6627
+    ],
+    [
+     4092.6,
+     -19.2,
+     9.2906
+    ]
+   ],
+   "kind": "stone",
+   "stone": "granite_high",
+   "mallet": "hard",
+   "spectrogram": "spectrograms/stone_granite_high_hard.png"
+  },
+  {
+   "file": "stone_iron_soft.wav",
+   "seconds": 4.125,
+   "channels": 1,
+   "sample_peak_dbfs": -1.01,
+   "true_peak_dbtp_4x": -1.0,
+   "dc_offset": 5.854409818907604e-08,
+   "hf_above_19k5_db": -100.1,
+   "lufs": -20.0,
+   "lra": 23.2,
+   "true_peak_dbtp": -1.0,
+   "first_db": -200.0,
+   "last_db": -200.0,
+   "tail10ms_rms_db": -139.3,
+   "centroid_hz": 342.0,
+   "attack_centroid_hz": 359.0,
+   "ring_centroid_hz": 329.0,
+   "edt_s": 1.909,
+   "t60_s": 2.466,
+   "t60_fund_s": 2.469,
+   "attack_flatness": 0.0015,
+   "sustain_flatness": 0.0,
+   "attack_hf_db": -20.7216,
+   "partials": [
+    [
+     328.3,
+     0.0,
+     0.9989
+    ],
+    [
+     653.3,
+     -26.4,
+     1.9877
+    ],
+    [
+     685.7,
+     -24.1,
+     2.0863
+    ],
+    [
+     894.3,
+     -15.8,
+     2.7209
+    ],
+    [
+     1517.9,
+     -30.0,
+     4.6183
+    ],
+    [
+     1567.9,
+     -32.9,
+     4.7704
+    ],
+    [
+     1621.8,
+     -37.5,
+     4.9342
+    ],
+    [
+     1754.3,
+     -35.9,
+     5.3376
+    ]
+   ],
+   "kind": "stone",
+   "stone": "iron",
+   "mallet": "soft",
+   "spectrogram": "spectrograms/stone_iron_soft.png"
+  },
+  {
+   "file": "stone_iron_hard.wav",
+   "seconds": 4.125,
+   "channels": 1,
+   "sample_peak_dbfs": -1.02,
+   "true_peak_dbtp_4x": -1.0,
+   "dc_offset": 5.903899986035086e-08,
+   "hf_above_19k5_db": -100.5,
+   "lufs": -26.9,
+   "lra": 23.4,
+   "true_peak_dbtp": -1.0,
+   "first_db": -200.0,
+   "last_db": -200.0,
+   "tail10ms_rms_db": -140.8,
+   "centroid_hz": 505.0,
+   "attack_centroid_hz": 805.0,
+   "ring_centroid_hz": 330.0,
+   "edt_s": 1.798,
+   "t60_s": 2.448,
+   "t60_fund_s": 2.469,
+   "attack_flatness": 0.0229,
+   "sustain_flatness": 0.0,
+   "attack_hf_db": -6.3197,
+   "partials": [
+    [
+     328.3,
+     0.0,
+     0.9989
+    ],
+    [
+     653.3,
+     -22.9,
+     1.9877
+    ],
+    [
+     685.5,
+     -22.5,
+     2.0858
+    ],
+    [
+     894.7,
+     -11.8,
+     2.722
+    ],
+    [
+     1518.5,
+     -12.1,
+     4.62
+    ],
+    [
+     1568.7,
+     -14.3,
+     4.7727
+    ],
+    [
+     1754.3,
+     -11.4,
+     5.3376
+    ],
+    [
+     2868.3,
+     -22.2,
+     8.727
+    ]
+   ],
+   "kind": "stone",
+   "stone": "iron",
+   "mallet": "hard",
+   "spectrogram": "spectrograms/stone_iron_hard.png"
+  },
+  {
+   "file": "stone_turquoise_soft.wav",
+   "seconds": 7.8,
+   "channels": 1,
+   "sample_peak_dbfs": -1.02,
+   "true_peak_dbtp_4x": -1.0,
+   "dc_offset": 5.783083347173838e-08,
+   "hf_above_19k5_db": -100.2,
+   "lufs": -15.7,
+   "lra": 27.5,
+   "true_peak_dbtp": -1.0,
+   "first_db": -200.0,
+   "last_db": -200.0,
+   "tail10ms_rms_db": -137.5,
+   "centroid_hz": 398.0,
+   "attack_centroid_hz": 403.0,
+   "ring_centroid_hz": 394.0,
+   "edt_s": 4.368,
+   "t60_s": 4.368,
+   "t60_fund_s": 4.369,
+   "attack_flatness": 0.0026,
+   "sustain_flatness": 0.0,
+   "attack_hf_db": -18.1225,
+   "partials": [
+    [
+     392.2,
+     0.0,
+     1.0
+    ],
+    [
+     856.8,
+     -44.3,
+     2.1844
+    ],
+    [
+     962.4,
+     -40.5,
+     2.4537
+    ],
+    [
+     1080.3,
+     -19.2,
+     2.7544
+    ],
+    [
+     1809.4,
+     -47.2,
+     4.6133
+    ],
+    [
+     2088.1,
+     -35.7,
+     5.3239
+    ]
+   ],
+   "kind": "stone",
+   "stone": "turquoise",
+   "mallet": "soft",
+   "spectrogram": "spectrograms/stone_turquoise_soft.png"
+  },
+  {
+   "file": "stone_turquoise_hard.wav",
+   "seconds": 7.8,
+   "channels": 1,
+   "sample_peak_dbfs": -1.2,
+   "true_peak_dbtp_4x": -1.0,
+   "dc_offset": 5.87086646984785e-08,
+   "hf_above_19k5_db": -103.1,
+   "lufs": -22.6,
+   "lra": 26.4,
+   "true_peak_dbtp": -1.0,
+   "first_db": -200.0,
+   "last_db": -200.0,
+   "tail10ms_rms_db": -140.9,
+   "centroid_hz": 474.0,
+   "attack_centroid_hz": 582.0,
+   "ring_centroid_hz": 414.0,
+   "edt_s": 4.259,
+   "t60_s": 4.361,
+   "t60_fund_s": 4.369,
+   "attack_flatness": 0.062,
+   "sustain_flatness": 0.0,
+   "attack_hf_db": -5.692,
+   "partials": [
+    [
+     392.2,
+     0.0,
+     1.0
+    ],
+    [
+     961.9,
+     -35.4,
+     2.4523
+    ],
+    [
+     1080.3,
+     -11.2,
+     2.7544
+    ],
+    [
+     2088.1,
+     -12.7,
+     5.3239
+    ],
+    [
+     3527.3,
+     -22.7,
+     8.9932
+    ],
+    [
+     4295.5,
+     -38.3,
+     10.9516
+    ],
+    [
+     5229.1,
+     -27.6,
+     13.3321
+    ],
+    [
+     6265.3,
+     -45.6,
+     15.9739
+    ]
+   ],
+   "kind": "stone",
+   "stone": "turquoise",
+   "mallet": "hard",
+   "spectrogram": "spectrograms/stone_turquoise_hard.png"
+  },
+  {
+   "file": "stone_gold_soft.wav",
+   "seconds": 8.5,
+   "channels": 1,
+   "sample_peak_dbfs": -1.02,
+   "true_peak_dbtp_4x": -1.0,
+   "dc_offset": 5.8325482349769745e-08,
+   "hf_above_19k5_db": -100.2,
+   "lufs": -18.0,
+   "lra": 27.0,
+   "true_peak_dbtp": -1.0,
+   "first_db": -200.0,
+   "last_db": -200.0,
+   "tail10ms_rms_db": -138.5,
+   "centroid_hz": 532.0,
+   "attack_centroid_hz": 555.0,
+   "ring_centroid_hz": 527.0,
+   "edt_s": 3.472,
+   "t60_s": 4.816,
+   "t60_fund_s": 4.851,
+   "attack_flatness": 0.0004,
+   "sustain_flatness": 0.0,
+   "attack_hf_db": -17.0124,
+   "partials": [
+    [
+     493.7,
+     0.0,
+     0.9995
+    ],
+    [
+     1106.3,
+     -33.0,
+     2.24
+    ],
+    [
+     1318.2,
+     -12.0,
+     2.669
+    ],
+    [
+     2636.0,
+     -31.9,
+     5.3373
+    ],
+    [
+     4416.0,
+     -45.0,
+     8.9413
+    ]
+   ],
+   "kind": "stone",
+   "stone": "gold",
+   "mallet": "soft",
+   "spectrogram": "spectrograms/stone_gold_soft.png"
+  },
+  {
+   "file": "stone_gold_hard.wav",
+   "seconds": 8.5,
+   "channels": 1,
+   "sample_peak_dbfs": -1.11,
+   "true_peak_dbtp_4x": -1.0,
+   "dc_offset": 5.88610476138545e-08,
+   "hf_above_19k5_db": -102.6,
+   "lufs": -23.8,
+   "lra": 24.7,
+   "true_peak_dbtp": -1.0,
+   "first_db": -200.0,
+   "last_db": -200.0,
+   "tail10ms_rms_db": -140.5,
+   "centroid_hz": 1151.0,
+   "attack_centroid_hz": 1397.0,
+   "ring_centroid_hz": 1069.0,
+   "edt_s": 3.412,
+   "t60_s": 4.434,
+   "t60_fund_s": 4.851,
+   "attack_flatness": 0.0127,
+   "sustain_flatness": 0.0,
+   "attack_hf_db": -2.5115,
+   "partials": [
+    [
+     493.7,
+     0.0,
+     0.9995
+    ],
+    [
+     1318.2,
+     -0.9,
+     2.669
+    ],
+    [
+     2636.0,
+     -4.4,
+     5.3373
+    ],
+    [
+     4072.1,
+     -30.8,
+     8.245
+    ],
+    [
+     4415.8,
+     -11.9,
+     8.9409
+    ],
+    [
+     4555.3,
+     -30.9,
+     9.2234
+    ],
+    [
+     5588.4,
+     -30.2,
+     11.3152
+    ],
+    [
+     6590.7,
+     -20.3,
+     13.3446
+    ]
+   ],
+   "kind": "stone",
+   "stone": "gold",
+   "mallet": "hard",
+   "spectrogram": "spectrograms/stone_gold_hard.png"
+  },
+  {
+   "file": "stone_silver_soft.wav",
+   "seconds": 5.7,
+   "channels": 1,
+   "sample_peak_dbfs": -1.01,
+   "true_peak_dbtp_4x": -1.0,
+   "dc_offset": 5.829360401421262e-08,
+   "hf_above_19k5_db": -100.2,
+   "lufs": -18.1,
+   "lra": 25.2,
+   "true_peak_dbtp": -1.0,
+   "first_db": -200.0,
+   "last_db": -200.0,
+   "tail10ms_rms_db": -138.3,
+   "centroid_hz": 598.0,
+   "attack_centroid_hz": 598.0,
+   "ring_centroid_hz": 593.0,
+   "edt_s": 3.192,
+   "t60_s": 3.165,
+   "t60_fund_s": 3.168,
+   "attack_flatness": 0.0072,
+   "sustain_flatness": 0.0,
+   "attack_hf_db": -17.8732,
+   "partials": [
+    [
+     585.0,
+     0.0,
+     0.9938
+    ],
+    [
+     1650.0,
+     -18.9,
+     2.8028
+    ],
+    [
+     1922.4,
+     -48.2,
+     3.2656
+    ],
+    [
+     2256.8,
+     -48.0,
+     3.8336
+    ],
+    [
+     3270.6,
+     -32.3,
+     5.5558
+    ],
+    [
+     3949.0,
+     -49.5,
+     6.7082
+    ],
+    [
+     5291.9,
+     -42.1,
+     8.9894
+    ]
+   ],
+   "kind": "stone",
+   "stone": "silver",
+   "mallet": "soft",
+   "spectrogram": "spectrograms/stone_silver_soft.png"
+  },
+  {
+   "file": "stone_silver_hard.wav",
+   "seconds": 5.7,
+   "channels": 1,
+   "sample_peak_dbfs": -1.03,
+   "true_peak_dbtp_4x": -1.0,
+   "dc_offset": 5.908048989480002e-08,
+   "hf_above_19k5_db": -102.3,
+   "lufs": -26.1,
+   "lra": 26.1,
+   "true_peak_dbtp": -1.0,
+   "first_db": -200.0,
+   "last_db": -200.0,
+   "tail10ms_rms_db": -141.2,
+   "centroid_hz": 1322.0,
+   "attack_centroid_hz": 1453.0,
+   "ring_centroid_hz": 993.0,
+   "edt_s": 2.739,
+   "t60_s": 3.006,
+   "t60_fund_s": 3.167,
+   "attack_flatness": 0.0306,
+   "sustain_flatness": 0.0,
+   "attack_hf_db": -1.9135,
+   "partials": [
+    [
+     585.0,
+     0.0,
+     0.9938
+    ],
+    [
+     1532.6,
+     -17.5,
+     2.6034
+    ],
+    [
+     1650.0,
+     -0.8,
+     2.8028
+    ],
+    [
+     3270.8,
+     -6.1,
+     5.5561
+    ],
+    [
+     3948.5,
+     -15.6,
+     6.7073
+    ],
+    [
+     4847.5,
+     -21.7,
+     8.2345
+    ],
+    [
+     5291.9,
+     -10.5,
+     8.9894
+    ],
+    [
+     7950.4,
+     -22.2,
+     13.5054
+    ]
+   ],
+   "kind": "stone",
+   "stone": "silver",
+   "mallet": "hard",
+   "spectrogram": "spectrograms/stone_silver_hard.png"
+  },
+  {
+   "file": "stones_in_pitch_order.wav",
+   "seconds": 9.935,
+   "channels": 2,
+   "sample_peak_dbfs": -1.06,
+   "true_peak_dbtp_4x": -1.0,
+   "dc_offset": 5.790181205208701e-08,
+   "hf_above_19k5_db": -100.6,
+   "lufs": -20.9,
+   "lra": 11.6,
+   "true_peak_dbtp": -1.0,
+   "first_db": -200.0,
+   "last_db": -200.0,
+   "tail10ms_rms_db": -141.4,
+   "centroid_hz": 577.0,
+   "attack_centroid_hz": 407.0,
+   "kind": "sequence",
+   "note": "granite_low (D4) iron (E4) turquoise (G4) granite_high (A4) gold (B4) silver (D5)",
+   "intended_onsets_s": [
+    0.1,
+    1.1,
+    2.1,
+    3.1,
+    4.1,
+    5.1
+   ],
+   "detected_onsets_s": [
+    0.101,
+    1.101,
+    2.104,
+    3.101,
+    4.104,
+    5.104
+   ],
+   "onset_error_ms_max": 4.0,
+   "spectrogram": "spectrograms/stones_in_pitch_order.png"
+  },
+  {
+   "file": "theme_full.wav",
+   "seconds": 8.471,
+   "channels": 2,
+   "sample_peak_dbfs": -1.1,
+   "true_peak_dbtp_4x": -1.0,
+   "dc_offset": 5.7538676451244414e-08,
+   "hf_above_19k5_db": -100.4,
+   "lufs": -17.9,
+   "lra": 15.6,
+   "true_peak_dbtp": -1.0,
+   "first_db": -200.0,
+   "last_db": -200.0,
+   "tail10ms_rms_db": -141.4,
+   "centroid_hz": 573.0,
+   "attack_centroid_hz": 426.0,
+   "kind": "theme",
+   "intended_onsets_s": [
+    0.098,
+    0.937,
+    1.349,
+    1.77,
+    2.596,
+    3.011,
+    3.453
+   ],
+   "shared_gain_db": -0.7,
+   "detected_onsets_s": [
+    0.101,
+    0.939,
+    1.352,
+    1.773,
+    2.6,
+    3.013,
+    3.456
+   ],
+   "onset_error_ms_max": 4.0,
+   "spectrogram": "spectrograms/theme_full.png"
+  },
+  {
+   "file": "theme_minus_iron.wav",
+   "seconds": 8.471,
+   "channels": 2,
+   "sample_peak_dbfs": -1.1,
+   "true_peak_dbtp_4x": -1.0,
+   "dc_offset": 5.753193306495968e-08,
+   "hf_above_19k5_db": -100.4,
+   "lufs": -18.5,
+   "lra": 15.4,
+   "true_peak_dbtp": -1.0,
+   "first_db": -200.0,
+   "last_db": -200.0,
+   "tail10ms_rms_db": -141.4,
+   "centroid_hz": 597.0,
+   "attack_centroid_hz": 426.0,
+   "kind": "theme",
+   "intended_onsets_s": [
+    0.098,
+    0.937,
+    1.349,
+    1.77,
+    2.596,
+    3.453
+   ],
+   "shared_gain_db": -0.7,
+   "detected_onsets_s": [
+    0.101,
+    0.939,
+    1.352,
+    1.773,
+    2.6,
+    3.456
+   ],
+   "onset_error_ms_max": 4.0,
+   "spectrogram": "spectrograms/theme_minus_iron.png"
+  },
+  {
+   "file": "theme_minus_iron_turquoise.wav",
+   "seconds": 7.117,
+   "channels": 2,
+   "sample_peak_dbfs": -1.1,
+   "true_peak_dbtp_4x": -1.0,
+   "dc_offset": 5.7543572573777476e-08,
+   "hf_above_19k5_db": -100.4,
+   "lufs": -18.7,
+   "lra": 8.1,
+   "true_peak_dbtp": -1.0,
+   "first_db": -200.0,
+   "last_db": -200.0,
+   "tail10ms_rms_db": -141.3,
+   "centroid_hz": 636.0,
+   "attack_centroid_hz": 426.0,
+   "kind": "theme",
+   "intended_onsets_s": [
+    0.098,
+    0.937,
+    1.349,
+    1.77,
+    3.453
+   ],
+   "shared_gain_db": -0.7,
+   "detected_onsets_s": [
+    0.101,
+    0.939,
+    1.352,
+    1.773,
+    3.456
+   ],
+   "onset_error_ms_max": 3.0,
+   "spectrogram": "spectrograms/theme_minus_iron_turquoise.png"
+  },
+  {
+   "file": "theme_granite_only.wav",
+   "seconds": 5.425,
+   "channels": 2,
+   "sample_peak_dbfs": -1.1,
+   "true_peak_dbtp_4x": -1.0,
+   "dc_offset": 5.779254710184681e-08,
+   "hf_above_19k5_db": -100.4,
+   "lufs": -20.3,
+   "lra": 3.9,
+   "true_peak_dbtp": -1.0,
+   "first_db": -200.0,
+   "last_db": -200.0,
+   "tail10ms_rms_db": -140.6,
+   "centroid_hz": 471.0,
+   "attack_centroid_hz": 426.0,
+   "kind": "theme",
+   "intended_onsets_s": [
+    0.098,
+    0.937,
+    3.453
+   ],
+   "shared_gain_db": -0.7,
+   "detected_onsets_s": [
+    0.101,
+    0.939,
+    3.456
+   ],
+   "onset_error_ms_max": 3.0,
+   "spectrogram": "spectrograms/theme_granite_only.png"
+  },
+  {
+   "file": "theme_gold_softened.wav",
+   "seconds": 8.403,
+   "channels": 2,
+   "sample_peak_dbfs": -1.1,
+   "true_peak_dbtp_4x": -1.0,
+   "dc_offset": 5.7643969559745864e-08,
+   "hf_above_19k5_db": -100.4,
+   "lufs": -18.5,
+   "lra": 14.9,
+   "true_peak_dbtp": -1.0,
+   "first_db": -200.0,
+   "last_db": -200.0,
+   "tail10ms_rms_db": -140.5,
+   "centroid_hz": 557.0,
+   "attack_centroid_hz": 426.0,
+   "kind": "theme",
+   "intended_onsets_s": [
+    0.098,
+    0.937,
+    1.349,
+    1.77,
+    2.596,
+    3.011,
+    3.453
+   ],
+   "shared_gain_db": -0.7,
+   "detected_onsets_s": [
+    0.101,
+    0.939,
+    1.357,
+    1.773,
+    2.6,
+    3.013,
+    3.456
+   ],
+   "onset_error_ms_max": 8.0,
+   "spectrogram": "spectrograms/theme_gold_softened.png"
+  },
+  {
+   "file": "koto_boy_figure.wav",
+   "seconds": 8.345,
+   "channels": 2,
+   "sample_peak_dbfs": -1.04,
+   "true_peak_dbtp_4x": -1.0,
+   "dc_offset": 5.607116307404182e-08,
+   "hf_above_19k5_db": -100.8,
+   "lufs": -14.3,
+   "lra": 16.3,
+   "true_peak_dbtp": -1.0,
+   "first_db": -200.0,
+   "last_db": -200.0,
+   "tail10ms_rms_db": -141.3,
+   "centroid_hz": 683.0,
+   "attack_centroid_hz": 854.0,
+   "kind": "koto",
+   "intended_onsets_s": [
+    0.05,
+    0.258,
+    0.467,
+    0.883,
+    1.092,
+    1.3,
+    1.717,
+    1.925,
+    2.133,
+    2.55,
+    3.243
+   ],
+   "detected_onsets_s": [
+    0.053,
+    0.264,
+    0.475,
+    0.893,
+    1.096,
+    1.312,
+    1.72,
+    1.931,
+    2.139,
+    2.56,
+    3.248,
+    3.296,
+    3.336,
+    3.368
+   ],
+   "onset_error_ms_max": 12.0,
+   "spectrogram": "spectrograms/koto_boy_figure.png"
+  },
+  {
+   "file": "koto_racing_ostinato_loop.wav",
+   "seconds": 8.0,
+   "channels": 2,
+   "sample_peak_dbfs": -1.01,
+   "true_peak_dbtp_4x": -1.0,
+   "dc_offset": 5.491822957992554e-08,
+   "hf_above_19k5_db": -100.3,
+   "lufs": -15.5,
+   "lra": 1.5,
+   "true_peak_dbtp": -1.0,
+   "first_db": -18.8,
+   "last_db": -19.4,
+   "tail10ms_rms_db": -21.8,
+   "centroid_hz": 657.0,
+   "attack_centroid_hz": 866.0,
+   "kind": "koto_loop",
+   "loop_seam": true,
+   "seam_step_vs_p999": 0.084,
+   "hf_above_19k5_loop_db": -100.3,
+   "spectrogram": "spectrograms/koto_racing_ostinato_loop.png"
+  },
+  {
+   "file": "koto_techniques.wav",
+   "seconds": 13.705,
+   "channels": 2,
+   "sample_peak_dbfs": -1.01,
+   "true_peak_dbtp_4x": -1.0,
+   "dc_offset": 5.8340779096236295e-08,
+   "hf_above_19k5_db": -100.2,
+   "lufs": -18.4,
+   "lra": 5.0,
+   "true_peak_dbtp": -1.0,
+   "first_db": -200.0,
+   "last_db": -200.0,
+   "tail10ms_rms_db": -140.7,
+   "centroid_hz": 785.0,
+   "attack_centroid_hz": 1376.0,
+   "kind": "koto",
+   "note": "0.1 s plain pluck, A4; 2.1 s oshide: G4 pressed up a whole tone to A4; 4.1 s oshide: A4 pressed up a semitone; 6.1 s yuri: slow pressing vibrato on D5; 9.1 s sararin: sweep E4 G4 A4 B4 landing on D5",
+   "intended_onsets_s": [
+    0.1,
+    2.1,
+    4.1,
+    6.1,
+    8.96
+   ],
+   "detected_onsets_s": [
+    0.101,
+    2.101,
+    4.101,
+    6.104,
+    8.963,
+    9.008
+   ],
+   "onset_error_ms_max": 4.0,
+   "spectrogram": "spectrograms/koto_techniques.png"
+  },
+  {
+   "file": "koto_note_D4.wav",
+   "seconds": 5.44,
+   "channels": 1,
+   "sample_peak_dbfs": -1.04,
+   "true_peak_dbtp_4x": -1.0,
+   "dc_offset": 5.8724671791597416e-08,
+   "hf_above_19k5_db": -101.1,
+   "lufs": -22.9,
+   "lra": 24.4,
+   "true_peak_dbtp": -1.0,
+   "first_db": -200.0,
+   "last_db": -200.0,
+   "tail10ms_rms_db": -120.0,
+   "centroid_hz": 406.0,
+   "attack_centroid_hz": 677.0,
+   "ring_centroid_hz": 330.0,
+   "edt_s": 3.275,
+   "t60_s": 3.623,
+   "t60_fund_s": 3.694,
+   "attack_flatness": 0.076,
+   "sustain_flatness": 0.0,
+   "attack_hf_db": -6.2426,
+   "partials": [
+    [
+     294.1,
+     0.0,
+     1.0014
+    ],
+    [
+     588.3,
+     -6.3,
+     2.0034
+    ],
+    [
+     882.8,
+     -13.4,
+     3.006
+    ],
+    [
+     1177.2,
+     -17.0,
+     4.0086
+    ],
+    [
+     1472.0,
+     -22.0,
+     5.0125
+    ],
+    [
+     1767.0,
+     -22.7,
+     6.017
+    ],
+    [
+     2062.5,
+     -21.1,
+     7.0233
+    ],
+    [
+     2653.7,
+     -20.2,
+     9.0367
+    ]
+   ],
+   "kind": "koto_note",
+   "spectrogram": "spectrograms/koto_note_D4.png"
+  },
+  {
+   "file": "koto_note_A4.wav",
+   "seconds": 4.355,
+   "channels": 1,
+   "sample_peak_dbfs": -1.14,
+   "true_peak_dbtp_4x": -1.0,
+   "dc_offset": 5.877380873997605e-08,
+   "hf_above_19k5_db": -101.4,
+   "lufs": -22.8,
+   "lra": 23.7,
+   "true_peak_dbtp": -1.0,
+   "first_db": -200.0,
+   "last_db": -200.0,
+   "tail10ms_rms_db": -128.8,
+   "centroid_hz": 768.0,
+   "attack_centroid_hz": 1274.0,
+   "ring_centroid_hz": 487.0,
+   "edt_s": 2.287,
+   "t60_s": 2.247,
+   "t60_fund_s": 2.257,
+   "attack_flatness": 0.0198,
+   "sustain_flatness": 0.0,
+   "attack_hf_db": -5.2892,
+   "partials": [
+    [
+     440.7,
+     0.0,
+     1.0017
+    ],
+    [
+     881.5,
+     -7.9,
+     2.0033
+    ],
+    [
+     1322.6,
+     -12.2,
+     3.0058
+    ],
+    [
+     1764.0,
+     -17.6,
+     4.0092
+    ],
+    [
+     2206.1,
+     -13.3,
+     5.0138
+    ],
+    [
+     2648.6,
+     -13.3,
+     6.0196
+    ],
+    [
+     3091.9,
+     -20.8,
+     7.0271
+    ],
+    [
+     3978.3,
+     -19.4,
+     9.0417
+    ]
+   ],
+   "kind": "koto_note",
+   "spectrogram": "spectrograms/koto_note_A4.png"
+  },
+  {
+   "file": "koto_note_D5.wav",
+   "seconds": 3.716,
+   "channels": 1,
+   "sample_peak_dbfs": -1.01,
+   "true_peak_dbtp_4x": -1.0,
+   "dc_offset": 5.846701379093647e-08,
+   "hf_above_19k5_db": -101.8,
+   "lufs": -19.7,
+   "lra": 21.5,
+   "true_peak_dbtp": -1.0,
+   "first_db": -200.0,
+   "last_db": -200.0,
+   "tail10ms_rms_db": -118.9,
+   "centroid_hz": 785.0,
+   "attack_centroid_hz": 1028.0,
+   "ring_centroid_hz": 630.0,
+   "edt_s": 2.063,
+   "t60_s": 1.938,
+   "t60_fund_s": 1.929,
+   "attack_flatness": 0.0122,
+   "sustain_flatness": 0.0,
+   "attack_hf_db": -6.2228,
+   "partials": [
+    [
+     588.3,
+     0.0,
+     1.0017
+    ],
+    [
+     1177.0,
+     -7.1,
+     2.004
+    ],
+    [
+     1766.1,
+     -27.2,
+     3.0069
+    ],
+    [
+     2356.0,
+     -19.3,
+     4.0114
+    ],
+    [
+     2946.7,
+     -19.0,
+     5.0171
+    ],
+    [
+     3537.8,
+     -19.4,
+     6.0235
+    ],
+    [
+     4129.9,
+     -23.4,
+     7.0317
+    ],
+    [
+     5906.1,
+     -29.8,
+     10.0558
+    ]
+   ],
+   "kind": "koto_note",
+   "spectrogram": "spectrograms/koto_note_D5.png"
+  },
+  {
+   "file": "meeting_theme_and_boy.wav",
+   "seconds": 8.313,
+   "channels": 2,
+   "sample_peak_dbfs": -1.1,
+   "true_peak_dbtp_4x": -1.0,
+   "dc_offset": 5.709487016774881e-08,
+   "hf_above_19k5_db": -100.4,
+   "lufs": -16.3,
+   "lra": 15.3,
+   "true_peak_dbtp": -1.0,
+   "first_db": -200.0,
+   "last_db": -200.0,
+   "tail10ms_rms_db": -141.6,
+   "centroid_hz": 625.0,
+   "attack_centroid_hz": 483.0,
+   "kind": "mix",
+   "spectrogram": "spectrograms/meeting_theme_and_boy.png"
+  },
+  {
+   "file": "racing_ostinato_with_theme.wav",
+   "seconds": 16.0,
+   "channels": 2,
+   "sample_peak_dbfs": -1.02,
+   "true_peak_dbtp_4x": -1.0,
+   "dc_offset": 5.98255234460036e-08,
+   "hf_above_19k5_db": -100.4,
+   "lufs": -17.4,
+   "lra": 2.0,
+   "true_peak_dbtp": -1.0,
+   "first_db": -200.0,
+   "last_db": -200.0,
+   "tail10ms_rms_db": -85.7,
+   "centroid_hz": 636.0,
+   "attack_centroid_hz": 704.0,
+   "kind": "mix",
+   "spectrogram": "spectrograms/racing_ostinato_with_theme.png"
+  },
+  {
+   "file": "rin_A5.wav",
+   "seconds": 16.0,
+   "channels": 1,
+   "sample_peak_dbfs": -1.03,
+   "true_peak_dbtp_4x": -1.0,
+   "dc_offset": 5.835294723510742e-08,
+   "hf_above_19k5_db": -101.0,
+   "lufs": -18.5,
+   "lra": 26.6,
+   "true_peak_dbtp": -1.0,
+   "first_db": -200.0,
+   "last_db": -200.0,
+   "tail10ms_rms_db": -142.6,
+   "centroid_hz": 1218.0,
+   "attack_centroid_hz": 1450.0,
+   "ring_centroid_hz": 1199.0,
+   "edt_s": 12.693,
+   "t60_s": 13.663,
+   "t60_fund_s": 13.737,
+   "attack_flatness": 0.0002,
+   "sustain_flatness": 0.0,
+   "attack_hf_db": -6.384,
+   "partials": [
+    [
+     879.8,
+     0.0,
+     0.9998
+    ],
+    [
+     2366.1,
+     -2.8,
+     2.6887
+    ],
+    [
+     3353.2,
+     -49.4,
+     3.8105
+    ],
+    [
+     4498.5,
+     -20.2,
+     5.112
+    ],
+    [
+     6965.7,
+     -34.0,
+     7.9156
+    ]
+   ],
+   "kind": "rin",
+   "spectrogram": "spectrograms/rin_A5.png"
+  }
+ ],
+ "problems": [],
+ "stone_pairs": {
+  "soft": [
+   {
+    "a": "granite_low",
+    "b": "iron",
+    "mfcc_dist": 36.4,
+    "centroid_ratio": 1.08,
+    "t60_ratio": 1.72
+   },
+   {
+    "a": "granite_high",
+    "b": "gold",
+    "mfcc_dist": 76.7,
+    "centroid_ratio": 1.18,
+    "t60_ratio": 3.85
+   },
+   {
+    "a": "granite_high",
+    "b": "iron",
+    "mfcc_dist": 92.6,
+    "centroid_ratio": 1.32,
+    "t60_ratio": 1.96
+   },
+   {
+    "a": "granite_high",
+    "b": "turquoise",
+    "mfcc_dist": 93.1,
+    "centroid_ratio": 1.13,
+    "t60_ratio": 3.47
+   },
+   {
+    "a": "granite_high",
+    "b": "silver",
+    "mfcc_dist": 99.2,
+    "centroid_ratio": 1.33,
+    "t60_ratio": 2.51
+   },
+   {
+    "a": "iron",
+    "b": "turquoise",
+    "mfcc_dist": 106.5,
+    "centroid_ratio": 1.16,
+    "t60_ratio": 1.77
+   },
+   {
+    "a": "granite_low",
+    "b": "granite_high",
+    "mfcc_dist": 107.5,
+    "centroid_ratio": 1.42,
+    "t60_ratio": 1.14
+   },
+   {
+    "a": "granite_low",
+    "b": "turquoise",
+    "mfcc_dist": 124.7,
+    "centroid_ratio": 1.25,
+    "t60_ratio": 3.04
+   },
+   {
+    "a": "gold",
+    "b": "silver",
+    "mfcc_dist": 124.9,
+    "centroid_ratio": 1.12,
+    "t60_ratio": 1.53
+   },
+   {
+    "a": "turquoise",
+    "b": "gold",
+    "mfcc_dist": 128.5,
+    "centroid_ratio": 1.34,
+    "t60_ratio": 1.11
+   },
+   {
+    "a": "iron",
+    "b": "gold",
+    "mfcc_dist": 149.3,
+    "centroid_ratio": 1.56,
+    "t60_ratio": 1.96
+   },
+   {
+    "a": "iron",
+    "b": "silver",
+    "mfcc_dist": 150.7,
+    "centroid_ratio": 1.75,
+    "t60_ratio": 1.28
+   },
+   {
+    "a": "granite_low",
+    "b": "silver",
+    "mfcc_dist": 158.3,
+    "centroid_ratio": 1.88,
+    "t60_ratio": 2.2
+   },
+   {
+    "a": "granite_low",
+    "b": "gold",
+    "mfcc_dist": 164.0,
+    "centroid_ratio": 1.67,
+    "t60_ratio": 3.38
+   },
+   {
+    "a": "turquoise",
+    "b": "silver",
+    "mfcc_dist": 178.7,
+    "centroid_ratio": 1.5,
+    "t60_ratio": 1.38
+   }
+  ],
+  "soft_same_stone_two_strikes_max_mfcc_dist": 6.8,
+  "hard": [
+   {
+    "a": "granite_low",
+    "b": "iron",
+    "mfcc_dist": 44.9,
+    "centroid_ratio": 1.26,
+    "t60_ratio": 1.72
+   },
+   {
+    "a": "granite_high",
+    "b": "iron",
+    "mfcc_dist": 99.1,
+    "centroid_ratio": 1.12,
+    "t60_ratio": 1.96
+   },
+   {
+    "a": "granite_high",
+    "b": "turquoise",
+    "mfcc_dist": 107.6,
+    "centroid_ratio": 1.2,
+    "t60_ratio": 3.47
+   },
+   {
+    "a": "granite_low",
+    "b": "granite_high",
+    "mfcc_dist": 110.0,
+    "centroid_ratio": 1.41,
+    "t60_ratio": 1.14
+   },
+   {
+    "a": "granite_high",
+    "b": "gold",
+    "mfcc_dist": 113.0,
+    "centroid_ratio": 2.03,
+    "t60_ratio": 3.85
+   },
+   {
+    "a": "iron",
+    "b": "turquoise",
+    "mfcc_dist": 130.8,
+    "centroid_ratio": 1.07,
+    "t60_ratio": 1.77
+   },
+   {
+    "a": "granite_high",
+    "b": "silver",
+    "mfcc_dist": 131.6,
+    "centroid_ratio": 2.33,
+    "t60_ratio": 2.51
+   },
+   {
+    "a": "granite_low",
+    "b": "turquoise",
+    "mfcc_dist": 143.0,
+    "centroid_ratio": 1.18,
+    "t60_ratio": 3.04
+   },
+   {
+    "a": "iron",
+    "b": "silver",
+    "mfcc_dist": 169.9,
+    "centroid_ratio": 2.62,
+    "t60_ratio": 1.28
+   },
+   {
+    "a": "gold",
+    "b": "silver",
+    "mfcc_dist": 173.3,
+    "centroid_ratio": 1.15,
+    "t60_ratio": 1.53
+   },
+   {
+    "a": "iron",
+    "b": "gold",
+    "mfcc_dist": 175.0,
+    "centroid_ratio": 2.28,
+    "t60_ratio": 1.96
+   },
+   {
+    "a": "turquoise",
+    "b": "gold",
+    "mfcc_dist": 176.0,
+    "centroid_ratio": 2.43,
+    "t60_ratio": 1.11
+   },
+   {
+    "a": "granite_low",
+    "b": "gold",
+    "mfcc_dist": 185.8,
+    "centroid_ratio": 2.87,
+    "t60_ratio": 3.37
+   },
+   {
+    "a": "granite_low",
+    "b": "silver",
+    "mfcc_dist": 185.8,
+    "centroid_ratio": 3.3,
+    "t60_ratio": 2.2
+   },
+   {
+    "a": "turquoise",
+    "b": "silver",
+    "mfcc_dist": 219.7,
+    "centroid_ratio": 2.79,
+    "t60_ratio": 1.38
+   }
+  ],
+  "hard_same_stone_two_strikes_max_mfcc_dist": 8.2
+ },
+ "extras": {
+  "removal_identity": {
+   "theme_minus_iron": {
+    "max_abs_error": 1.1102230246251565e-16,
+    "relative_db": -318.7
+   },
+   "theme_minus_iron_turquoise": {
+    "max_abs_error": 1.7694179454963432e-16,
+    "relative_db": -314.6
+   },
+   "theme_granite_only": {
+    "max_abs_error": 1.710871028182126e-16,
+    "relative_db": -314.9
+   }
+  }
+ },
+ "ok": true,
+ "stones_overview": "spectrograms/stones_overview_hard.png"
+}

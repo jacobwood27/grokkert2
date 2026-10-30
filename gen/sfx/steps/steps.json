@@ -1,0 +1,78 @@
+{
+ "walk": [
+  {
+   "file": "gen/sfx/steps/walk_00.wav",
+   "onset": 0.015,
+   "src_t": 0.316,
+   "rms_db": -25.3
+  },
+  {
+   "file": "gen/sfx/steps/walk_01.wav",
+   "onset": 0.015,
+   "src_t": 0.871,
+   "rms_db": -20.3
+  },
+  {
+   "file": "gen/sfx/steps/walk_02.wav",
+   "onset": 0.015,
+   "src_t": 1.178,
+   "rms_db": -27.2
+  },
+  {
+   "file": "gen/sfx/steps/walk_03.wav",
+   "onset": 0.015,
+   "src_t": 2.094,
+   "rms_db": -22.3
+  },
+  {
+   "file": "gen/sfx/steps/walk_04.wav",
+   "onset": 0.015,
+   "src_t": 2.522,
+   "rms_db": -24.8
+  },
+  {
+   "file": "gen/sfx/steps/walk_05.wav",
+   "onset": 0.015,
+   "src_t": 3.569,
+   "rms_db": -26.3
+  }
+ ],
+ "run": [
+  {
+   "file": "gen/sfx/steps/run_00.wav",
+   "onset": 0.015,
+   "src_t": 0.272,
+   "rms_db": -26.9
+  },
+  {
+   "file": "gen/sfx/steps/run_01.wav",
+   "onset": 0.015,
+   "src_t": 0.644,
+   "rms_db": -27.4
+  },
+  {
+   "file": "gen/sfx/steps/run_02.wav",
+   "onset": 0.015,
+   "src_t": 1.023,
+   "rms_db": -27.2
+  },
+  {
+   "file": "gen/sfx/steps/run_03.wav",
+   "onset": 0.015,
+   "src_t": 1.391,
+   "rms_db": -24.8
+  },
+  {
+   "file": "gen/sfx/steps/run_04.wav",
+   "onset": 0.015,
+   "src_t": 1.821,
+   "rms_db": -25.3
+  },
+  {
+   "file": "gen/sfx/steps/run_05.wav",
+   "onset": 0.015,
+   "src_t": 2.297,
+   "rms_db": -27.5
+  }
+ ]
+}

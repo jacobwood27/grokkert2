@@ -1,0 +1,8405 @@
+{
+ "N01_t1": {
+  "id": "N01",
+  "take": 1,
+  "who": "NARRATOR",
+  "dur": 8.08,
+  "lead": 0.029,
+  "tail": 0.177,
+  "peak": 0.915,
+  "wer": 0.0,
+  "heard": "Once upon a time, there was a lovely girl rock and a wonderful boy rock who loved each other very much.",
+  "expected": "Once upon a time, there was a lovely girl rock, and a wonderful boy rock, who loved each other very much.",
+  "words": [
+   [
+    "Once",
+    0.0,
+    0.28
+   ],
+   [
+    "upon",
+    0.28,
+    0.58
+   ],
+   [
+    "a",
+    0.58,
+    0.76
+   ],
+   [
+    "time,",
+    0.76,
+    1.2
+   ],
+   [
+    "there",
+    1.58,
+    1.7
+   ],
+   [
+    "was",
+    1.7,
+    1.84
+   ],
+   [
+    "a",
+    1.84,
+    2.02
+   ],
+   [
+    "lovely",
+    2.02,
+    2.56
+   ],
+   [
+    "girl",
+    2.56,
+    2.9
+   ],
+   [
+    "rock",
+    2.9,
+    3.26
+   ],
+   [
+    "and",
+    3.26,
+    3.74
+   ],
+   [
+    "a",
+    3.74,
+    3.9
+   ],
+   [
+    "wonderful",
+    3.9,
+    4.46
+   ],
+   [
+    "boy",
+    4.46,
+    5.02
+   ],
+   [
+    "rock",
+    5.02,
+    5.48
+   ],
+   [
+    "who",
+    5.48,
+    5.92
+   ],
+   [
+    "loved",
+    5.92,
+    6.32
+   ],
+   [
+    "each",
+    6.32,
+    6.54
+   ],
+   [
+    "other",
+    6.54,
+    6.82
+   ],
+   [
+    "very",
+    6.82,
+    7.26
+   ],
+   [
+    "much.",
+    7.26,
+    7.68
+   ]
+  ]
+ },
+ "B01_t1": {
+  "id": "B01",
+  "take": 1,
+  "who": "BOY7",
+  "dur": 1.92,
+  "lead": 0.109,
+  "tail": 0.299,
+  "peak": 0.452,
+  "wer": 0.0,
+  "heard": "Thank you, Grokkert.",
+  "expected": "Thank you, Grokkert!",
+  "words": [
+   [
+    "Thank",
+    0.0,
+    0.46
+   ],
+   [
+    "you,",
+    0.46,
+    0.78
+   ],
+   [
+    "Grokkert.",
+    0.96,
+    1.48
+   ]
+  ]
+ },
+ "G08_t1": {
+  "id": "G08",
+  "take": 1,
+  "who": "GROKKERT",
+  "dur": 2.64,
+  "lead": 0.138,
+  "tail": 0.291,
+  "peak": 0.447,
+  "wer": 0.0,
+  "heard": "I don't know.",
+  "expected": "...I don't know.",
+  "words": [
+   [
+    "I",
+    0.0,
+    1.26
+   ],
+   [
+    "don't",
+    1.26,
+    1.78
+   ],
+   [
+    "know.",
+    1.78,
+    2.08
+   ]
+  ]
+ },
+ "N01_t2": {
+  "id": "N01",
+  "take": 2,
+  "who": "NARRATOR",
+  "dur": 8.08,
+  "lead": 0.029,
+  "tail": 0.161,
+  "peak": 0.901,
+  "wer": 0.0,
+  "heard": "Once upon a time, there was a lovely girl rock and a wonderful boy rock who loved each other very much.",
+  "expected": "Once upon a time, there was a lovely girl rock, and a wonderful boy rock, who loved each other very much.",
+  "words": [
+   [
+    "Once",
+    0.0,
+    0.3
+   ],
+   [
+    "upon",
+    0.3,
+    0.58
+   ],
+   [
+    "a",
+    0.58,
+    0.78
+   ],
+   [
+    "time,",
+    0.78,
+    1.22
+   ],
+   [
+    "there",
+    1.56,
+    1.7
+   ],
+   [
+    "was",
+    1.7,
+    1.86
+   ],
+   [
+    "a",
+    1.86,
+    2.02
+   ],
+   [
+    "lovely",
+    2.02,
+    2.52
+   ],
+   [
+    "girl",
+    2.52,
+    2.88
+   ],
+   [
+    "rock",
+    2.88,
+    3.24
+   ],
+   [
+    "and",
+    3.24,
+    3.72
+   ],
+   [
+    "a",
+    3.72,
+    3.88
+   ],
+   [
+    "wonderful",
+    3.88,
+    4.46
+   ],
+   [
+    "boy",
+    4.46,
+    5.0
+   ],
+   [
+    "rock",
+    5.0,
+    5.44
+   ],
+   [
+    "who",
+    5.44,
+    5.86
+   ],
+   [
+    "loved",
+    5.86,
+    6.26
+   ],
+   [
+    "each",
+    6.26,
+    6.54
+   ],
+   [
+    "other",
+    6.54,
+    6.8
+   ],
+   [
+    "very",
+    6.8,
+    7.26
+   ],
+   [
+    "much.",
+    7.26,
+    7.72
+   ]
+  ]
+ },
+ "N02_t1": {
+  "id": "N02",
+  "take": 1,
+  "who": "NARRATOR",
+  "dur": 4.88,
+  "lead": 0.086,
+  "tail": 0.191,
+  "peak": 0.916,
+  "wer": 0.0,
+  "heard": "After much nagging on her part, he asked her to be his wife.",
+  "expected": "After much nagging on her part... he asked her to be his wife.",
+  "words": [
+   [
+    "After",
+    0.0,
+    0.38
+   ],
+   [
+    "much",
+    0.38,
+    0.82
+   ],
+   [
+    "nagging",
+    0.82,
+    1.42
+   ],
+   [
+    "on",
+    1.42,
+    1.7
+   ],
+   [
+    "her",
+    1.7,
+    1.94
+   ],
+   [
+    "part,",
+    1.94,
+    2.4
+   ],
+   [
+    "he",
+    2.84,
+    3.0
+   ],
+   [
+    "asked",
+    3.0,
+    3.34
+   ],
+   [
+    "her",
+    3.34,
+    3.6
+   ],
+   [
+    "to",
+    3.6,
+    3.76
+   ],
+   [
+    "be",
+    3.76,
+    3.96
+   ],
+   [
+    "his",
+    3.96,
+    4.16
+   ],
+   [
+    "wife.",
+    4.16,
+    4.46
+   ]
+  ]
+ },
+ "N02_t2": {
+  "id": "N02",
+  "take": 2,
+  "who": "NARRATOR",
+  "dur": 5.04,
+  "lead": 0.089,
+  "tail": 0.202,
+  "peak": 0.916,
+  "wer": 0.0,
+  "heard": "After much nagging on her part, he asked her to be his wife.",
+  "expected": "After much nagging on her part... he asked her to be his wife.",
+  "words": [
+   [
+    "After",
+    0.0,
+    0.4
+   ],
+   [
+    "much",
+    0.4,
+    0.86
+   ],
+   [
+    "nagging",
+    0.86,
+    1.48
+   ],
+   [
+    "on",
+    1.48,
+    1.78
+   ],
+   [
+    "her",
+    1.78,
+    2.02
+   ],
+   [
+    "part,",
+    2.02,
+    2.46
+   ],
+   [
+    "he",
+    2.92,
+    3.08
+   ],
+   [
+    "asked",
+    3.08,
+    3.46
+   ],
+   [
+    "her",
+    3.46,
+    3.7
+   ],
+   [
+    "to",
+    3.7,
+    3.88
+   ],
+   [
+    "be",
+    3.88,
+    4.04
+   ],
+   [
+    "his",
+    4.04,
+    4.24
+   ],
+   [
+    "wife.",
+    4.24,
+    4.56
+   ]
+  ]
+ },
+ "N03_t1": {
+  "id": "N03",
+  "take": 1,
+  "who": "NARRATOR",
+  "dur": 5.52,
+  "lead": 0.099,
+  "tail": 0.196,
+  "peak": 0.92,
+  "wer": 0.0,
+  "heard": "A few years later, they welcomed their first son into the world, Grokkert.",
+  "expected": "A few years later, they welcomed their first son into the world. Grokkert.",
+  "words": [
+   [
+    "A",
+    0.0,
+    0.18
+   ],
+   [
+    "few",
+    0.18,
+    0.4
+   ],
+   [
+    "years",
+    0.4,
+    0.68
+   ],
+   [
+    "later,",
+    0.68,
+    1.16
+   ],
+   [
+    "they",
+    1.52,
+    1.64
+   ],
+   [
+    "welcomed",
+    1.64,
+    2.06
+   ],
+   [
+    "their",
+    2.06,
+    2.36
+   ],
+   [
+    "first",
+    2.36,
+    2.78
+   ],
+   [
+    "son",
+    2.78,
+    3.18
+   ],
+   [
+    "into",
+    3.18,
+    3.54
+   ],
+   [
+    "the",
+    3.54,
+    3.72
+   ],
+   [
+    "world,",
+    3.72,
+    4.12
+   ],
+   [
+    "Grokkert.",
+    4.78,
+    5.24
+   ]
+  ]
+ },
+ "N03_t2": {
+  "id": "N03",
+  "take": 2,
+  "who": "NARRATOR",
+  "dur": 5.76,
+  "lead": 0.091,
+  "tail": 0.175,
+  "peak": 0.915,
+  "wer": 0.0,
+  "heard": "A few years later, they welcomed their first son into the world, Grokkert.",
+  "expected": "A few years later, they welcomed their first son into the world. Grokkert.",
+  "words": [
+   [
+    "A",
+    0.0,
+    0.2
+   ],
+   [
+    "few",
+    0.2,
+    0.4
+   ],
+   [
+    "years",
+    0.4,
+    0.68
+   ],
+   [
+    "later,",
+    0.68,
+    1.2
+   ],
+   [
+    "they",
+    1.56,
+    1.72
+   ],
+   [
+    "welcomed",
+    1.72,
+    2.14
+   ],
+   [
+    "their",
+    2.14,
+    2.44
+   ],
+   [
+    "first",
+    2.44,
+    2.92
+   ],
+   [
+    "son",
+    2.92,
+    3.32
+   ],
+   [
+    "into",
+    3.32,
+    3.68
+   ],
+   [
+    "the",
+    3.68,
+    3.86
+   ],
+   [
+    "world,",
+    3.86,
+    4.3
+   ],
+   [
+    "Grokkert.",
+    5.06,
+    5.5
+   ]
+  ]
+ },
+ "N04_t1": {
+  "id": "N04",
+  "take": 1,
+  "who": "NARRATOR",
+  "dur": 2.96,
+  "lead": 0.023,
+  "tail": 0.193,
+  "peak": 0.855,
+  "wer": 0.0,
+  "heard": "And this is where our story begins.",
+  "expected": "And this is where our story begins.",
+  "words": [
+   [
+    "And",
+    0.0,
+    0.24
+   ],
+   [
+    "this",
+    0.24,
+    0.62
+   ],
+   [
+    "is",
+    0.62,
+    1.04
+   ],
+   [
+    "where",
+    1.04,
+    1.32
+   ],
+   [
+    "our",
+    1.32,
+    1.54
+   ],
+   [
+    "story",
+    1.54,
+    1.88
+   ],
+   [
+    "begins.",
+    1.88,
+    2.42
+   ]
+  ]
+ },
+ "N04_t2": {
+  "id": "N04",
+  "take": 2,
+  "who": "NARRATOR",
+  "dur": 3.12,
+  "lead": 0.034,
+  "tail": 0.219,
+  "peak": 0.867,
+  "wer": 0.0,
+  "heard": "And this is where our story begins.",
+  "expected": "And this is where our story begins.",
+  "words": [
+   [
+    "And",
+    0.0,
+    0.24
+   ],
+   [
+    "this",
+    0.24,
+    0.64
+   ],
+   [
+    "is",
+    0.64,
+    1.08
+   ],
+   [
+    "where",
+    1.08,
+    1.36
+   ],
+   [
+    "our",
+    1.36,
+    1.62
+   ],
+   [
+    "story",
+    1.62,
+    2.02
+   ],
+   [
+    "begins.",
+    2.02,
+    2.52
+   ]
+  ]
+ },
+ "N05_t1": {
+  "id": "N05",
+  "take": 1,
+  "who": "NARRATOR",
+  "dur": 5.52,
+  "lead": 0.041,
+  "tail": 0.206,
+  "peak": 0.898,
+  "wer": 0.2,
+  "heard": "Grokkert was special. He was born exactly 500 pounds.",
+  "expected": "Grokkert was special. He was born exactly five hundred pounds.",
+  "words": [
+   [
+    "Grokkert",
+    0.0,
+    0.6
+   ],
+   [
+    "was",
+    0.6,
+    0.9
+   ],
+   [
+    "special.",
+    0.9,
+    1.52
+   ],
+   [
+    "He",
+    2.14,
+    2.32
+   ],
+   [
+    "was",
+    2.32,
+    2.5
+   ],
+   [
+    "born",
+    2.5,
+    2.8
+   ],
+   [
+    "exactly",
+    2.8,
+    3.62
+   ],
+   [
+    "500",
+    3.62,
+    4.6
+   ],
+   [
+    "pounds.",
+    4.6,
+    5.0
+   ]
+  ]
+ },
+ "N05_t2": {
+  "id": "N05",
+  "take": 2,
+  "who": "NARRATOR",
+  "dur": 5.68,
+  "lead": 0.039,
+  "tail": 0.189,
+  "peak": 0.889,
+  "wer": 0.2,
+  "heard": "Grokkert was special. He was born exactly 500 pounds.",
+  "expected": "Grokkert was special. He was born exactly five hundred pounds.",
+  "words": [
+   [
+    "Grokkert",
+    0.0,
+    0.56
+   ],
+   [
+    "was",
+    0.56,
+    0.84
+   ],
+   [
+    "special.",
+    0.84,
+    1.44
+   ],
+   [
+    "He",
+    2.1,
+    2.26
+   ],
+   [
+    "was",
+    2.26,
+    2.46
+   ],
+   [
+    "born",
+    2.46,
+    2.76
+   ],
+   [
+    "exactly",
+    2.76,
+    3.58
+   ],
+   [
+    "500",
+    3.58,
+    4.54
+   ],
+   [
+    "pounds.",
+    4.54,
+    5.1
+   ]
+  ]
+ },
+ "N06a_t1": {
+  "id": "N06a",
+  "take": 1,
+  "who": "NARRATOR",
+  "dur": 2.88,
+  "lead": 0.063,
+  "tail": 0.171,
+  "peak": 0.918,
+  "wer": 0.0,
+  "heard": "He was hard, but not too hard.",
+  "expected": "He was hard, but not too hard.",
+  "words": [
+   [
+    "He",
+    0.0,
+    0.18
+   ],
+   [
+    "was",
+    0.18,
+    0.34
+   ],
+   [
+    "hard,",
+    0.34,
+    0.86
+   ],
+   [
+    "but",
+    1.26,
+    1.48
+   ],
+   [
+    "not",
+    1.48,
+    1.84
+   ],
+   [
+    "too",
+    1.84,
+    2.22
+   ],
+   [
+    "hard.",
+    2.22,
+    2.58
+   ]
+  ]
+ },
+ "N06a_t2": {
+  "id": "N06a",
+  "take": 2,
+  "who": "NARRATOR",
+  "dur": 2.8,
+  "lead": 0.049,
+  "tail": 0.144,
+  "peak": 0.883,
+  "wer": 0.0,
+  "heard": "He was hard, but not too hard.",
+  "expected": "He was hard, but not too hard.",
+  "words": [
+   [
+    "He",
+    0.0,
+    0.16
+   ],
+   [
+    "was",
+    0.16,
+    0.32
+   ],
+   [
+    "hard,",
+    0.32,
+    0.9
+   ],
+   [
+    "but",
+    1.36,
+    1.5
+   ],
+   [
+    "not",
+    1.5,
+    1.78
+   ],
+   [
+    "too",
+    1.78,
+    2.1
+   ],
+   [
+    "hard.",
+    2.1,
+    2.52
+   ]
+  ]
+ },
+ "N06b_t1": {
+  "id": "N06b",
+  "take": 1,
+  "who": "NARRATOR",
+  "dur": 2.88,
+  "lead": 0.037,
+  "tail": 0.223,
+  "peak": 0.862,
+  "wer": 0.0,
+  "heard": "Shiny, but not too shiny.",
+  "expected": "Shiny, but not too shiny.",
+  "words": [
+   [
+    "Shiny,",
+    0.0,
+    0.52
+   ],
+   [
+    "but",
+    1.04,
+    1.22
+   ],
+   [
+    "not",
+    1.22,
+    1.62
+   ],
+   [
+    "too",
+    1.62,
+    2.0
+   ],
+   [
+    "shiny.",
+    2.0,
+    2.38
+   ]
+  ]
+ },
+ "N06b_t2": {
+  "id": "N06b",
+  "take": 2,
+  "who": "NARRATOR",
+  "dur": 2.88,
+  "lead": 0.038,
+  "tail": 0.18,
+  "peak": 0.852,
+  "wer": 0.0,
+  "heard": "Shiny, but not too shiny.",
+  "expected": "Shiny, but not too shiny.",
+  "words": [
+   [
+    "Shiny,",
+    0.0,
+    0.52
+   ],
+   [
+    "but",
+    1.02,
+    1.24
+   ],
+   [
+    "not",
+    1.24,
+    1.64
+   ],
+   [
+    "too",
+    1.64,
+    2.06
+   ],
+   [
+    "shiny.",
+    2.06,
+    2.42
+   ]
+  ]
+ },
+ "N06c_t1": {
+  "id": "N06c",
+  "take": 1,
+  "who": "NARRATOR",
+  "dur": 2.8,
+  "lead": 0.022,
+  "tail": 0.193,
+  "peak": 0.866,
+  "wer": 0.0,
+  "heard": "Angular, but not too angular.",
+  "expected": "Angular, but not too angular.",
+  "words": [
+   [
+    "Angular,",
+    0.0,
+    0.5
+   ],
+   [
+    "but",
+    1.0,
+    1.14
+   ],
+   [
+    "not",
+    1.14,
+    1.52
+   ],
+   [
+    "too",
+    1.52,
+    1.9
+   ],
+   [
+    "angular.",
+    1.9,
+    2.34
+   ]
+  ]
+ },
+ "N06c_t2": {
+  "id": "N06c",
+  "take": 2,
+  "who": "NARRATOR",
+  "dur": 2.8,
+  "lead": 0.027,
+  "tail": 0.164,
+  "peak": 0.833,
+  "wer": 0.0,
+  "heard": "Angular, but not too angular.",
+  "expected": "Angular, but not too angular.",
+  "words": [
+   [
+    "Angular,",
+    0.0,
+    0.52
+   ],
+   [
+    "but",
+    1.0,
+    1.12
+   ],
+   [
+    "not",
+    1.12,
+    1.48
+   ],
+   [
+    "too",
+    1.48,
+    1.9
+   ],
+   [
+    "angular.",
+    1.9,
+    2.32
+   ]
+  ]
+ },
+ "N06d_t1": {
+  "id": "N06d",
+  "take": 1,
+  "who": "NARRATOR",
+  "dur": 4.72,
+  "lead": 0.037,
+  "tail": 0.208,
+  "peak": 0.887,
+  "wer": 0.071,
+  "heard": "He had veins of precious awe, but not so much as to be gaudy.",
+  "expected": "He had veins of precious ore, but not so much as to be gaudy.",
+  "words": [
+   [
+    "He",
+    0.0,
+    0.16
+   ],
+   [
+    "had",
+    0.16,
+    0.38
+   ],
+   [
+    "veins",
+    0.38,
+    0.84
+   ],
+   [
+    "of",
+    0.84,
+    1.16
+   ],
+   [
+    "precious",
+    1.16,
+    1.66
+   ],
+   [
+    "awe,",
+    1.66,
+    2.16
+   ],
+   [
+    "but",
+    2.64,
+    2.74
+   ],
+   [
+    "not",
+    2.74,
+    2.94
+   ],
+   [
+    "so",
+    2.94,
+    3.18
+   ],
+   [
+    "much",
+    3.18,
+    3.44
+   ],
+   [
+    "as",
+    3.44,
+    3.68
+   ],
+   [
+    "to",
+    3.68,
+    3.82
+   ],
+   [
+    "be",
+    3.82,
+    3.96
+   ],
+   [
+    "gaudy.",
+    3.96,
+    4.46
+   ]
+  ]
+ },
+ "N06d_t2": {
+  "id": "N06d",
+  "take": 2,
+  "who": "NARRATOR",
+  "dur": 4.88,
+  "lead": 0.041,
+  "tail": 0.216,
+  "peak": 0.934,
+  "wer": 0.071,
+  "heard": "He had veins of precious awe, but not so much as to be gaudy.",
+  "expected": "He had veins of precious ore, but not so much as to be gaudy.",
+  "words": [
+   [
+    "He",
+    0.0,
+    0.16
+   ],
+   [
+    "had",
+    0.16,
+    0.36
+   ],
+   [
+    "veins",
+    0.36,
+    0.82
+   ],
+   [
+    "of",
+    0.82,
+    1.14
+   ],
+   [
+    "precious",
+    1.14,
+    1.64
+   ],
+   [
+    "awe,",
+    1.64,
+    2.18
+   ],
+   [
+    "but",
+    2.68,
+    2.82
+   ],
+   [
+    "not",
+    2.82,
+    3.02
+   ],
+   [
+    "so",
+    3.02,
+    3.28
+   ],
+   [
+    "much",
+    3.28,
+    3.54
+   ],
+   [
+    "as",
+    3.54,
+    3.78
+   ],
+   [
+    "to",
+    3.78,
+    3.92
+   ],
+   [
+    "be",
+    3.92,
+    4.08
+   ],
+   [
+    "gaudy.",
+    4.08,
+    4.6
+   ]
+  ]
+ },
+ "N07_t1": {
+  "id": "N07",
+  "take": 1,
+  "who": "NARRATOR",
+  "dur": 4.4,
+  "lead": 0.084,
+  "tail": 0.198,
+  "peak": 0.886,
+  "wer": 0.0,
+  "heard": "In short, he was wonderful. What a lucky boy.",
+  "expected": "In short, he was wonderful. What a lucky boy.",
+  "words": [
+   [
+    "In",
+    0.0,
+    0.24
+   ],
+   [
+    "short,",
+    0.24,
+    0.62
+   ],
+   [
+    "he",
+    1.1,
+    1.26
+   ],
+   [
+    "was",
+    1.26,
+    1.5
+   ],
+   [
+    "wonderful.",
+    1.5,
+    2.16
+   ],
+   [
+    "What",
+    2.88,
+    3.04
+   ],
+   [
+    "a",
+    3.04,
+    3.24
+   ],
+   [
+    "lucky",
+    3.24,
+    3.66
+   ],
+   [
+    "boy.",
+    3.66,
+    4.06
+   ]
+  ]
+ },
+ "N07_t2": {
+  "id": "N07",
+  "take": 2,
+  "who": "NARRATOR",
+  "dur": 4.4,
+  "lead": 0.07,
+  "tail": 0.142,
+  "peak": 0.899,
+  "wer": 0.0,
+  "heard": "In short, he was wonderful. What a lucky boy.",
+  "expected": "In short, he was wonderful. What a lucky boy.",
+  "words": [
+   [
+    "In",
+    0.0,
+    0.2
+   ],
+   [
+    "short,",
+    0.2,
+    0.58
+   ],
+   [
+    "he",
+    1.06,
+    1.22
+   ],
+   [
+    "was",
+    1.22,
+    1.48
+   ],
+   [
+    "wonderful.",
+    1.48,
+    2.16
+   ],
+   [
+    "What",
+    2.86,
+    3.02
+   ],
+   [
+    "a",
+    3.02,
+    3.22
+   ],
+   [
+    "lucky",
+    3.22,
+    3.68
+   ],
+   [
+    "boy.",
+    3.68,
+    4.06
+   ]
+  ]
+ },
+ "N08_t1": {
+  "id": "N08",
+  "take": 1,
+  "who": "NARRATOR",
+  "dur": 5.6,
+  "lead": 0.048,
+  "tail": 0.213,
+  "peak": 0.853,
+  "wer": 0.053,
+  "heard": "When he was only three, he gave some of his gold to a neighbour who was born with none.",
+  "expected": "When he was only three, he gave some of his gold to a neighbor who was born with none.",
+  "words": [
+   [
+    "When",
+    0.0,
+    0.18
+   ],
+   [
+    "he",
+    0.18,
+    0.34
+   ],
+   [
+    "was",
+    0.34,
+    0.5
+   ],
+   [
+    "only",
+    0.5,
+    0.84
+   ],
+   [
+    "three,",
+    0.84,
+    1.26
+   ],
+   [
+    "he",
+    1.74,
+    1.84
+   ],
+   [
+    "gave",
+    1.84,
+    2.06
+   ],
+   [
+    "some",
+    2.06,
+    2.36
+   ],
+   [
+    "of",
+    2.36,
+    2.5
+   ],
+   [
+    "his",
+    2.5,
+    2.68
+   ],
+   [
+    "gold",
+    2.68,
+    2.98
+   ],
+   [
+    "to",
+    2.98,
+    3.22
+   ],
+   [
+    "a",
+    3.22,
+    3.38
+   ],
+   [
+    "neighbour",
+    3.38,
+    3.66
+   ],
+   [
+    "who",
+    3.66,
+    4.16
+   ],
+   [
+    "was",
+    4.16,
+    4.32
+   ],
+   [
+    "born",
+    4.32,
+    4.66
+   ],
+   [
+    "with",
+    4.66,
+    4.94
+   ],
+   [
+    "none.",
+    4.94,
+    5.22
+   ]
+  ]
+ },
+ "N08_t2": {
+  "id": "N08",
+  "take": 2,
+  "who": "NARRATOR",
+  "dur": 5.6,
+  "lead": 0.055,
+  "tail": 0.174,
+  "peak": 0.885,
+  "wer": 0.053,
+  "heard": "When he was only three, he gave some of his gold to a neighbour who was born with none.",
+  "expected": "When he was only three, he gave some of his gold to a neighbor who was born with none.",
+  "words": [
+   [
+    "When",
+    0.0,
+    0.18
+   ],
+   [
+    "he",
+    0.18,
+    0.34
+   ],
+   [
+    "was",
+    0.34,
+    0.5
+   ],
+   [
+    "only",
+    0.5,
+    0.82
+   ],
+   [
+    "three,",
+    0.82,
+    1.24
+   ],
+   [
+    "he",
+    1.7,
+    1.84
+   ],
+   [
+    "gave",
+    1.84,
+    2.06
+   ],
+   [
+    "some",
+    2.06,
+    2.36
+   ],
+   [
+    "of",
+    2.36,
+    2.5
+   ],
+   [
+    "his",
+    2.5,
+    2.66
+   ],
+   [
+    "gold",
+    2.66,
+    3.04
+   ],
+   [
+    "to",
+    3.04,
+    3.28
+   ],
+   [
+    "a",
+    3.28,
+    3.44
+   ],
+   [
+    "neighbour",
+    3.44,
+    3.72
+   ],
+   [
+    "who",
+    3.72,
+    4.16
+   ],
+   [
+    "was",
+    4.16,
+    4.3
+   ],
+   [
+    "born",
+    4.3,
+    4.64
+   ],
+   [
+    "with",
+    4.64,
+    4.9
+   ],
+   [
+    "none.",
+    4.9,
+    5.18
+   ]
+  ]
+ },
+ "G01_t1": {
+  "id": "G01",
+  "take": 1,
+  "who": "GROKKERT3",
+  "dur": 5.2,
+  "lead": 0.21,
+  "tail": 0.108,
+  "peak": 0.594,
+  "wer": 0.0,
+  "heard": "I still have more to share. No one in this world should be left so haveless.",
+  "expected": "I still have more to share. No one in this world should be left so haveless.",
+  "words": [
+   [
+    "I",
+    0.0,
+    0.32
+   ],
+   [
+    "still",
+    0.32,
+    0.64
+   ],
+   [
+    "have",
+    0.64,
+    0.88
+   ],
+   [
+    "more",
+    0.88,
+    1.12
+   ],
+   [
+    "to",
+    1.12,
+    1.3
+   ],
+   [
+    "share.",
+    1.3,
+    1.68
+   ],
+   [
+    "No",
+    2.38,
+    2.54
+   ],
+   [
+    "one",
+    2.54,
+    2.78
+   ],
+   [
+    "in",
+    2.78,
+    2.94
+   ],
+   [
+    "this",
+    2.94,
+    3.1
+   ],
+   [
+    "world",
+    3.1,
+    3.38
+   ],
+   [
+    "should",
+    3.38,
+    3.6
+   ],
+   [
+    "be",
+    3.6,
+    3.78
+   ],
+   [
+    "left",
+    3.78,
+    3.98
+   ],
+   [
+    "so",
+    3.98,
+    4.3
+   ],
+   [
+    "haveless.",
+    4.3,
+    4.92
+   ]
+  ]
+ },
+ "G01_t2": {
+  "id": "G01",
+  "take": 2,
+  "who": "GROKKERT3",
+  "dur": 5.2,
+  "lead": 0.118,
+  "tail": 0.142,
+  "peak": 0.424,
+  "wer": 0.0,
+  "heard": "I still have more to share. No one in this world should be left so haveless.",
+  "expected": "I still have more to share. No one in this world should be left so haveless.",
+  "words": [
+   [
+    "I",
+    0.0,
+    0.24
+   ],
+   [
+    "still",
+    0.24,
+    0.52
+   ],
+   [
+    "have",
+    0.52,
+    0.78
+   ],
+   [
+    "more",
+    0.78,
+    1.02
+   ],
+   [
+    "to",
+    1.02,
+    1.2
+   ],
+   [
+    "share.",
+    1.2,
+    1.56
+   ],
+   [
+    "No",
+    2.16,
+    2.42
+   ],
+   [
+    "one",
+    2.42,
+    2.64
+   ],
+   [
+    "in",
+    2.64,
+    2.78
+   ],
+   [
+    "this",
+    2.78,
+    2.96
+   ],
+   [
+    "world",
+    2.96,
+    3.26
+   ],
+   [
+    "should",
+    3.26,
+    3.46
+   ],
+   [
+    "be",
+    3.46,
+    3.66
+   ],
+   [
+    "left",
+    3.66,
+    3.86
+   ],
+   [
+    "so",
+    3.86,
+    4.22
+   ],
+   [
+    "haveless.",
+    4.22,
+    4.86
+   ]
+  ]
+ },
+ "N09_t1": {
+  "id": "N09",
+  "take": 1,
+  "who": "NARRATOR",
+  "dur": 1.36,
+  "lead": 0.102,
+  "tail": 0.117,
+  "peak": 0.716,
+  "wer": 0.0,
+  "heard": "Bless his soul.",
+  "expected": "Bless his soul.",
+  "words": [
+   [
+    "Bless",
+    0.0,
+    0.34
+   ],
+   [
+    "his",
+    0.34,
+    0.6
+   ],
+   [
+    "soul.",
+    0.6,
+    0.96
+   ]
+  ]
+ },
+ "N09_t2": {
+  "id": "N09",
+  "take": 2,
+  "who": "NARRATOR",
+  "dur": 1.52,
+  "lead": 0.097,
+  "tail": 0.275,
+  "peak": 0.707,
+  "wer": 0.0,
+  "heard": "Bless his soul.",
+  "expected": "Bless his soul.",
+  "words": [
+   [
+    "Bless",
+    0.0,
+    0.36
+   ],
+   [
+    "his",
+    0.36,
+    0.62
+   ],
+   [
+    "soul.",
+    0.62,
+    1.02
+   ]
+  ]
+ },
+ "N10_t1": {
+  "id": "N10",
+  "take": 1,
+  "who": "NARRATOR",
+  "dur": 5.92,
+  "lead": 0.037,
+  "tail": 0.214,
+  "peak": 0.895,
+  "wer": 0.0,
+  "heard": "Grokkert could tell he was lucky, and he felt guilty for being so special.",
+  "expected": "Grokkert could tell he was lucky. And he felt guilty, for being so special.",
+  "words": [
+   [
+    "Grokkert",
+    0.0,
+    0.48
+   ],
+   [
+    "could",
+    0.48,
+    0.66
+   ],
+   [
+    "tell",
+    0.66,
+    1.04
+   ],
+   [
+    "he",
+    1.04,
+    1.34
+   ],
+   [
+    "was",
+    1.34,
+    1.52
+   ],
+   [
+    "lucky,",
+    1.52,
+    2.0
+   ],
+   [
+    "and",
+    2.62,
+    2.86
+   ],
+   [
+    "he",
+    2.86,
+    3.0
+   ],
+   [
+    "felt",
+    3.0,
+    3.18
+   ],
+   [
+    "guilty",
+    3.18,
+    3.82
+   ],
+   [
+    "for",
+    3.82,
+    4.38
+   ],
+   [
+    "being",
+    4.38,
+    4.6
+   ],
+   [
+    "so",
+    4.6,
+    4.92
+   ],
+   [
+    "special.",
+    4.92,
+    5.44
+   ]
+  ]
+ },
+ "N10_t2": {
+  "id": "N10",
+  "take": 2,
+  "who": "NARRATOR",
+  "dur": 5.84,
+  "lead": 0.044,
+  "tail": 0.219,
+  "peak": 0.893,
+  "wer": 0.0,
+  "heard": "Grokkert could tell he was lucky, and he felt guilty for being so special.",
+  "expected": "Grokkert could tell he was lucky. And he felt guilty, for being so special.",
+  "words": [
+   [
+    "Grokkert",
+    0.0,
+    0.5
+   ],
+   [
+    "could",
+    0.5,
+    0.68
+   ],
+   [
+    "tell",
+    0.68,
+    1.06
+   ],
+   [
+    "he",
+    1.06,
+    1.34
+   ],
+   [
+    "was",
+    1.34,
+    1.5
+   ],
+   [
+    "lucky,",
+    1.5,
+    1.96
+   ],
+   [
+    "and",
+    2.58,
+    2.76
+   ],
+   [
+    "he",
+    2.76,
+    2.9
+   ],
+   [
+    "felt",
+    2.9,
+    3.08
+   ],
+   [
+    "guilty",
+    3.08,
+    3.7
+   ],
+   [
+    "for",
+    3.7,
+    4.3
+   ],
+   [
+    "being",
+    4.3,
+    4.56
+   ],
+   [
+    "so",
+    4.56,
+    4.86
+   ],
+   [
+    "special.",
+    4.86,
+    5.36
+   ]
+  ]
+ },
+ "N11_t1": {
+  "id": "N11",
+  "take": 1,
+  "who": "NARRATOR",
+  "dur": 5.12,
+  "lead": 0.054,
+  "tail": 0.152,
+  "peak": 0.885,
+  "wer": 0.0,
+  "heard": "So he decided to make other people's lives a little better, whenever he could.",
+  "expected": "So he decided to make other people's lives a little better, whenever he could.",
+  "words": [
+   [
+    "So",
+    0.0,
+    0.28
+   ],
+   [
+    "he",
+    0.28,
+    0.62
+   ],
+   [
+    "decided",
+    0.62,
+    0.98
+   ],
+   [
+    "to",
+    0.98,
+    1.3
+   ],
+   [
+    "make",
+    1.3,
+    1.46
+   ],
+   [
+    "other",
+    1.46,
+    1.84
+   ],
+   [
+    "people's",
+    1.84,
+    2.38
+   ],
+   [
+    "lives",
+    2.38,
+    2.64
+   ],
+   [
+    "a",
+    2.64,
+    2.88
+   ],
+   [
+    "little",
+    2.88,
+    3.08
+   ],
+   [
+    "better,",
+    3.08,
+    3.58
+   ],
+   [
+    "whenever",
+    3.96,
+    4.24
+   ],
+   [
+    "he",
+    4.24,
+    4.56
+   ],
+   [
+    "could.",
+    4.56,
+    4.82
+   ]
+  ]
+ },
+ "N11_t2": {
+  "id": "N11",
+  "take": 2,
+  "who": "NARRATOR",
+  "dur": 5.2,
+  "lead": 0.035,
+  "tail": 0.155,
+  "peak": 0.876,
+  "wer": 0.0,
+  "heard": "So he decided to make other people's lives a little better, whenever he could.",
+  "expected": "So he decided to make other people's lives a little better, whenever he could.",
+  "words": [
+   [
+    "So",
+    0.0,
+    0.3
+   ],
+   [
+    "he",
+    0.3,
+    0.74
+   ],
+   [
+    "decided",
+    0.74,
+    1.12
+   ],
+   [
+    "to",
+    1.12,
+    1.46
+   ],
+   [
+    "make",
+    1.46,
+    1.62
+   ],
+   [
+    "other",
+    1.62,
+    1.96
+   ],
+   [
+    "people's",
+    1.96,
+    2.5
+   ],
+   [
+    "lives",
+    2.5,
+    2.78
+   ],
+   [
+    "a",
+    2.78,
+    3.0
+   ],
+   [
+    "little",
+    3.0,
+    3.22
+   ],
+   [
+    "better,",
+    3.22,
+    3.76
+   ],
+   [
+    "whenever",
+    4.06,
+    4.34
+   ],
+   [
+    "he",
+    4.34,
+    4.66
+   ],
+   [
+    "could.",
+    4.66,
+    4.92
+   ]
+  ]
+ },
+ "N12_t1": {
+  "id": "N12",
+  "take": 1,
+  "who": "NARRATOR",
+  "dur": 5.92,
+  "lead": 0.024,
+  "tail": 0.165,
+  "peak": 0.822,
+  "wer": 0.0,
+  "heard": "It became his essence, and with singular focus, he raced through his life.",
+  "expected": "It became his essence. And with singular focus, he raced through his life.",
+  "words": [
+   [
+    "It",
+    0.0,
+    0.16
+   ],
+   [
+    "became",
+    0.16,
+    0.6
+   ],
+   [
+    "his",
+    0.6,
+    0.98
+   ],
+   [
+    "essence,",
+    0.98,
+    1.58
+   ],
+   [
+    "and",
+    2.22,
+    2.46
+   ],
+   [
+    "with",
+    2.46,
+    2.6
+   ],
+   [
+    "singular",
+    2.6,
+    3.14
+   ],
+   [
+    "focus,",
+    3.14,
+    3.8
+   ],
+   [
+    "he",
+    4.22,
+    4.28
+   ],
+   [
+    "raced",
+    4.28,
+    4.7
+   ],
+   [
+    "through",
+    4.7,
+    5.04
+   ],
+   [
+    "his",
+    5.04,
+    5.26
+   ],
+   [
+    "life.",
+    5.26,
+    5.56
+   ]
+  ]
+ },
+ "N12_t2": {
+  "id": "N12",
+  "take": 2,
+  "who": "NARRATOR",
+  "dur": 5.84,
+  "lead": 0.042,
+  "tail": 0.172,
+  "peak": 0.896,
+  "wer": 0.0,
+  "heard": "It became his essence, and with singular focus, he raced through his life.",
+  "expected": "It became his essence. And with singular focus, he raced through his life.",
+  "words": [
+   [
+    "It",
+    0.0,
+    0.18
+   ],
+   [
+    "became",
+    0.18,
+    0.58
+   ],
+   [
+    "his",
+    0.58,
+    0.92
+   ],
+   [
+    "essence,",
+    0.92,
+    1.5
+   ],
+   [
+    "and",
+    2.16,
+    2.4
+   ],
+   [
+    "with",
+    2.4,
+    2.54
+   ],
+   [
+    "singular",
+    2.54,
+    3.1
+   ],
+   [
+    "focus,",
+    3.1,
+    3.68
+   ],
+   [
+    "he",
+    3.96,
+    4.14
+   ],
+   [
+    "raced",
+    4.14,
+    4.56
+   ],
+   [
+    "through",
+    4.56,
+    4.96
+   ],
+   [
+    "his",
+    4.96,
+    5.14
+   ],
+   [
+    "life.",
+    5.14,
+    5.46
+   ]
+  ]
+ },
+ "P01_t1": {
+  "id": "P01",
+  "take": 1,
+  "who": "PARENT",
+  "dur": 4.4,
+  "lead": 0.039,
+  "tail": 0.124,
+  "peak": 0.68,
+  "wer": 0.0,
+  "heard": "Grow up and be like Grokkert, and you'll live a long and happy life.",
+  "expected": "Grow up and be like Grokkert, and you'll live a long and happy life.",
+  "words": [
+   [
+    "Grow",
+    0.0,
+    0.28
+   ],
+   [
+    "up",
+    0.28,
+    0.56
+   ],
+   [
+    "and",
+    0.56,
+    0.82
+   ],
+   [
+    "be",
+    0.82,
+    1.0
+   ],
+   [
+    "like",
+    1.0,
+    1.24
+   ],
+   [
+    "Grokkert,",
+    1.24,
+    1.8
+   ],
+   [
+    "and",
+    2.08,
+    2.18
+   ],
+   [
+    "you'll",
+    2.18,
+    2.4
+   ],
+   [
+    "live",
+    2.4,
+    2.52
+   ],
+   [
+    "a",
+    2.52,
+    2.74
+   ],
+   [
+    "long",
+    2.74,
+    3.06
+   ],
+   [
+    "and",
+    3.06,
+    3.36
+   ],
+   [
+    "happy",
+    3.36,
+    3.7
+   ],
+   [
+    "life.",
+    3.7,
+    4.06
+   ]
+  ]
+ },
+ "P01_t2": {
+  "id": "P01",
+  "take": 2,
+  "who": "PARENT",
+  "dur": 4.4,
+  "lead": 0.027,
+  "tail": 0.1,
+  "peak": 0.61,
+  "wer": 0.0,
+  "heard": "Grow up and be like Grokkert, and you'll live a long and happy life.",
+  "expected": "Grow up and be like Grokkert, and you'll live a long and happy life.",
+  "words": [
+   [
+    "Grow",
+    0.0,
+    0.28
+   ],
+   [
+    "up",
+    0.28,
+    0.56
+   ],
+   [
+    "and",
+    0.56,
+    0.82
+   ],
+   [
+    "be",
+    0.82,
+    1.02
+   ],
+   [
+    "like",
+    1.02,
+    1.26
+   ],
+   [
+    "Grokkert,",
+    1.26,
+    1.8
+   ],
+   [
+    "and",
+    2.04,
+    2.18
+   ],
+   [
+    "you'll",
+    2.18,
+    2.42
+   ],
+   [
+    "live",
+    2.42,
+    2.54
+   ],
+   [
+    "a",
+    2.54,
+    2.74
+   ],
+   [
+    "long",
+    2.74,
+    3.06
+   ],
+   [
+    "and",
+    3.06,
+    3.38
+   ],
+   [
+    "happy",
+    3.38,
+    3.76
+   ],
+   [
+    "life.",
+    3.76,
+    4.1
+   ]
+  ]
+ },
+ "N13_t1": {
+  "id": "N13",
+  "take": 1,
+  "who": "NARRATOR",
+  "dur": 3.2,
+  "lead": 0.052,
+  "tail": 0.197,
+  "peak": 0.895,
+  "wer": 0.0,
+  "heard": "If only all of us could be like Grokkert.",
+  "expected": "If only all of us could be like Grokkert.",
+  "words": [
+   [
+    "If",
+    0.0,
+    0.22
+   ],
+   [
+    "only",
+    0.22,
+    0.68
+   ],
+   [
+    "all",
+    0.68,
+    1.16
+   ],
+   [
+    "of",
+    1.16,
+    1.36
+   ],
+   [
+    "us",
+    1.36,
+    1.62
+   ],
+   [
+    "could",
+    1.62,
+    1.84
+   ],
+   [
+    "be",
+    1.84,
+    2.06
+   ],
+   [
+    "like",
+    2.06,
+    2.32
+   ],
+   [
+    "Grokkert.",
+    2.32,
+    2.92
+   ]
+  ]
+ },
+ "N13_t2": {
+  "id": "N13",
+  "take": 2,
+  "who": "NARRATOR",
+  "dur": 3.2,
+  "lead": 0.057,
+  "tail": 0.352,
+  "peak": 0.926,
+  "wer": 0.0,
+  "heard": "If only all of us could be like Grokkert.",
+  "expected": "If only all of us could be like Grokkert.",
+  "words": [
+   [
+    "If",
+    0.0,
+    0.22
+   ],
+   [
+    "only",
+    0.22,
+    0.64
+   ],
+   [
+    "all",
+    0.64,
+    1.08
+   ],
+   [
+    "of",
+    1.08,
+    1.32
+   ],
+   [
+    "us",
+    1.32,
+    1.54
+   ],
+   [
+    "could",
+    1.54,
+    1.74
+   ],
+   [
+    "be",
+    1.74,
+    1.96
+   ],
+   [
+    "like",
+    1.96,
+    2.22
+   ],
+   [
+    "Grokkert.",
+    2.22,
+    2.76
+   ]
+  ]
+ },
+ "N14_t1": {
+  "id": "N14",
+  "take": 1,
+  "who": "NARRATOR",
+  "dur": 8.0,
+  "lead": 0.03,
+  "tail": 0.219,
+  "peak": 0.894,
+  "wer": 0.0,
+  "heard": "One day, at his usual spot by the stream, Grokkert saw a human. The little human had lost his way.",
+  "expected": "One day, at his usual spot by the stream, Grokkert saw a human. The little human had lost his way.",
+  "words": [
+   [
+    "One",
+    0.0,
+    0.22
+   ],
+   [
+    "day,",
+    0.22,
+    0.6
+   ],
+   [
+    "at",
+    0.98,
+    1.08
+   ],
+   [
+    "his",
+    1.08,
+    1.26
+   ],
+   [
+    "usual",
+    1.26,
+    1.64
+   ],
+   [
+    "spot",
+    1.64,
+    2.1
+   ],
+   [
+    "by",
+    2.1,
+    2.36
+   ],
+   [
+    "the",
+    2.36,
+    2.54
+   ],
+   [
+    "stream,",
+    2.54,
+    3.0
+   ],
+   [
+    "Grokkert",
+    3.64,
+    4.0
+   ],
+   [
+    "saw",
+    4.0,
+    4.36
+   ],
+   [
+    "a",
+    4.36,
+    4.58
+   ],
+   [
+    "human.",
+    4.58,
+    4.9
+   ],
+   [
+    "The",
+    5.6,
+    5.72
+   ],
+   [
+    "little",
+    5.72,
+    5.98
+   ],
+   [
+    "human",
+    5.98,
+    6.46
+   ],
+   [
+    "had",
+    6.46,
+    6.78
+   ],
+   [
+    "lost",
+    6.78,
+    7.02
+   ],
+   [
+    "his",
+    7.02,
+    7.3
+   ],
+   [
+    "way.",
+    7.3,
+    7.64
+   ]
+  ]
+ },
+ "N14_t2": {
+  "id": "N14",
+  "take": 2,
+  "who": "NARRATOR",
+  "dur": 7.84,
+  "lead": 0.032,
+  "tail": 0.199,
+  "peak": 0.836,
+  "wer": 0.0,
+  "heard": "One day, at his usual spot by the stream, Grokkert saw a human. The little human had lost his way.",
+  "expected": "One day, at his usual spot by the stream, Grokkert saw a human. The little human had lost his way.",
+  "words": [
+   [
+    "One",
+    0.0,
+    0.24
+   ],
+   [
+    "day,",
+    0.24,
+    0.6
+   ],
+   [
+    "at",
+    1.0,
+    1.04
+   ],
+   [
+    "his",
+    1.04,
+    1.22
+   ],
+   [
+    "usual",
+    1.22,
+    1.58
+   ],
+   [
+    "spot",
+    1.58,
+    2.0
+   ],
+   [
+    "by",
+    2.0,
+    2.26
+   ],
+   [
+    "the",
+    2.26,
+    2.42
+   ],
+   [
+    "stream,",
+    2.42,
+    2.9
+   ],
+   [
+    "Grokkert",
+    3.56,
+    3.9
+   ],
+   [
+    "saw",
+    3.9,
+    4.2
+   ],
+   [
+    "a",
+    4.2,
+    4.42
+   ],
+   [
+    "human.",
+    4.42,
+    4.74
+   ],
+   [
+    "The",
+    5.5,
+    5.64
+   ],
+   [
+    "little",
+    5.64,
+    5.9
+   ],
+   [
+    "human",
+    5.9,
+    6.36
+   ],
+   [
+    "had",
+    6.36,
+    6.64
+   ],
+   [
+    "lost",
+    6.64,
+    6.88
+   ],
+   [
+    "his",
+    6.88,
+    7.14
+   ],
+   [
+    "way.",
+    7.14,
+    7.48
+   ]
+  ]
+ },
+ "N15_t1": {
+  "id": "N15",
+  "take": 1,
+  "who": "NARRATOR",
+  "dur": 6.16,
+  "lead": 0.033,
+  "tail": 0.215,
+  "peak": 0.914,
+  "wer": 0.0,
+  "heard": "How did a rock call to a human? I have no idea, but the boy heard.",
+  "expected": "How did a rock call to a human? I have no idea. But the boy heard.",
+  "words": [
+   [
+    "How",
+    0.0,
+    0.24
+   ],
+   [
+    "did",
+    0.24,
+    0.42
+   ],
+   [
+    "a",
+    0.42,
+    0.6
+   ],
+   [
+    "rock",
+    0.6,
+    0.98
+   ],
+   [
+    "call",
+    0.98,
+    1.38
+   ],
+   [
+    "to",
+    1.38,
+    1.6
+   ],
+   [
+    "a",
+    1.6,
+    1.72
+   ],
+   [
+    "human?",
+    1.72,
+    2.2
+   ],
+   [
+    "I",
+    2.94,
+    3.08
+   ],
+   [
+    "have",
+    3.08,
+    3.28
+   ],
+   [
+    "no",
+    3.28,
+    3.58
+   ],
+   [
+    "idea,",
+    3.58,
+    4.08
+   ],
+   [
+    "but",
+    4.68,
+    4.92
+   ],
+   [
+    "the",
+    4.92,
+    5.08
+   ],
+   [
+    "boy",
+    5.08,
+    5.38
+   ],
+   [
+    "heard.",
+    5.38,
+    5.78
+   ]
+  ]
+ },
+ "N15_t2": {
+  "id": "N15",
+  "take": 2,
+  "who": "NARRATOR",
+  "dur": 6.0,
+  "lead": 0.031,
+  "tail": 0.196,
+  "peak": 0.908,
+  "wer": 0.0,
+  "heard": "How did a rock call to a human? I have no idea, but the boy heard.",
+  "expected": "How did a rock call to a human? I have no idea. But the boy heard.",
+  "words": [
+   [
+    "How",
+    0.0,
+    0.24
+   ],
+   [
+    "did",
+    0.24,
+    0.4
+   ],
+   [
+    "a",
+    0.4,
+    0.58
+   ],
+   [
+    "rock",
+    0.58,
+    0.98
+   ],
+   [
+    "call",
+    0.98,
+    1.38
+   ],
+   [
+    "to",
+    1.38,
+    1.62
+   ],
+   [
+    "a",
+    1.62,
+    1.74
+   ],
+   [
+    "human?",
+    1.74,
+    2.14
+   ],
+   [
+    "I",
+    2.9,
+    3.0
+   ],
+   [
+    "have",
+    3.0,
+    3.18
+   ],
+   [
+    "no",
+    3.18,
+    3.5
+   ],
+   [
+    "idea,",
+    3.5,
+    3.98
+   ],
+   [
+    "but",
+    4.52,
+    4.76
+   ],
+   [
+    "the",
+    4.76,
+    4.92
+   ],
+   [
+    "boy",
+    4.92,
+    5.24
+   ],
+   [
+    "heard.",
+    5.24,
+    5.62
+   ]
+  ]
+ },
+ "B01_t2": {
+  "id": "B01",
+  "take": 2,
+  "who": "BOY7",
+  "dur": 2.16,
+  "lead": 0.085,
+  "tail": 0.265,
+  "peak": 0.869,
+  "wer": 0.0,
+  "heard": "Thank you, Grokkert.",
+  "expected": "Thank you, Grokkert!",
+  "words": [
+   [
+    "Thank",
+    0.0,
+    0.82
+   ],
+   [
+    "you,",
+    0.82,
+    1.14
+   ],
+   [
+    "Grokkert.",
+    1.3,
+    1.76
+   ]
+  ]
+ },
+ "N16_t1": {
+  "id": "N16",
+  "take": 1,
+  "who": "NARRATOR",
+  "dur": 1.68,
+  "lead": 0.053,
+  "tail": 0.207,
+  "peak": 0.907,
+  "wer": 0.0,
+  "heard": "Another soul helped.",
+  "expected": "Another soul helped.",
+  "words": [
+   [
+    "Another",
+    0.0,
+    0.46
+   ],
+   [
+    "soul",
+    0.46,
+    0.82
+   ],
+   [
+    "helped.",
+    0.82,
+    1.26
+   ]
+  ]
+ },
+ "N16_t2": {
+  "id": "N16",
+  "take": 2,
+  "who": "NARRATOR",
+  "dur": 1.68,
+  "lead": 0.051,
+  "tail": 0.21,
+  "peak": 0.847,
+  "wer": 0.0,
+  "heard": "Another soul helped.",
+  "expected": "Another soul helped.",
+  "words": [
+   [
+    "Another",
+    0.0,
+    0.46
+   ],
+   [
+    "soul",
+    0.46,
+    0.82
+   ],
+   [
+    "helped.",
+    0.82,
+    1.28
+   ]
+  ]
+ },
+ "N17_t1": {
+  "id": "N17",
+  "take": 1,
+  "who": "NARRATOR",
+  "dur": 4.0,
+  "lead": 0.099,
+  "tail": 0.108,
+  "peak": 0.875,
+  "wer": 0.0,
+  "heard": "After that, Grokkert found himself at the creek more often.",
+  "expected": "After that, Grokkert found himself at the creek more often.",
+  "words": [
+   [
+    "After",
+    0.0,
+    0.36
+   ],
+   [
+    "that,",
+    0.36,
+    0.8
+   ],
+   [
+    "Grokkert",
+    1.28,
+    1.6
+   ],
+   [
+    "found",
+    1.6,
+    1.86
+   ],
+   [
+    "himself",
+    1.86,
+    2.34
+   ],
+   [
+    "at",
+    2.34,
+    2.58
+   ],
+   [
+    "the",
+    2.58,
+    2.72
+   ],
+   [
+    "creek",
+    2.72,
+    2.98
+   ],
+   [
+    "more",
+    2.98,
+    3.28
+   ],
+   [
+    "often.",
+    3.28,
+    3.64
+   ]
+  ]
+ },
+ "N17_t2": {
+  "id": "N17",
+  "take": 2,
+  "who": "NARRATOR",
+  "dur": 4.0,
+  "lead": 0.055,
+  "tail": 0.236,
+  "peak": 0.881,
+  "wer": 0.0,
+  "heard": "After that, Grokkert found himself at the creek more often.",
+  "expected": "After that, Grokkert found himself at the creek more often.",
+  "words": [
+   [
+    "After",
+    0.0,
+    0.34
+   ],
+   [
+    "that,",
+    0.34,
+    0.74
+   ],
+   [
+    "Grokkert",
+    1.22,
+    1.5
+   ],
+   [
+    "found",
+    1.5,
+    1.8
+   ],
+   [
+    "himself",
+    1.8,
+    2.26
+   ],
+   [
+    "at",
+    2.26,
+    2.48
+   ],
+   [
+    "the",
+    2.48,
+    2.64
+   ],
+   [
+    "creek",
+    2.64,
+    2.9
+   ],
+   [
+    "more",
+    2.9,
+    3.22
+   ],
+   [
+    "often.",
+    3.22,
+    3.62
+   ]
+  ]
+ },
+ "N18_t1": {
+  "id": "N18",
+  "take": 1,
+  "who": "NARRATOR",
+  "dur": 6.88,
+  "lead": 0.088,
+  "tail": 0.222,
+  "peak": 0.895,
+  "wer": 0.0,
+  "heard": "And one day, the boy came back. Much larger now, but unmistakably his boy.",
+  "expected": "And one day, the boy came back. Much larger now, but unmistakably his boy.",
+  "words": [
+   [
+    "And",
+    0.0,
+    0.22
+   ],
+   [
+    "one",
+    0.22,
+    0.46
+   ],
+   [
+    "day,",
+    0.46,
+    0.86
+   ],
+   [
+    "the",
+    1.24,
+    1.38
+   ],
+   [
+    "boy",
+    1.38,
+    1.66
+   ],
+   [
+    "came",
+    1.66,
+    1.98
+   ],
+   [
+    "back.",
+    1.98,
+    2.48
+   ],
+   [
+    "Much",
+    3.06,
+    3.24
+   ],
+   [
+    "larger",
+    3.24,
+    3.7
+   ],
+   [
+    "now,",
+    3.7,
+    4.08
+   ],
+   [
+    "but",
+    4.48,
+    4.6
+   ],
+   [
+    "unmistakably",
+    4.6,
+    5.7
+   ],
+   [
+    "his",
+    5.7,
+    6.1
+   ],
+   [
+    "boy.",
+    6.1,
+    6.52
+   ]
+  ]
+ },
+ "N18_t2": {
+  "id": "N18",
+  "take": 2,
+  "who": "NARRATOR",
+  "dur": 6.64,
+  "lead": 0.091,
+  "tail": 0.212,
+  "peak": 0.918,
+  "wer": 0.0,
+  "heard": "And one day, the boy came back. Much larger now, but unmistakably his boy.",
+  "expected": "And one day, the boy came back. Much larger now, but unmistakably his boy.",
+  "words": [
+   [
+    "And",
+    0.0,
+    0.24
+   ],
+   [
+    "one",
+    0.24,
+    0.46
+   ],
+   [
+    "day,",
+    0.46,
+    0.82
+   ],
+   [
+    "the",
+    1.18,
+    1.32
+   ],
+   [
+    "boy",
+    1.32,
+    1.56
+   ],
+   [
+    "came",
+    1.56,
+    1.84
+   ],
+   [
+    "back.",
+    1.84,
+    2.32
+   ],
+   [
+    "Much",
+    2.88,
+    3.08
+   ],
+   [
+    "larger",
+    3.08,
+    3.48
+   ],
+   [
+    "now,",
+    3.48,
+    3.92
+   ],
+   [
+    "but",
+    4.34,
+    4.46
+   ],
+   [
+    "unmistakably",
+    4.46,
+    5.6
+   ],
+   [
+    "his",
+    5.6,
+    5.94
+   ],
+   [
+    "boy.",
+    5.94,
+    6.34
+   ]
+  ]
+ },
+ "N19_t1": {
+  "id": "N19",
+  "take": 1,
+  "who": "NARRATOR",
+  "dur": 4.48,
+  "lead": 0.045,
+  "tail": 0.164,
+  "peak": 0.818,
+  "wer": 0.0,
+  "heard": "He sat down on Grokkert and he talked. There was a girl.",
+  "expected": "He sat down on Grokkert, and he talked. There was a girl.",
+  "words": [
+   [
+    "He",
+    0.0,
+    0.18
+   ],
+   [
+    "sat",
+    0.18,
+    0.4
+   ],
+   [
+    "down",
+    0.4,
+    0.74
+   ],
+   [
+    "on",
+    0.74,
+    0.94
+   ],
+   [
+    "Grokkert",
+    0.94,
+    1.44
+   ],
+   [
+    "and",
+    1.44,
+    1.94
+   ],
+   [
+    "he",
+    1.94,
+    2.12
+   ],
+   [
+    "talked.",
+    2.12,
+    2.52
+   ],
+   [
+    "There",
+    3.28,
+    3.48
+   ],
+   [
+    "was",
+    3.48,
+    3.64
+   ],
+   [
+    "a",
+    3.64,
+    3.82
+   ],
+   [
+    "girl.",
+    3.82,
+    4.12
+   ]
+  ]
+ },
+ "N19_t2": {
+  "id": "N19",
+  "take": 2,
+  "who": "NARRATOR",
+  "dur": 4.48,
+  "lead": 0.056,
+  "tail": 0.171,
+  "peak": 0.888,
+  "wer": 0.0,
+  "heard": "He sat down on Grokkert and he talked. There was a girl.",
+  "expected": "He sat down on Grokkert, and he talked. There was a girl.",
+  "words": [
+   [
+    "He",
+    0.0,
+    0.2
+   ],
+   [
+    "sat",
+    0.2,
+    0.42
+   ],
+   [
+    "down",
+    0.42,
+    0.8
+   ],
+   [
+    "on",
+    0.8,
+    1.0
+   ],
+   [
+    "Grokkert",
+    1.0,
+    1.52
+   ],
+   [
+    "and",
+    1.52,
+    2.02
+   ],
+   [
+    "he",
+    2.02,
+    2.16
+   ],
+   [
+    "talked.",
+    2.16,
+    2.54
+   ],
+   [
+    "There",
+    3.3,
+    3.48
+   ],
+   [
+    "was",
+    3.48,
+    3.64
+   ],
+   [
+    "a",
+    3.64,
+    3.82
+   ],
+   [
+    "girl.",
+    3.82,
+    4.08
+   ]
+  ]
+ },
+ "B02_t1": {
+  "id": "B02",
+  "take": 1,
+  "who": "TEEN",
+  "dur": 3.12,
+  "lead": 0.021,
+  "tail": 0.29,
+  "peak": 0.867,
+  "wer": 0.0,
+  "heard": "Thank you, Grokkert. This is perfect.",
+  "expected": "Thank you, Grokkert! This is perfect!",
+  "words": [
+   [
+    "Thank",
+    0.0,
+    0.4
+   ],
+   [
+    "you,",
+    0.4,
+    0.7
+   ],
+   [
+    "Grokkert.",
+    0.86,
+    1.24
+   ],
+   [
+    "This",
+    1.56,
+    1.72
+   ],
+   [
+    "is",
+    1.72,
+    1.94
+   ],
+   [
+    "perfect.",
+    1.94,
+    2.36
+   ]
+  ]
+ },
+ "B02_t2": {
+  "id": "B02",
+  "take": 2,
+  "who": "TEEN",
+  "dur": 2.96,
+  "lead": 0.166,
+  "tail": 0.254,
+  "peak": 0.864,
+  "wer": 0.0,
+  "heard": "Thank you, Grokkert. This is perfect.",
+  "expected": "Thank you, Grokkert! This is perfect!",
+  "words": [
+   [
+    "Thank",
+    0.0,
+    0.38
+   ],
+   [
+    "you,",
+    0.38,
+    0.68
+   ],
+   [
+    "Grokkert.",
+    0.88,
+    1.24
+   ],
+   [
+    "This",
+    1.48,
+    1.66
+   ],
+   [
+    "is",
+    1.66,
+    1.86
+   ],
+   [
+    "perfect.",
+    1.86,
+    2.3
+   ]
+  ]
+ },
+ "N20_t1": {
+  "id": "N20",
+  "take": 1,
+  "who": "NARRATOR",
+  "dur": 5.36,
+  "lead": 0.107,
+  "tail": 0.182,
+  "peak": 0.91,
+  "wer": 0.0,
+  "heard": "It was a few years before Grokkert saw him again. The boy was a man now.",
+  "expected": "It was a few years before Grokkert saw him again. The boy was a man now.",
+  "words": [
+   [
+    "It",
+    0.0,
+    0.2
+   ],
+   [
+    "was",
+    0.2,
+    0.34
+   ],
+   [
+    "a",
+    0.34,
+    0.52
+   ],
+   [
+    "few",
+    0.52,
+    0.74
+   ],
+   [
+    "years",
+    0.74,
+    1.1
+   ],
+   [
+    "before",
+    1.1,
+    1.62
+   ],
+   [
+    "Grokkert",
+    1.62,
+    2.06
+   ],
+   [
+    "saw",
+    2.06,
+    2.36
+   ],
+   [
+    "him",
+    2.36,
+    2.56
+   ],
+   [
+    "again.",
+    2.56,
+    2.92
+   ],
+   [
+    "The",
+    3.62,
+    3.74
+   ],
+   [
+    "boy",
+    3.74,
+    4.02
+   ],
+   [
+    "was",
+    4.02,
+    4.32
+   ],
+   [
+    "a",
+    4.32,
+    4.46
+   ],
+   [
+    "man",
+    4.46,
+    4.72
+   ],
+   [
+    "now.",
+    4.72,
+    5.08
+   ]
+  ]
+ },
+ "N20_t2": {
+  "id": "N20",
+  "take": 2,
+  "who": "NARRATOR",
+  "dur": 5.52,
+  "lead": 0.088,
+  "tail": 0.208,
+  "peak": 0.884,
+  "wer": 0.0,
+  "heard": "It was a few years before Grokkert saw him again. The boy was a man now.",
+  "expected": "It was a few years before Grokkert saw him again. The boy was a man now.",
+  "words": [
+   [
+    "It",
+    0.0,
+    0.2
+   ],
+   [
+    "was",
+    0.2,
+    0.32
+   ],
+   [
+    "a",
+    0.32,
+    0.5
+   ],
+   [
+    "few",
+    0.5,
+    0.72
+   ],
+   [
+    "years",
+    0.72,
+    1.1
+   ],
+   [
+    "before",
+    1.1,
+    1.58
+   ],
+   [
+    "Grokkert",
+    1.58,
+    2.06
+   ],
+   [
+    "saw",
+    2.06,
+    2.3
+   ],
+   [
+    "him",
+    2.3,
+    2.5
+   ],
+   [
+    "again.",
+    2.5,
+    2.9
+   ],
+   [
+    "The",
+    3.58,
+    3.72
+   ],
+   [
+    "boy",
+    3.72,
+    4.02
+   ],
+   [
+    "was",
+    4.02,
+    4.42
+   ],
+   [
+    "a",
+    4.42,
+    4.6
+   ],
+   [
+    "man",
+    4.6,
+    4.86
+   ],
+   [
+    "now.",
+    4.86,
+    5.28
+   ]
+  ]
+ },
+ "M01_t1": {
+  "id": "M01",
+  "take": 1,
+  "who": "MAN",
+  "dur": 6.0,
+  "lead": 0.093,
+  "tail": 0.144,
+  "peak": 0.459,
+  "wer": 0.0,
+  "heard": "Can you help me, Grokkert? I work, but there's never enough. Is there anything you can do?",
+  "expected": "Can you help me, Grokkert? I work, but there's never enough. Is there anything you can do?",
+  "words": [
+   [
+    "Can",
+    0.0,
+    0.28
+   ],
+   [
+    "you",
+    0.28,
+    0.42
+   ],
+   [
+    "help",
+    0.42,
+    0.7
+   ],
+   [
+    "me,",
+    0.7,
+    0.96
+   ],
+   [
+    "Grokkert?",
+    0.96,
+    1.38
+   ],
+   [
+    "I",
+    1.9,
+    2.08
+   ],
+   [
+    "work,",
+    2.08,
+    2.42
+   ],
+   [
+    "but",
+    2.66,
+    2.78
+   ],
+   [
+    "there's",
+    2.78,
+    3.1
+   ],
+   [
+    "never",
+    3.1,
+    3.4
+   ],
+   [
+    "enough.",
+    3.4,
+    3.76
+   ],
+   [
+    "Is",
+    4.52,
+    4.64
+   ],
+   [
+    "there",
+    4.64,
+    4.78
+   ],
+   [
+    "anything",
+    4.78,
+    5.14
+   ],
+   [
+    "you",
+    5.14,
+    5.4
+   ],
+   [
+    "can",
+    5.4,
+    5.54
+   ],
+   [
+    "do?",
+    5.54,
+    5.74
+   ]
+  ]
+ },
+ "M01_t2": {
+  "id": "M01",
+  "take": 2,
+  "who": "MAN",
+  "dur": 6.24,
+  "lead": 0.1,
+  "tail": 0.0,
+  "peak": 0.516,
+  "wer": 0.0,
+  "heard": "Can you help me, Grokkert? I work, but there's never enough. Is there anything you can do?",
+  "expected": "Can you help me, Grokkert? I work, but there's never enough. Is there anything you can do?",
+  "words": [
+   [
+    "Can",
+    0.0,
+    0.34
+   ],
+   [
+    "you",
+    0.34,
+    0.5
+   ],
+   [
+    "help",
+    0.5,
+    0.78
+   ],
+   [
+    "me,",
+    0.78,
+    1.04
+   ],
+   [
+    "Grokkert?",
+    1.08,
+    1.48
+   ],
+   [
+    "I",
+    2.02,
+    2.2
+   ],
+   [
+    "work,",
+    2.2,
+    2.56
+   ],
+   [
+    "but",
+    2.72,
+    2.9
+   ],
+   [
+    "there's",
+    2.9,
+    3.32
+   ],
+   [
+    "never",
+    3.32,
+    3.64
+   ],
+   [
+    "enough.",
+    3.64,
+    4.0
+   ],
+   [
+    "Is",
+    4.66,
+    4.82
+   ],
+   [
+    "there",
+    4.82,
+    4.94
+   ],
+   [
+    "anything",
+    4.94,
+    5.3
+   ],
+   [
+    "you",
+    5.3,
+    5.58
+   ],
+   [
+    "can",
+    5.58,
+    5.74
+   ],
+   [
+    "do?",
+    5.74,
+    5.96
+   ]
+  ]
+ },
+ "M02_t1": {
+  "id": "M02",
+  "take": 1,
+  "who": "MAN",
+  "dur": 9.04,
+  "lead": 0.122,
+  "tail": 0.136,
+  "peak": 0.741,
+  "wer": 0.0,
+  "heard": "Thank you, Grokkert. You're the best, the most amazing, most generous rock that ever existed. Thank you, thank you, thank you!",
+  "expected": "Thank you, Grokkert! You're the best, the most amazing, most generous rock that ever existed! Thank you, thank you, thank you!",
+  "words": [
+   [
+    "Thank",
+    0.0,
+    0.46
+   ],
+   [
+    "you,",
+    0.46,
+    0.74
+   ],
+   [
+    "Grokkert.",
+    0.92,
+    1.3
+   ],
+   [
+    "You're",
+    1.68,
+    1.9
+   ],
+   [
+    "the",
+    1.9,
+    2.04
+   ],
+   [
+    "best,",
+    2.04,
+    2.48
+   ],
+   [
+    "the",
+    2.96,
+    3.0
+   ],
+   [
+    "most",
+    3.0,
+    3.16
+   ],
+   [
+    "amazing,",
+    3.16,
+    3.86
+   ],
+   [
+    "most",
+    4.08,
+    4.16
+   ],
+   [
+    "generous",
+    4.16,
+    4.78
+   ],
+   [
+    "rock",
+    4.78,
+    5.1
+   ],
+   [
+    "that",
+    5.1,
+    5.3
+   ],
+   [
+    "ever",
+    5.3,
+    5.68
+   ],
+   [
+    "existed.",
+    5.68,
+    6.22
+   ],
+   [
+    "Thank",
+    7.0,
+    7.08
+   ],
+   [
+    "you,",
+    7.08,
+    7.3
+   ],
+   [
+    "thank",
+    7.5,
+    7.7
+   ],
+   [
+    "you,",
+    7.7,
+    7.94
+   ],
+   [
+    "thank",
+    8.18,
+    8.36
+   ],
+   [
+    "you!",
+    8.36,
+    8.74
+   ]
+  ]
+ },
+ "M02_t2": {
+  "id": "M02",
+  "take": 2,
+  "who": "MAN",
+  "dur": 8.56,
+  "lead": 0.002,
+  "tail": 0.136,
+  "peak": 0.897,
+  "wer": 0.0,
+  "heard": "Thank you, Grokkert! You're the best, the most amazing, most generous rock that ever existed! Thank you, thank you, thank you!",
+  "expected": "Thank you, Grokkert! You're the best, the most amazing, most generous rock that ever existed! Thank you, thank you, thank you!",
+  "words": [
+   [
+    "Thank",
+    0.0,
+    0.48
+   ],
+   [
+    "you,",
+    0.48,
+    0.74
+   ],
+   [
+    "Grokkert!",
+    0.9,
+    1.26
+   ],
+   [
+    "You're",
+    1.58,
+    1.82
+   ],
+   [
+    "the",
+    1.82,
+    1.94
+   ],
+   [
+    "best,",
+    1.94,
+    2.4
+   ],
+   [
+    "the",
+    2.74,
+    2.78
+   ],
+   [
+    "most",
+    2.78,
+    2.94
+   ],
+   [
+    "amazing,",
+    2.94,
+    3.58
+   ],
+   [
+    "most",
+    3.82,
+    3.9
+   ],
+   [
+    "generous",
+    3.9,
+    4.52
+   ],
+   [
+    "rock",
+    4.52,
+    4.82
+   ],
+   [
+    "that",
+    4.82,
+    5.02
+   ],
+   [
+    "ever",
+    5.02,
+    5.38
+   ],
+   [
+    "existed!",
+    5.38,
+    5.9
+   ],
+   [
+    "Thank",
+    6.6,
+    6.72
+   ],
+   [
+    "you,",
+    6.72,
+    6.94
+   ],
+   [
+    "thank",
+    7.08,
+    7.28
+   ],
+   [
+    "you,",
+    7.28,
+    7.52
+   ],
+   [
+    "thank",
+    7.76,
+    7.92
+   ],
+   [
+    "you!",
+    7.92,
+    8.28
+   ]
+  ]
+ },
+ "N21_t1": {
+  "id": "N21",
+  "take": 1,
+  "who": "NARRATOR",
+  "dur": 1.92,
+  "lead": 0.103,
+  "tail": 0.313,
+  "peak": 0.892,
+  "wer": 0.0,
+  "heard": "And Grokkert smiled.",
+  "expected": "And Grokkert smiled.",
+  "words": [
+   [
+    "And",
+    0.0,
+    0.3
+   ],
+   [
+    "Grokkert",
+    0.3,
+    0.76
+   ],
+   [
+    "smiled.",
+    0.76,
+    1.22
+   ]
+  ]
+ },
+ "N21_t2": {
+  "id": "N21",
+  "take": 2,
+  "who": "NARRATOR",
+  "dur": 1.84,
+  "lead": 0.102,
+  "tail": 0.198,
+  "peak": 0.902,
+  "wer": 0.0,
+  "heard": "And Grokkert smiled.",
+  "expected": "And Grokkert smiled.",
+  "words": [
+   [
+    "And",
+    0.0,
+    0.28
+   ],
+   [
+    "Grokkert",
+    0.28,
+    0.78
+   ],
+   [
+    "smiled.",
+    0.78,
+    1.26
+   ]
+  ]
+ },
+ "N22_t1": {
+  "id": "N22",
+  "take": 1,
+  "who": "NARRATOR",
+  "dur": 7.44,
+  "lead": 0.056,
+  "tail": 0.202,
+  "peak": 0.885,
+  "wer": 0.053,
+  "heard": "His life went on this way. The more he gave, the more he withered, and his brilliant colours faded.",
+  "expected": "His life went on this way. The more he gave, the more he withered, and his brilliant colors faded.",
+  "words": [
+   [
+    "His",
+    0.0,
+    0.22
+   ],
+   [
+    "life",
+    0.22,
+    0.5
+   ],
+   [
+    "went",
+    0.5,
+    0.78
+   ],
+   [
+    "on",
+    0.78,
+    1.02
+   ],
+   [
+    "this",
+    1.02,
+    1.24
+   ],
+   [
+    "way.",
+    1.24,
+    1.66
+   ],
+   [
+    "The",
+    2.18,
+    2.38
+   ],
+   [
+    "more",
+    2.38,
+    2.58
+   ],
+   [
+    "he",
+    2.58,
+    2.78
+   ],
+   [
+    "gave,",
+    2.78,
+    3.12
+   ],
+   [
+    "the",
+    3.68,
+    3.78
+   ],
+   [
+    "more",
+    3.78,
+    4.08
+   ],
+   [
+    "he",
+    4.08,
+    4.3
+   ],
+   [
+    "withered,",
+    4.3,
+    4.74
+   ],
+   [
+    "and",
+    5.2,
+    5.3
+   ],
+   [
+    "his",
+    5.3,
+    5.44
+   ],
+   [
+    "brilliant",
+    5.44,
+    5.94
+   ],
+   [
+    "colours",
+    5.94,
+    6.46
+   ],
+   [
+    "faded.",
+    6.46,
+    6.96
+   ]
+  ]
+ },
+ "N22_t2": {
+  "id": "N22",
+  "take": 2,
+  "who": "NARRATOR",
+  "dur": 7.6,
+  "lead": 0.062,
+  "tail": 0.218,
+  "peak": 0.922,
+  "wer": 0.0,
+  "heard": "His life went on this way. The more he gave, the more he withered, and his brilliant colors faded.",
+  "expected": "His life went on this way. The more he gave, the more he withered, and his brilliant colors faded.",
+  "words": [
+   [
+    "His",
+    0.0,
+    0.24
+   ],
+   [
+    "life",
+    0.24,
+    0.56
+   ],
+   [
+    "went",
+    0.56,
+    0.86
+   ],
+   [
+    "on",
+    0.86,
+    1.1
+   ],
+   [
+    "this",
+    1.1,
+    1.3
+   ],
+   [
+    "way.",
+    1.3,
+    1.72
+   ],
+   [
+    "The",
+    2.22,
+    2.42
+   ],
+   [
+    "more",
+    2.42,
+    2.66
+   ],
+   [
+    "he",
+    2.66,
+    2.84
+   ],
+   [
+    "gave,",
+    2.84,
+    3.14
+   ],
+   [
+    "the",
+    3.68,
+    3.78
+   ],
+   [
+    "more",
+    3.78,
+    4.1
+   ],
+   [
+    "he",
+    4.1,
+    4.32
+   ],
+   [
+    "withered,",
+    4.32,
+    4.76
+   ],
+   [
+    "and",
+    5.26,
+    5.36
+   ],
+   [
+    "his",
+    5.36,
+    5.56
+   ],
+   [
+    "brilliant",
+    5.56,
+    6.04
+   ],
+   [
+    "colors",
+    6.04,
+    6.56
+   ],
+   [
+    "faded.",
+    6.56,
+    7.14
+   ]
+  ]
+ },
+ "N23_t1": {
+  "id": "N23",
+  "take": 1,
+  "who": "NARRATOR",
+  "dur": 4.96,
+  "lead": 0.104,
+  "tail": 0.187,
+  "peak": 0.899,
+  "wer": 0.0,
+  "heard": "But he did it with a smile. It was right to help someone less fortunate.",
+  "expected": "But he did it with a smile. It was right to help someone less fortunate.",
+  "words": [
+   [
+    "But",
+    0.0,
+    0.22
+   ],
+   [
+    "he",
+    0.22,
+    0.38
+   ],
+   [
+    "did",
+    0.38,
+    0.62
+   ],
+   [
+    "it",
+    0.62,
+    0.8
+   ],
+   [
+    "with",
+    0.8,
+    0.98
+   ],
+   [
+    "a",
+    0.98,
+    1.14
+   ],
+   [
+    "smile.",
+    1.14,
+    1.6
+   ],
+   [
+    "It",
+    2.32,
+    2.44
+   ],
+   [
+    "was",
+    2.44,
+    2.6
+   ],
+   [
+    "right",
+    2.6,
+    2.98
+   ],
+   [
+    "to",
+    2.98,
+    3.22
+   ],
+   [
+    "help",
+    3.22,
+    3.42
+   ],
+   [
+    "someone",
+    3.42,
+    3.8
+   ],
+   [
+    "less",
+    3.8,
+    4.06
+   ],
+   [
+    "fortunate.",
+    4.06,
+    4.5
+   ]
+  ]
+ },
+ "N23_t2": {
+  "id": "N23",
+  "take": 2,
+  "who": "NARRATOR",
+  "dur": 5.04,
+  "lead": 0.102,
+  "tail": 0.228,
+  "peak": 0.873,
+  "wer": 0.0,
+  "heard": "But he did it with a smile. It was right to help someone less fortunate.",
+  "expected": "But he did it with a smile. It was right to help someone less fortunate.",
+  "words": [
+   [
+    "But",
+    0.0,
+    0.22
+   ],
+   [
+    "he",
+    0.22,
+    0.42
+   ],
+   [
+    "did",
+    0.42,
+    0.64
+   ],
+   [
+    "it",
+    0.64,
+    0.82
+   ],
+   [
+    "with",
+    0.82,
+    0.98
+   ],
+   [
+    "a",
+    0.98,
+    1.18
+   ],
+   [
+    "smile.",
+    1.18,
+    1.6
+   ],
+   [
+    "It",
+    2.26,
+    2.44
+   ],
+   [
+    "was",
+    2.44,
+    2.58
+   ],
+   [
+    "right",
+    2.58,
+    2.96
+   ],
+   [
+    "to",
+    2.96,
+    3.22
+   ],
+   [
+    "help",
+    3.22,
+    3.4
+   ],
+   [
+    "someone",
+    3.4,
+    3.82
+   ],
+   [
+    "less",
+    3.82,
+    4.1
+   ],
+   [
+    "fortunate.",
+    4.1,
+    4.54
+   ]
+  ]
+ },
+ "N24_t1": {
+  "id": "N24",
+  "take": 1,
+  "who": "NARRATOR",
+  "dur": 3.04,
+  "lead": 0.051,
+  "tail": 0.172,
+  "peak": 0.876,
+  "wer": 0.0,
+  "heard": "Eventually, the days wore too thin.",
+  "expected": "Eventually, the days wore too thin.",
+  "words": [
+   [
+    "Eventually,",
+    0.0,
+    0.64
+   ],
+   [
+    "the",
+    1.16,
+    1.24
+   ],
+   [
+    "days",
+    1.24,
+    1.52
+   ],
+   [
+    "wore",
+    1.52,
+    1.94
+   ],
+   [
+    "too",
+    1.94,
+    2.28
+   ],
+   [
+    "thin.",
+    2.28,
+    2.64
+   ]
+  ]
+ },
+ "N24_t2": {
+  "id": "N24",
+  "take": 2,
+  "who": "NARRATOR",
+  "dur": 3.04,
+  "lead": 0.034,
+  "tail": 0.171,
+  "peak": 0.874,
+  "wer": 0.0,
+  "heard": "Eventually, the days wore too thin.",
+  "expected": "Eventually, the days wore too thin.",
+  "words": [
+   [
+    "Eventually,",
+    0.0,
+    0.62
+   ],
+   [
+    "the",
+    1.14,
+    1.24
+   ],
+   [
+    "days",
+    1.24,
+    1.54
+   ],
+   [
+    "wore",
+    1.54,
+    1.94
+   ],
+   [
+    "too",
+    1.94,
+    2.26
+   ],
+   [
+    "thin.",
+    2.26,
+    2.64
+   ]
+  ]
+ },
+ "G02_t1": {
+  "id": "G02",
+  "take": 1,
+  "who": "GROKKERT",
+  "dur": 2.16,
+  "lead": 0.167,
+  "tail": 0.268,
+  "peak": 0.327,
+  "wer": 0.0,
+  "heard": "I have been so blessed.",
+  "expected": "I have been so blessed.",
+  "words": [
+   [
+    "I",
+    0.0,
+    0.38
+   ],
+   [
+    "have",
+    0.38,
+    0.56
+   ],
+   [
+    "been",
+    0.56,
+    0.76
+   ],
+   [
+    "so",
+    0.76,
+    1.18
+   ],
+   [
+    "blessed.",
+    1.18,
+    1.58
+   ]
+  ]
+ },
+ "G02_t2": {
+  "id": "G02",
+  "take": 2,
+  "who": "GROKKERT",
+  "dur": 2.24,
+  "lead": 0.177,
+  "tail": 0.303,
+  "peak": 0.359,
+  "wer": 0.0,
+  "heard": "I have been so blessed.",
+  "expected": "I have been so blessed.",
+  "words": [
+   [
+    "I",
+    0.0,
+    0.38
+   ],
+   [
+    "have",
+    0.38,
+    0.54
+   ],
+   [
+    "been",
+    0.54,
+    0.78
+   ],
+   [
+    "so",
+    0.78,
+    1.22
+   ],
+   [
+    "blessed.",
+    1.22,
+    1.62
+   ]
+  ]
+ },
+ "N25_t1": {
+  "id": "N25",
+  "take": 1,
+  "who": "NARRATOR",
+  "dur": 3.68,
+  "lead": 0.044,
+  "tail": 0.181,
+  "peak": 0.91,
+  "wer": 0.0,
+  "heard": "Grokkert closed his eyes and never woke up.",
+  "expected": "Grokkert closed his eyes, and never woke up.",
+  "words": [
+   [
+    "Grokkert",
+    0.0,
+    0.5
+   ],
+   [
+    "closed",
+    0.5,
+    0.9
+   ],
+   [
+    "his",
+    0.9,
+    1.16
+   ],
+   [
+    "eyes",
+    1.16,
+    1.54
+   ],
+   [
+    "and",
+    1.54,
+    2.38
+   ],
+   [
+    "never",
+    2.38,
+    2.76
+   ],
+   [
+    "woke",
+    2.76,
+    3.06
+   ],
+   [
+    "up.",
+    3.06,
+    3.42
+   ]
+  ]
+ },
+ "N25_t2": {
+  "id": "N25",
+  "take": 2,
+  "who": "NARRATOR",
+  "dur": 3.68,
+  "lead": 0.04,
+  "tail": 0.158,
+  "peak": 0.876,
+  "wer": 0.0,
+  "heard": "Grokkert closed his eyes and never woke up.",
+  "expected": "Grokkert closed his eyes, and never woke up.",
+  "words": [
+   [
+    "Grokkert",
+    0.0,
+    0.48
+   ],
+   [
+    "closed",
+    0.48,
+    0.92
+   ],
+   [
+    "his",
+    0.92,
+    1.18
+   ],
+   [
+    "eyes",
+    1.18,
+    1.56
+   ],
+   [
+    "and",
+    1.56,
+    2.48
+   ],
+   [
+    "never",
+    2.48,
+    2.84
+   ],
+   [
+    "woke",
+    2.84,
+    3.14
+   ],
+   [
+    "up.",
+    3.14,
+    3.46
+   ]
+  ]
+ },
+ "N26_t1": {
+  "id": "N26",
+  "take": 1,
+  "who": "NARRATOR",
+  "dur": 6.96,
+  "lead": 0.029,
+  "tail": 0.251,
+  "peak": 0.895,
+  "wer": 0.0,
+  "heard": "Grokkert opened his eyes to unending white, although he no longer had eyes.",
+  "expected": "Grokkert opened his eyes to unending white. Although... he no longer had eyes.",
+  "words": [
+   [
+    "Grokkert",
+    0.0,
+    0.46
+   ],
+   [
+    "opened",
+    0.46,
+    0.84
+   ],
+   [
+    "his",
+    0.84,
+    1.06
+   ],
+   [
+    "eyes",
+    1.06,
+    1.36
+   ],
+   [
+    "to",
+    1.36,
+    1.72
+   ],
+   [
+    "unending",
+    1.72,
+    2.54
+   ],
+   [
+    "white,",
+    2.54,
+    3.04
+   ],
+   [
+    "although",
+    3.76,
+    4.2
+   ],
+   [
+    "he",
+    4.2,
+    5.18
+   ],
+   [
+    "no",
+    5.18,
+    5.36
+   ],
+   [
+    "longer",
+    5.36,
+    5.66
+   ],
+   [
+    "had",
+    5.66,
+    6.04
+   ],
+   [
+    "eyes.",
+    6.04,
+    6.44
+   ]
+  ]
+ },
+ "N26_t2": {
+  "id": "N26",
+  "take": 2,
+  "who": "NARRATOR",
+  "dur": 6.8,
+  "lead": 0.04,
+  "tail": 0.168,
+  "peak": 0.948,
+  "wer": 0.0,
+  "heard": "Grokkert opened his eyes to unending white, although he no longer had eyes.",
+  "expected": "Grokkert opened his eyes to unending white. Although... he no longer had eyes.",
+  "words": [
+   [
+    "Grokkert",
+    0.0,
+    0.48
+   ],
+   [
+    "opened",
+    0.48,
+    0.86
+   ],
+   [
+    "his",
+    0.86,
+    1.1
+   ],
+   [
+    "eyes",
+    1.1,
+    1.4
+   ],
+   [
+    "to",
+    1.4,
+    1.76
+   ],
+   [
+    "unending",
+    1.76,
+    2.6
+   ],
+   [
+    "white,",
+    2.6,
+    3.12
+   ],
+   [
+    "although",
+    3.94,
+    4.38
+   ],
+   [
+    "he",
+    4.38,
+    5.28
+   ],
+   [
+    "no",
+    5.28,
+    5.44
+   ],
+   [
+    "longer",
+    5.44,
+    5.7
+   ],
+   [
+    "had",
+    5.7,
+    6.04
+   ],
+   [
+    "eyes.",
+    6.04,
+    6.4
+   ]
+  ]
+ },
+ "V01_t1": {
+  "id": "V01",
+  "take": 1,
+  "who": "VOICE",
+  "dur": 6.64,
+  "lead": 0.037,
+  "tail": 0.225,
+  "peak": 0.561,
+  "wer": 0.0,
+  "heard": "Grokkert, welcome to heaven. You lived quite a wonderful life. You were adored by all.",
+  "expected": "Grokkert! Welcome to Heaven. You lived quite a wonderful life. You were adored by all.",
+  "words": [
+   [
+    "Grokkert,",
+    0.0,
+    0.68
+   ],
+   [
+    "welcome",
+    1.04,
+    1.42
+   ],
+   [
+    "to",
+    1.42,
+    1.82
+   ],
+   [
+    "heaven.",
+    1.82,
+    2.1
+   ],
+   [
+    "You",
+    2.78,
+    2.84
+   ],
+   [
+    "lived",
+    2.84,
+    3.04
+   ],
+   [
+    "quite",
+    3.04,
+    3.42
+   ],
+   [
+    "a",
+    3.42,
+    3.58
+   ],
+   [
+    "wonderful",
+    3.58,
+    4.0
+   ],
+   [
+    "life.",
+    4.0,
+    4.46
+   ],
+   [
+    "You",
+    5.02,
+    5.12
+   ],
+   [
+    "were",
+    5.12,
+    5.26
+   ],
+   [
+    "adored",
+    5.26,
+    5.72
+   ],
+   [
+    "by",
+    5.72,
+    5.98
+   ],
+   [
+    "all.",
+    5.98,
+    6.32
+   ]
+  ]
+ },
+ "V01_t2": {
+  "id": "V01",
+  "take": 2,
+  "who": "VOICE",
+  "dur": 6.8,
+  "lead": 0.031,
+  "tail": 0.254,
+  "peak": 0.613,
+  "wer": 0.0,
+  "heard": "Grokkert, welcome to heaven. You lived quite a wonderful life. You were adored by all.",
+  "expected": "Grokkert! Welcome to Heaven. You lived quite a wonderful life. You were adored by all.",
+  "words": [
+   [
+    "Grokkert,",
+    0.0,
+    0.68
+   ],
+   [
+    "welcome",
+    1.06,
+    1.42
+   ],
+   [
+    "to",
+    1.42,
+    1.88
+   ],
+   [
+    "heaven.",
+    1.88,
+    2.18
+   ],
+   [
+    "You",
+    2.92,
+    2.96
+   ],
+   [
+    "lived",
+    2.96,
+    3.16
+   ],
+   [
+    "quite",
+    3.16,
+    3.52
+   ],
+   [
+    "a",
+    3.52,
+    3.68
+   ],
+   [
+    "wonderful",
+    3.68,
+    4.14
+   ],
+   [
+    "life.",
+    4.14,
+    4.62
+   ],
+   [
+    "You",
+    5.12,
+    5.24
+   ],
+   [
+    "were",
+    5.24,
+    5.38
+   ],
+   [
+    "adored",
+    5.38,
+    5.88
+   ],
+   [
+    "by",
+    5.88,
+    6.14
+   ],
+   [
+    "all.",
+    6.14,
+    6.48
+   ]
+  ]
+ },
+ "V02_t1": {
+  "id": "V02",
+  "take": 1,
+  "who": "VOICE",
+  "dur": 8.24,
+  "lead": 0.083,
+  "tail": 0.195,
+  "peak": 0.695,
+  "wer": 0.0,
+  "heard": "Your mother and father were very proud of you, and they still are. No, no, you weren't perfect, but you did well, son.",
+  "expected": "Your mother and father were very proud of you, and they still are. No, no, you weren't perfect. But you did well, son.",
+  "words": [
+   [
+    "Your",
+    0.0,
+    0.2
+   ],
+   [
+    "mother",
+    0.2,
+    0.44
+   ],
+   [
+    "and",
+    0.44,
+    0.7
+   ],
+   [
+    "father",
+    0.7,
+    1.0
+   ],
+   [
+    "were",
+    1.0,
+    1.28
+   ],
+   [
+    "very",
+    1.28,
+    1.66
+   ],
+   [
+    "proud",
+    1.66,
+    1.98
+   ],
+   [
+    "of",
+    1.98,
+    2.14
+   ],
+   [
+    "you,",
+    2.14,
+    2.34
+   ],
+   [
+    "and",
+    2.68,
+    2.88
+   ],
+   [
+    "they",
+    2.88,
+    3.0
+   ],
+   [
+    "still",
+    3.0,
+    3.22
+   ],
+   [
+    "are.",
+    3.22,
+    3.64
+   ],
+   [
+    "No,",
+    4.34,
+    4.54
+   ],
+   [
+    "no,",
+    4.74,
+    4.9
+   ],
+   [
+    "you",
+    5.3,
+    5.54
+   ],
+   [
+    "weren't",
+    5.54,
+    5.88
+   ],
+   [
+    "perfect,",
+    5.88,
+    6.2
+   ],
+   [
+    "but",
+    6.7,
+    6.9
+   ],
+   [
+    "you",
+    6.9,
+    7.06
+   ],
+   [
+    "did",
+    7.06,
+    7.28
+   ],
+   [
+    "well,",
+    7.28,
+    7.6
+   ],
+   [
+    "son.",
+    7.72,
+    7.88
+   ]
+  ]
+ },
+ "V02_t2": {
+  "id": "V02",
+  "take": 2,
+  "who": "VOICE",
+  "dur": 8.08,
+  "lead": 0.073,
+  "tail": 0.235,
+  "peak": 0.623,
+  "wer": 0.0,
+  "heard": "Your mother and father were very proud of you. And they still are. No, no, you weren't perfect. But you did well, son.",
+  "expected": "Your mother and father were very proud of you, and they still are. No, no, you weren't perfect. But you did well, son.",
+  "words": [
+   [
+    "Your",
+    0.0,
+    0.2
+   ],
+   [
+    "mother",
+    0.2,
+    0.44
+   ],
+   [
+    "and",
+    0.44,
+    0.68
+   ],
+   [
+    "father",
+    0.68,
+    1.0
+   ],
+   [
+    "were",
+    1.0,
+    1.26
+   ],
+   [
+    "very",
+    1.26,
+    1.7
+   ],
+   [
+    "proud",
+    1.7,
+    2.04
+   ],
+   [
+    "of",
+    2.04,
+    2.18
+   ],
+   [
+    "you.",
+    2.18,
+    2.38
+   ],
+   [
+    "And",
+    2.76,
+    2.88
+   ],
+   [
+    "they",
+    2.88,
+    3.02
+   ],
+   [
+    "still",
+    3.02,
+    3.26
+   ],
+   [
+    "are.",
+    3.26,
+    3.62
+   ],
+   [
+    "No,",
+    4.22,
+    4.52
+   ],
+   [
+    "no,",
+    4.7,
+    4.88
+   ],
+   [
+    "you",
+    5.14,
+    5.32
+   ],
+   [
+    "weren't",
+    5.32,
+    5.68
+   ],
+   [
+    "perfect.",
+    5.68,
+    6.04
+   ],
+   [
+    "But",
+    6.64,
+    6.8
+   ],
+   [
+    "you",
+    6.8,
+    6.96
+   ],
+   [
+    "did",
+    6.96,
+    7.12
+   ],
+   [
+    "well,",
+    7.12,
+    7.42
+   ],
+   [
+    "son.",
+    7.64,
+    7.7
+   ]
+  ]
+ },
+ "G03_t1": {
+  "id": "G03",
+  "take": 1,
+  "who": "GROKKERT",
+  "dur": 1.36,
+  "lead": 0.152,
+  "tail": 0.342,
+  "peak": 0.368,
+  "wer": 0.0,
+  "heard": "Thank you.",
+  "expected": "...Thank you.",
+  "words": [
+   [
+    "Thank",
+    0.0,
+    0.5
+   ],
+   [
+    "you.",
+    0.5,
+    0.76
+   ]
+  ]
+ },
+ "G03_t2": {
+  "id": "G03",
+  "take": 2,
+  "who": "GROKKERT",
+  "dur": 1.2,
+  "lead": 0.129,
+  "tail": 0.262,
+  "peak": 0.418,
+  "wer": 0.0,
+  "heard": "Thank you.",
+  "expected": "...Thank you.",
+  "words": [
+   [
+    "Thank",
+    0.0,
+    0.5
+   ],
+   [
+    "you.",
+    0.5,
+    0.76
+   ]
+  ]
+ },
+ "V03_t1": {
+  "id": "V03",
+  "take": 1,
+  "who": "VOICE",
+  "dur": 7.2,
+  "lead": 0.03,
+  "tail": 0.159,
+  "peak": 0.754,
+  "wer": 0.0,
+  "heard": "Not at all. It was you who lived it. You even made friends with a human. A feat not many rocks accomplish.",
+  "expected": "Not at all. It was you who lived it. You even made friends with a human, a feat not many rocks accomplish.",
+  "words": [
+   [
+    "Not",
+    0.0,
+    0.34
+   ],
+   [
+    "at",
+    0.34,
+    0.5
+   ],
+   [
+    "all.",
+    0.5,
+    0.82
+   ],
+   [
+    "It",
+    1.26,
+    1.4
+   ],
+   [
+    "was",
+    1.4,
+    1.56
+   ],
+   [
+    "you",
+    1.56,
+    1.92
+   ],
+   [
+    "who",
+    1.92,
+    2.12
+   ],
+   [
+    "lived",
+    2.12,
+    2.4
+   ],
+   [
+    "it.",
+    2.4,
+    2.74
+   ],
+   [
+    "You",
+    3.16,
+    3.26
+   ],
+   [
+    "even",
+    3.26,
+    3.5
+   ],
+   [
+    "made",
+    3.5,
+    3.72
+   ],
+   [
+    "friends",
+    3.72,
+    3.96
+   ],
+   [
+    "with",
+    3.96,
+    4.16
+   ],
+   [
+    "a",
+    4.16,
+    4.3
+   ],
+   [
+    "human.",
+    4.3,
+    4.56
+   ],
+   [
+    "A",
+    5.16,
+    5.24
+   ],
+   [
+    "feat",
+    5.24,
+    5.44
+   ],
+   [
+    "not",
+    5.44,
+    5.76
+   ],
+   [
+    "many",
+    5.76,
+    6.06
+   ],
+   [
+    "rocks",
+    6.06,
+    6.32
+   ],
+   [
+    "accomplish.",
+    6.32,
+    6.8
+   ]
+  ]
+ },
+ "V03_t2": {
+  "id": "V03",
+  "take": 2,
+  "who": "VOICE",
+  "dur": 7.04,
+  "lead": 0.043,
+  "tail": 0.181,
+  "peak": 0.68,
+  "wer": 0.0,
+  "heard": "Not at all. It was you who lived it. You even made friends with a human. A feat not many rocks accomplish.",
+  "expected": "Not at all. It was you who lived it. You even made friends with a human, a feat not many rocks accomplish.",
+  "words": [
+   [
+    "Not",
+    0.0,
+    0.32
+   ],
+   [
+    "at",
+    0.32,
+    0.46
+   ],
+   [
+    "all.",
+    0.46,
+    0.78
+   ],
+   [
+    "It",
+    1.24,
+    1.4
+   ],
+   [
+    "was",
+    1.4,
+    1.58
+   ],
+   [
+    "you",
+    1.58,
+    1.9
+   ],
+   [
+    "who",
+    1.9,
+    2.12
+   ],
+   [
+    "lived",
+    2.12,
+    2.38
+   ],
+   [
+    "it.",
+    2.38,
+    2.74
+   ],
+   [
+    "You",
+    3.14,
+    3.22
+   ],
+   [
+    "even",
+    3.22,
+    3.44
+   ],
+   [
+    "made",
+    3.44,
+    3.66
+   ],
+   [
+    "friends",
+    3.66,
+    3.9
+   ],
+   [
+    "with",
+    3.9,
+    4.1
+   ],
+   [
+    "a",
+    4.1,
+    4.24
+   ],
+   [
+    "human.",
+    4.24,
+    4.52
+   ],
+   [
+    "A",
+    5.1,
+    5.18
+   ],
+   [
+    "feat",
+    5.18,
+    5.4
+   ],
+   [
+    "not",
+    5.4,
+    5.66
+   ],
+   [
+    "many",
+    5.66,
+    5.92
+   ],
+   [
+    "rocks",
+    5.92,
+    6.18
+   ],
+   [
+    "accomplish.",
+    6.18,
+    6.62
+   ]
+  ]
+ },
+ "V04_t1": {
+  "id": "V04",
+  "take": 1,
+  "who": "VOICE",
+  "dur": 2.72,
+  "lead": 0.09,
+  "tail": 0.193,
+  "peak": 0.584,
+  "wer": 0.0,
+  "heard": "Now let me ask you something. Were you happy?",
+  "expected": "Now let me ask you something. Were you happy?",
+  "words": [
+   [
+    "Now",
+    0.0,
+    0.22
+   ],
+   [
+    "let",
+    0.22,
+    0.38
+   ],
+   [
+    "me",
+    0.38,
+    0.48
+   ],
+   [
+    "ask",
+    0.48,
+    0.7
+   ],
+   [
+    "you",
+    0.7,
+    0.86
+   ],
+   [
+    "something.",
+    0.86,
+    1.18
+   ],
+   [
+    "Were",
+    1.84,
+    1.9
+   ],
+   [
+    "you",
+    1.9,
+    2.06
+   ],
+   [
+    "happy?",
+    2.06,
+    2.34
+   ]
+  ]
+ },
+ "V04_t2": {
+  "id": "V04",
+  "take": 2,
+  "who": "VOICE",
+  "dur": 3.04,
+  "lead": 0.039,
+  "tail": 0.216,
+  "peak": 0.545,
+  "wer": 0.0,
+  "heard": "Now let me ask you something. Were you happy?",
+  "expected": "Now let me ask you something. Were you happy?",
+  "words": [
+   [
+    "Now",
+    0.0,
+    0.26
+   ],
+   [
+    "let",
+    0.26,
+    0.58
+   ],
+   [
+    "me",
+    0.58,
+    0.72
+   ],
+   [
+    "ask",
+    0.72,
+    0.96
+   ],
+   [
+    "you",
+    0.96,
+    1.1
+   ],
+   [
+    "something.",
+    1.1,
+    1.44
+   ],
+   [
+    "Were",
+    2.08,
+    2.16
+   ],
+   [
+    "you",
+    2.16,
+    2.34
+   ],
+   [
+    "happy?",
+    2.34,
+    2.62
+   ]
+  ]
+ },
+ "G04_t1": {
+  "id": "G04",
+  "take": 1,
+  "who": "GROKKERT",
+  "dur": 8.4,
+  "lead": 0.044,
+  "tail": 0.17,
+  "peak": 0.54,
+  "wer": 0.087,
+  "heard": "I lived a very fortunate life, unthankful for so many things, and I'm glad I was able to help those around me.",
+  "expected": "I lived a very fortunate life. I'm thankful for so many things. And I'm glad I was able to help those around me.",
+  "words": [
+   [
+    "I",
+    0.0,
+    0.16
+   ],
+   [
+    "lived",
+    0.16,
+    0.36
+   ],
+   [
+    "a",
+    0.36,
+    0.56
+   ],
+   [
+    "very",
+    0.56,
+    0.98
+   ],
+   [
+    "fortunate",
+    0.98,
+    1.48
+   ],
+   [
+    "life,",
+    1.48,
+    2.08
+   ],
+   [
+    "unthankful",
+    2.8,
+    3.36
+   ],
+   [
+    "for",
+    3.36,
+    3.56
+   ],
+   [
+    "so",
+    3.56,
+    3.98
+   ],
+   [
+    "many",
+    3.98,
+    4.22
+   ],
+   [
+    "things,",
+    4.22,
+    4.74
+   ],
+   [
+    "and",
+    5.36,
+    5.68
+   ],
+   [
+    "I'm",
+    5.68,
+    6.18
+   ],
+   [
+    "glad",
+    6.18,
+    6.4
+   ],
+   [
+    "I",
+    6.4,
+    6.58
+   ],
+   [
+    "was",
+    6.58,
+    6.72
+   ],
+   [
+    "able",
+    6.72,
+    6.9
+   ],
+   [
+    "to",
+    6.9,
+    7.12
+   ],
+   [
+    "help",
+    7.12,
+    7.3
+   ],
+   [
+    "those",
+    7.3,
+    7.56
+   ],
+   [
+    "around",
+    7.56,
+    7.9
+   ],
+   [
+    "me.",
+    7.9,
+    8.18
+   ]
+  ]
+ },
+ "G04_t2": {
+  "id": "G04",
+  "take": 2,
+  "who": "GROKKERT",
+  "dur": 8.4,
+  "lead": 0.029,
+  "tail": 0.225,
+  "peak": 0.497,
+  "wer": 0.0,
+  "heard": "I lived a very fortunate life. I'm thankful for so many things. And I'm glad I was able to help those around me.",
+  "expected": "I lived a very fortunate life. I'm thankful for so many things. And I'm glad I was able to help those around me.",
+  "words": [
+   [
+    "I",
+    0.0,
+    0.16
+   ],
+   [
+    "lived",
+    0.16,
+    0.34
+   ],
+   [
+    "a",
+    0.34,
+    0.54
+   ],
+   [
+    "very",
+    0.54,
+    0.96
+   ],
+   [
+    "fortunate",
+    0.96,
+    1.44
+   ],
+   [
+    "life.",
+    1.44,
+    1.96
+   ],
+   [
+    "I'm",
+    2.64,
+    2.86
+   ],
+   [
+    "thankful",
+    2.86,
+    3.16
+   ],
+   [
+    "for",
+    3.16,
+    3.56
+   ],
+   [
+    "so",
+    3.56,
+    3.96
+   ],
+   [
+    "many",
+    3.96,
+    4.18
+   ],
+   [
+    "things.",
+    4.18,
+    4.7
+   ],
+   [
+    "And",
+    5.3,
+    5.6
+   ],
+   [
+    "I'm",
+    5.6,
+    6.08
+   ],
+   [
+    "glad",
+    6.08,
+    6.28
+   ],
+   [
+    "I",
+    6.28,
+    6.48
+   ],
+   [
+    "was",
+    6.48,
+    6.62
+   ],
+   [
+    "able",
+    6.62,
+    6.82
+   ],
+   [
+    "to",
+    6.82,
+    7.02
+   ],
+   [
+    "help",
+    7.02,
+    7.26
+   ],
+   [
+    "those",
+    7.26,
+    7.5
+   ],
+   [
+    "around",
+    7.5,
+    7.84
+   ],
+   [
+    "me.",
+    7.84,
+    8.12
+   ]
+  ]
+ },
+ "V05_t1": {
+  "id": "V05",
+  "take": 1,
+  "who": "VOICE",
+  "dur": 1.44,
+  "lead": 0.037,
+  "tail": 0.194,
+  "peak": 0.618,
+  "wer": 0.0,
+  "heard": "But were you happy?",
+  "expected": "But were you happy?",
+  "words": [
+   [
+    "But",
+    0.0,
+    0.22
+   ],
+   [
+    "were",
+    0.22,
+    0.58
+   ],
+   [
+    "you",
+    0.58,
+    0.74
+   ],
+   [
+    "happy?",
+    0.74,
+    1.04
+   ]
+  ]
+ },
+ "V05_t2": {
+  "id": "V05",
+  "take": 2,
+  "who": "VOICE",
+  "dur": 1.6,
+  "lead": 0.071,
+  "tail": 0.237,
+  "peak": 0.532,
+  "wer": 0.0,
+  "heard": "But were you happy?",
+  "expected": "But were you happy?",
+  "words": [
+   [
+    "But",
+    0.0,
+    0.28
+   ],
+   [
+    "were",
+    0.28,
+    0.72
+   ],
+   [
+    "you",
+    0.72,
+    0.88
+   ],
+   [
+    "happy?",
+    0.88,
+    1.2
+   ]
+  ]
+ },
+ "G05_t1": {
+  "id": "G05",
+  "take": 1,
+  "who": "GROKKERT",
+  "dur": 4.32,
+  "lead": 0.075,
+  "tail": 0.223,
+  "peak": 0.554,
+  "wer": 0.0,
+  "heard": "Yes. Well, I wasn't unhappy.",
+  "expected": "Yes. Well... I wasn't unhappy.",
+  "words": [
+   [
+    "Yes.",
+    0.0,
+    0.4
+   ],
+   [
+    "Well,",
+    1.34,
+    1.82
+   ],
+   [
+    "I",
+    2.46,
+    2.74
+   ],
+   [
+    "wasn't",
+    2.74,
+    3.24
+   ],
+   [
+    "unhappy.",
+    3.24,
+    3.78
+   ]
+  ]
+ },
+ "G05_t2": {
+  "id": "G05",
+  "take": 2,
+  "who": "GROKKERT",
+  "dur": 4.48,
+  "lead": 0.088,
+  "tail": 0.18,
+  "peak": 0.401,
+  "wer": 0.0,
+  "heard": "Yes. Well, I wasn't unhappy.",
+  "expected": "Yes. Well... I wasn't unhappy.",
+  "words": [
+   [
+    "Yes.",
+    0.0,
+    0.44
+   ],
+   [
+    "Well,",
+    1.48,
+    1.94
+   ],
+   [
+    "I",
+    2.78,
+    2.98
+   ],
+   [
+    "wasn't",
+    2.98,
+    3.4
+   ],
+   [
+    "unhappy.",
+    3.4,
+    3.96
+   ]
+  ]
+ },
+ "V06_t1": {
+  "id": "V06",
+  "take": 1,
+  "who": "VOICE",
+  "dur": 0.88,
+  "lead": 0.029,
+  "tail": 0.198,
+  "peak": 0.477,
+  "wer": 0.0,
+  "heard": "I see.",
+  "expected": "I see.",
+  "words": [
+   [
+    "I",
+    0.0,
+    0.16
+   ],
+   [
+    "see.",
+    0.16,
+    0.44
+   ]
+  ]
+ },
+ "V06_t2": {
+  "id": "V06",
+  "take": 2,
+  "who": "VOICE",
+  "dur": 1.04,
+  "lead": 0.061,
+  "tail": 0.343,
+  "peak": 0.502,
+  "wer": 0.0,
+  "heard": "I see.",
+  "expected": "I see.",
+  "words": [
+   [
+    "I",
+    0.0,
+    0.2
+   ],
+   [
+    "see.",
+    0.2,
+    0.48
+   ]
+  ]
+ },
+ "V07_t1": {
+  "id": "V07",
+  "take": 1,
+  "who": "VOICE",
+  "dur": 3.28,
+  "lead": 0.041,
+  "tail": 0.225,
+  "peak": 0.619,
+  "wer": 0.0,
+  "heard": "Grokkert, what was the most important thing to you?",
+  "expected": "Grokkert. What was the most important thing to you?",
+  "words": [
+   [
+    "Grokkert,",
+    0.0,
+    0.56
+   ],
+   [
+    "what",
+    1.08,
+    1.3
+   ],
+   [
+    "was",
+    1.3,
+    1.48
+   ],
+   [
+    "the",
+    1.48,
+    1.64
+   ],
+   [
+    "most",
+    1.64,
+    1.84
+   ],
+   [
+    "important",
+    1.84,
+    2.34
+   ],
+   [
+    "thing",
+    2.34,
+    2.64
+   ],
+   [
+    "to",
+    2.64,
+    2.86
+   ],
+   [
+    "you?",
+    2.86,
+    3.02
+   ]
+  ]
+ },
+ "V07_t2": {
+  "id": "V07",
+  "take": 2,
+  "who": "VOICE",
+  "dur": 3.2,
+  "lead": 0.039,
+  "tail": 0.214,
+  "peak": 0.557,
+  "wer": 0.0,
+  "heard": "Grokkert, what was the most important thing to you?",
+  "expected": "Grokkert. What was the most important thing to you?",
+  "words": [
+   [
+    "Grokkert,",
+    0.0,
+    0.54
+   ],
+   [
+    "what",
+    1.06,
+    1.28
+   ],
+   [
+    "was",
+    1.28,
+    1.44
+   ],
+   [
+    "the",
+    1.44,
+    1.6
+   ],
+   [
+    "most",
+    1.6,
+    1.78
+   ],
+   [
+    "important",
+    1.78,
+    2.26
+   ],
+   [
+    "thing",
+    2.26,
+    2.56
+   ],
+   [
+    "to",
+    2.56,
+    2.78
+   ],
+   [
+    "you?",
+    2.78,
+    2.92
+   ]
+  ]
+ },
+ "G06_t1": {
+  "id": "G06",
+  "take": 1,
+  "who": "GROKKERT",
+  "dur": 2.72,
+  "lead": 0.069,
+  "tail": 0.189,
+  "peak": 0.314,
+  "wer": 0.0,
+  "heard": "To make sure the people around me were happy.",
+  "expected": "To make sure the people around me were happy.",
+  "words": [
+   [
+    "To",
+    0.0,
+    0.16
+   ],
+   [
+    "make",
+    0.16,
+    0.34
+   ],
+   [
+    "sure",
+    0.34,
+    0.62
+   ],
+   [
+    "the",
+    0.62,
+    0.82
+   ],
+   [
+    "people",
+    0.82,
+    1.12
+   ],
+   [
+    "around",
+    1.12,
+    1.46
+   ],
+   [
+    "me",
+    1.46,
+    1.74
+   ],
+   [
+    "were",
+    1.74,
+    1.94
+   ],
+   [
+    "happy.",
+    1.94,
+    2.3
+   ]
+  ]
+ },
+ "G06_t2": {
+  "id": "G06",
+  "take": 2,
+  "who": "GROKKERT",
+  "dur": 2.8,
+  "lead": 0.056,
+  "tail": 0.195,
+  "peak": 0.348,
+  "wer": 0.0,
+  "heard": "To make sure the people around me were happy.",
+  "expected": "To make sure the people around me were happy.",
+  "words": [
+   [
+    "To",
+    0.0,
+    0.16
+   ],
+   [
+    "make",
+    0.16,
+    0.36
+   ],
+   [
+    "sure",
+    0.36,
+    0.66
+   ],
+   [
+    "the",
+    0.66,
+    0.9
+   ],
+   [
+    "people",
+    0.9,
+    1.2
+   ],
+   [
+    "around",
+    1.2,
+    1.56
+   ],
+   [
+    "me",
+    1.56,
+    1.84
+   ],
+   [
+    "were",
+    1.84,
+    2.04
+   ],
+   [
+    "happy.",
+    2.04,
+    2.4
+   ]
+  ]
+ },
+ "V08_t1": {
+  "id": "V08",
+  "take": 1,
+  "who": "VOICE",
+  "dur": 2.72,
+  "lead": 0.031,
+  "tail": 0.216,
+  "peak": 0.639,
+  "wer": 0.0,
+  "heard": "Very noble. Did that make you happy?",
+  "expected": "Very noble. Did that make you happy?",
+  "words": [
+   [
+    "Very",
+    0.0,
+    0.4
+   ],
+   [
+    "noble.",
+    0.4,
+    0.82
+   ],
+   [
+    "Did",
+    1.5,
+    1.6
+   ],
+   [
+    "that",
+    1.6,
+    1.76
+   ],
+   [
+    "make",
+    1.76,
+    1.94
+   ],
+   [
+    "you",
+    1.94,
+    2.1
+   ],
+   [
+    "happy?",
+    2.1,
+    2.34
+   ]
+  ]
+ },
+ "V08_t2": {
+  "id": "V08",
+  "take": 2,
+  "who": "VOICE",
+  "dur": 2.72,
+  "lead": 0.023,
+  "tail": 0.209,
+  "peak": 0.619,
+  "wer": 0.0,
+  "heard": "Very noble. Did that make you happy?",
+  "expected": "Very noble. Did that make you happy?",
+  "words": [
+   [
+    "Very",
+    0.0,
+    0.42
+   ],
+   [
+    "noble.",
+    0.42,
+    0.8
+   ],
+   [
+    "Did",
+    1.5,
+    1.6
+   ],
+   [
+    "that",
+    1.6,
+    1.76
+   ],
+   [
+    "make",
+    1.76,
+    1.94
+   ],
+   [
+    "you",
+    1.94,
+    2.12
+   ],
+   [
+    "happy?",
+    2.12,
+    2.34
+   ]
+  ]
+ },
+ "G07_t1": {
+  "id": "G07",
+  "take": 1,
+  "who": "GROKKERT",
+  "dur": 2.0,
+  "lead": 0.101,
+  "tail": 0.246,
+  "peak": 0.259,
+  "wer": 0.0,
+  "heard": "I think so.",
+  "expected": "I think so.",
+  "words": [
+   [
+    "I",
+    0.0,
+    0.42
+   ],
+   [
+    "think",
+    0.42,
+    0.98
+   ],
+   [
+    "so.",
+    0.98,
+    1.44
+   ]
+  ]
+ },
+ "G07_t2": {
+  "id": "G07",
+  "take": 2,
+  "who": "GROKKERT",
+  "dur": 2.0,
+  "lead": 0.083,
+  "tail": 0.326,
+  "peak": 0.319,
+  "wer": 0.0,
+  "heard": "I think so.",
+  "expected": "I think so.",
+  "words": [
+   [
+    "I",
+    0.0,
+    0.42
+   ],
+   [
+    "think",
+    0.42,
+    0.96
+   ],
+   [
+    "so.",
+    0.96,
+    1.42
+   ]
+  ]
+ },
+ "V09_t1": {
+  "id": "V09",
+  "take": 1,
+  "who": "VOICE",
+  "dur": 0.88,
+  "lead": 0.031,
+  "tail": 0.217,
+  "peak": 0.454,
+  "wer": 0.0,
+  "heard": "I see.",
+  "expected": "I see.",
+  "words": [
+   [
+    "I",
+    0.0,
+    0.18
+   ],
+   [
+    "see.",
+    0.18,
+    0.44
+   ]
+  ]
+ },
+ "V09_t2": {
+  "id": "V09",
+  "take": 2,
+  "who": "VOICE",
+  "dur": 1.04,
+  "lead": 0.057,
+  "tail": 0.331,
+  "peak": 0.524,
+  "wer": 0.0,
+  "heard": "I see.",
+  "expected": "I see.",
+  "words": [
+   [
+    "I",
+    0.0,
+    0.2
+   ],
+   [
+    "see.",
+    0.2,
+    0.48
+   ]
+  ]
+ },
+ "V10_t1": {
+  "id": "V10",
+  "take": 1,
+  "who": "VOICE",
+  "dur": 11.04,
+  "lead": 0.033,
+  "tail": 0.158,
+  "peak": 0.615,
+  "wer": 0.0,
+  "heard": "Grokkert, if I could promise you that everyone you care about would be taken care of and happy, what would you want, specifically, selfishly, for yourself?",
+  "expected": "Grokkert... if I could promise you that everyone you care about would be taken care of, and happy... what would you want? Specifically. Selfishly. For yourself.",
+  "words": [
+   [
+    "Grokkert,",
+    0.0,
+    0.54
+   ],
+   [
+    "if",
+    1.06,
+    1.22
+   ],
+   [
+    "I",
+    1.22,
+    1.38
+   ],
+   [
+    "could",
+    1.38,
+    1.56
+   ],
+   [
+    "promise",
+    1.56,
+    1.98
+   ],
+   [
+    "you",
+    1.98,
+    2.24
+   ],
+   [
+    "that",
+    2.24,
+    2.42
+   ],
+   [
+    "everyone",
+    2.42,
+    2.92
+   ],
+   [
+    "you",
+    2.92,
+    3.2
+   ],
+   [
+    "care",
+    3.2,
+    3.44
+   ],
+   [
+    "about",
+    3.44,
+    3.72
+   ],
+   [
+    "would",
+    3.72,
+    3.94
+   ],
+   [
+    "be",
+    3.94,
+    4.1
+   ],
+   [
+    "taken",
+    4.1,
+    4.34
+   ],
+   [
+    "care",
+    4.34,
+    4.66
+   ],
+   [
+    "of",
+    4.66,
+    4.92
+   ],
+   [
+    "and",
+    4.92,
+    5.28
+   ],
+   [
+    "happy,",
+    5.28,
+    5.7
+   ],
+   [
+    "what",
+    6.3,
+    6.5
+   ],
+   [
+    "would",
+    6.5,
+    6.64
+   ],
+   [
+    "you",
+    6.64,
+    6.8
+   ],
+   [
+    "want,",
+    6.8,
+    7.1
+   ],
+   [
+    "specifically,",
+    7.74,
+    8.32
+   ],
+   [
+    "selfishly,",
+    9.04,
+    9.68
+   ],
+   [
+    "for",
+    10.04,
+    10.22
+   ],
+   [
+    "yourself?",
+    10.22,
+    10.64
+   ]
+  ]
+ },
+ "V10_t2": {
+  "id": "V10",
+  "take": 2,
+  "who": "VOICE",
+  "dur": 10.96,
+  "lead": 0.0,
+  "tail": 0.172,
+  "peak": 0.661,
+  "wer": 0.0,
+  "heard": "Grokkert, if I could promise you that everyone you care about would be taken care of and happy, what would you want, specifically, selfishly, for yourself?",
+  "expected": "Grokkert... if I could promise you that everyone you care about would be taken care of, and happy... what would you want? Specifically. Selfishly. For yourself.",
+  "words": [
+   [
+    "Grokkert,",
+    0.0,
+    0.54
+   ],
+   [
+    "if",
+    1.06,
+    1.22
+   ],
+   [
+    "I",
+    1.22,
+    1.38
+   ],
+   [
+    "could",
+    1.38,
+    1.56
+   ],
+   [
+    "promise",
+    1.56,
+    1.98
+   ],
+   [
+    "you",
+    1.98,
+    2.24
+   ],
+   [
+    "that",
+    2.24,
+    2.42
+   ],
+   [
+    "everyone",
+    2.42,
+    2.92
+   ],
+   [
+    "you",
+    2.92,
+    3.18
+   ],
+   [
+    "care",
+    3.18,
+    3.44
+   ],
+   [
+    "about",
+    3.44,
+    3.72
+   ],
+   [
+    "would",
+    3.72,
+    3.94
+   ],
+   [
+    "be",
+    3.94,
+    4.08
+   ],
+   [
+    "taken",
+    4.08,
+    4.34
+   ],
+   [
+    "care",
+    4.34,
+    4.64
+   ],
+   [
+    "of",
+    4.64,
+    4.9
+   ],
+   [
+    "and",
+    4.9,
+    5.3
+   ],
+   [
+    "happy,",
+    5.3,
+    5.7
+   ],
+   [
+    "what",
+    6.36,
+    6.52
+   ],
+   [
+    "would",
+    6.52,
+    6.66
+   ],
+   [
+    "you",
+    6.66,
+    6.82
+   ],
+   [
+    "want,",
+    6.82,
+    7.14
+   ],
+   [
+    "specifically,",
+    7.54,
+    8.38
+   ],
+   [
+    "selfishly,",
+    9.04,
+    9.66
+   ],
+   [
+    "for",
+    9.96,
+    10.14
+   ],
+   [
+    "yourself?",
+    10.14,
+    10.54
+   ]
+  ]
+ },
+ "G08_t2": {
+  "id": "G08",
+  "take": 2,
+  "who": "GROKKERT",
+  "dur": 2.64,
+  "lead": 0.094,
+  "tail": 0.285,
+  "peak": 0.245,
+  "wer": 0.0,
+  "heard": "I don't know.",
+  "expected": "...I don't know.",
+  "words": [
+   [
+    "I",
+    0.0,
+    1.16
+   ],
+   [
+    "don't",
+    1.16,
+    1.76
+   ],
+   [
+    "know.",
+    1.76,
+    2.04
+   ]
+  ]
+ },
+ "G01_t3": {
+  "id": "G01",
+  "take": 3,
+  "who": "GROKKERT3",
+  "dur": 5.04,
+  "lead": 0.039,
+  "tail": 0.081,
+  "peak": 0.292,
+  "wer": 0.0,
+  "heard": "I still have more to share. No one in this world should be left so haveless.",
+  "expected": "I still have more to share. No one in this world should be left so haveless.",
+  "words": [
+   [
+    "I",
+    0.0,
+    0.16
+   ],
+   [
+    "still",
+    0.16,
+    0.48
+   ],
+   [
+    "have",
+    0.48,
+    0.74
+   ],
+   [
+    "more",
+    0.74,
+    0.94
+   ],
+   [
+    "to",
+    0.94,
+    1.1
+   ],
+   [
+    "share.",
+    1.1,
+    1.48
+   ],
+   [
+    "No",
+    2.08,
+    2.32
+   ],
+   [
+    "one",
+    2.32,
+    2.54
+   ],
+   [
+    "in",
+    2.54,
+    2.7
+   ],
+   [
+    "this",
+    2.7,
+    2.86
+   ],
+   [
+    "world",
+    2.86,
+    3.16
+   ],
+   [
+    "should",
+    3.16,
+    3.4
+   ],
+   [
+    "be",
+    3.4,
+    3.6
+   ],
+   [
+    "left",
+    3.6,
+    3.82
+   ],
+   [
+    "so",
+    3.82,
+    4.16
+   ],
+   [
+    "haveless.",
+    4.16,
+    4.76
+   ]
+  ]
+ },
+ "G02_t3": {
+  "id": "G02",
+  "take": 3,
+  "who": "GROKKERT",
+  "dur": 2.16,
+  "lead": 0.249,
+  "tail": 0.192,
+  "peak": 0.344,
+  "wer": 0.0,
+  "heard": "I have been so blessed.",
+  "expected": "I have been so blessed.",
+  "words": [
+   [
+    "I",
+    0.0,
+    0.44
+   ],
+   [
+    "have",
+    0.44,
+    0.62
+   ],
+   [
+    "been",
+    0.62,
+    0.84
+   ],
+   [
+    "so",
+    0.84,
+    1.3
+   ],
+   [
+    "blessed.",
+    1.3,
+    1.7
+   ]
+  ]
+ },
+ "V01_t3": {
+  "id": "V01",
+  "take": 3,
+  "who": "VOICE",
+  "dur": 6.64,
+  "lead": 0.022,
+  "tail": 0.262,
+  "peak": 0.623,
+  "wer": 0.0,
+  "heard": "Grokkert, welcome to heaven. You lived quite a wonderful life. You were adored by all.",
+  "expected": "Grokkert! Welcome to Heaven. You lived quite a wonderful life. You were adored by all.",
+  "words": [
+   [
+    "Grokkert,",
+    0.0,
+    0.62
+   ],
+   [
+    "welcome",
+    1.0,
+    1.36
+   ],
+   [
+    "to",
+    1.36,
+    1.74
+   ],
+   [
+    "heaven.",
+    1.74,
+    2.04
+   ],
+   [
+    "You",
+    2.72,
+    2.76
+   ],
+   [
+    "lived",
+    2.76,
+    2.94
+   ],
+   [
+    "quite",
+    2.94,
+    3.34
+   ],
+   [
+    "a",
+    3.34,
+    3.52
+   ],
+   [
+    "wonderful",
+    3.52,
+    3.92
+   ],
+   [
+    "life.",
+    3.92,
+    4.42
+   ],
+   [
+    "You",
+    4.94,
+    5.06
+   ],
+   [
+    "were",
+    5.06,
+    5.22
+   ],
+   [
+    "adored",
+    5.22,
+    5.7
+   ],
+   [
+    "by",
+    5.7,
+    5.98
+   ],
+   [
+    "all.",
+    5.98,
+    6.32
+   ]
+  ]
+ },
+ "V02_t3": {
+  "id": "V02",
+  "take": 3,
+  "who": "VOICE",
+  "dur": 8.24,
+  "lead": 0.073,
+  "tail": 0.209,
+  "peak": 0.642,
+  "wer": 0.0,
+  "heard": "Your mother and father were very proud of you, and they still are. No, no, you weren't perfect, but you did well, son.",
+  "expected": "Your mother and father were very proud of you, and they still are. No, no, you weren't perfect. But you did well, son.",
+  "words": [
+   [
+    "Your",
+    0.0,
+    0.2
+   ],
+   [
+    "mother",
+    0.2,
+    0.44
+   ],
+   [
+    "and",
+    0.44,
+    0.68
+   ],
+   [
+    "father",
+    0.68,
+    1.0
+   ],
+   [
+    "were",
+    1.0,
+    1.28
+   ],
+   [
+    "very",
+    1.28,
+    1.68
+   ],
+   [
+    "proud",
+    1.68,
+    2.0
+   ],
+   [
+    "of",
+    2.0,
+    2.16
+   ],
+   [
+    "you,",
+    2.16,
+    2.38
+   ],
+   [
+    "and",
+    2.7,
+    2.86
+   ],
+   [
+    "they",
+    2.86,
+    3.0
+   ],
+   [
+    "still",
+    3.0,
+    3.22
+   ],
+   [
+    "are.",
+    3.22,
+    3.68
+   ],
+   [
+    "No,",
+    4.3,
+    4.52
+   ],
+   [
+    "no,",
+    4.72,
+    4.9
+   ],
+   [
+    "you",
+    5.3,
+    5.54
+   ],
+   [
+    "weren't",
+    5.54,
+    5.88
+   ],
+   [
+    "perfect,",
+    5.88,
+    6.22
+   ],
+   [
+    "but",
+    6.68,
+    6.9
+   ],
+   [
+    "you",
+    6.9,
+    7.08
+   ],
+   [
+    "did",
+    7.08,
+    7.28
+   ],
+   [
+    "well,",
+    7.28,
+    7.6
+   ],
+   [
+    "son.",
+    7.82,
+    7.88
+   ]
+  ]
+ },
+ "G03_t3": {
+  "id": "G03",
+  "take": 3,
+  "who": "GROKKERT",
+  "dur": 1.28,
+  "lead": 0.225,
+  "tail": 0.246,
+  "peak": 0.327,
+  "wer": 0.0,
+  "heard": "Thank you.",
+  "expected": "...Thank you.",
+  "words": [
+   [
+    "Thank",
+    0.0,
+    0.56
+   ],
+   [
+    "you.",
+    0.56,
+    0.84
+   ]
+  ]
+ },
+ "V03_t3": {
+  "id": "V03",
+  "take": 3,
+  "who": "VOICE",
+  "dur": 7.04,
+  "lead": 0.026,
+  "tail": 0.213,
+  "peak": 0.673,
+  "wer": 0.0,
+  "heard": "Not at all. It was you who lived it. You even made friends with a human. A feat not many rocks accomplish.",
+  "expected": "Not at all. It was you who lived it. You even made friends with a human, a feat not many rocks accomplish.",
+  "words": [
+   [
+    "Not",
+    0.0,
+    0.28
+   ],
+   [
+    "at",
+    0.28,
+    0.42
+   ],
+   [
+    "all.",
+    0.42,
+    0.74
+   ],
+   [
+    "It",
+    1.18,
+    1.3
+   ],
+   [
+    "was",
+    1.3,
+    1.46
+   ],
+   [
+    "you",
+    1.46,
+    1.8
+   ],
+   [
+    "who",
+    1.8,
+    2.02
+   ],
+   [
+    "lived",
+    2.02,
+    2.28
+   ],
+   [
+    "it.",
+    2.28,
+    2.68
+   ],
+   [
+    "You",
+    2.98,
+    3.06
+   ],
+   [
+    "even",
+    3.06,
+    3.3
+   ],
+   [
+    "made",
+    3.3,
+    3.52
+   ],
+   [
+    "friends",
+    3.52,
+    3.78
+   ],
+   [
+    "with",
+    3.78,
+    3.98
+   ],
+   [
+    "a",
+    3.98,
+    4.14
+   ],
+   [
+    "human.",
+    4.14,
+    4.46
+   ],
+   [
+    "A",
+    5.0,
+    5.06
+   ],
+   [
+    "feat",
+    5.06,
+    5.3
+   ],
+   [
+    "not",
+    5.3,
+    5.58
+   ],
+   [
+    "many",
+    5.58,
+    5.84
+   ],
+   [
+    "rocks",
+    5.84,
+    6.12
+   ],
+   [
+    "accomplish.",
+    6.12,
+    6.56
+   ]
+  ]
+ },
+ "V04_t3": {
+  "id": "V04",
+  "take": 3,
+  "who": "VOICE",
+  "dur": 3.04,
+  "lead": 0.039,
+  "tail": 0.198,
+  "peak": 0.601,
+  "wer": 0.0,
+  "heard": "Now let me ask you something. Were you happy?",
+  "expected": "Now let me ask you something. Were you happy?",
+  "words": [
+   [
+    "Now",
+    0.0,
+    0.24
+   ],
+   [
+    "let",
+    0.24,
+    0.58
+   ],
+   [
+    "me",
+    0.58,
+    0.7
+   ],
+   [
+    "ask",
+    0.7,
+    0.94
+   ],
+   [
+    "you",
+    0.94,
+    1.1
+   ],
+   [
+    "something.",
+    1.1,
+    1.44
+   ],
+   [
+    "Were",
+    2.1,
+    2.16
+   ],
+   [
+    "you",
+    2.16,
+    2.32
+   ],
+   [
+    "happy?",
+    2.32,
+    2.64
+   ]
+  ]
+ },
+ "G04_t3": {
+  "id": "G04",
+  "take": 3,
+  "who": "GROKKERT",
+  "dur": 8.4,
+  "lead": 0.047,
+  "tail": 0.205,
+  "peak": 0.446,
+  "wer": 0.0,
+  "heard": "I lived a very fortunate life. I'm thankful for so many things. And I'm glad I was able to help those around me.",
+  "expected": "I lived a very fortunate life. I'm thankful for so many things. And I'm glad I was able to help those around me.",
+  "words": [
+   [
+    "I",
+    0.0,
+    0.18
+   ],
+   [
+    "lived",
+    0.18,
+    0.36
+   ],
+   [
+    "a",
+    0.36,
+    0.56
+   ],
+   [
+    "very",
+    0.56,
+    0.98
+   ],
+   [
+    "fortunate",
+    0.98,
+    1.48
+   ],
+   [
+    "life.",
+    1.48,
+    2.0
+   ],
+   [
+    "I'm",
+    2.68,
+    2.86
+   ],
+   [
+    "thankful",
+    2.86,
+    3.18
+   ],
+   [
+    "for",
+    3.18,
+    3.52
+   ],
+   [
+    "so",
+    3.52,
+    3.92
+   ],
+   [
+    "many",
+    3.92,
+    4.16
+   ],
+   [
+    "things.",
+    4.16,
+    4.7
+   ],
+   [
+    "And",
+    5.3,
+    5.6
+   ],
+   [
+    "I'm",
+    5.6,
+    6.08
+   ],
+   [
+    "glad",
+    6.08,
+    6.32
+   ],
+   [
+    "I",
+    6.32,
+    6.5
+   ],
+   [
+    "was",
+    6.5,
+    6.62
+   ],
+   [
+    "able",
+    6.62,
+    6.82
+   ],
+   [
+    "to",
+    6.82,
+    7.04
+   ],
+   [
+    "help",
+    7.04,
+    7.24
+   ],
+   [
+    "those",
+    7.24,
+    7.48
+   ],
+   [
+    "around",
+    7.48,
+    7.84
+   ],
+   [
+    "me.",
+    7.84,
+    8.12
+   ]
+  ]
+ },
+ "V05_t3": {
+  "id": "V05",
+  "take": 3,
+  "who": "VOICE",
+  "dur": 1.52,
+  "lead": 0.06,
+  "tail": 0.189,
+  "peak": 0.605,
+  "wer": 0.0,
+  "heard": "But were you happy?",
+  "expected": "But were you happy?",
+  "words": [
+   [
+    "But",
+    0.0,
+    0.3
+   ],
+   [
+    "were",
+    0.3,
+    0.64
+   ],
+   [
+    "you",
+    0.64,
+    0.82
+   ],
+   [
+    "happy?",
+    0.82,
+    1.12
+   ]
+  ]
+ },
+ "G05_t3": {
+  "id": "G05",
+  "take": 3,
+  "who": "GROKKERT",
+  "dur": 4.4,
+  "lead": 0.034,
+  "tail": 0.172,
+  "peak": 0.359,
+  "wer": 0.0,
+  "heard": "Yes. Well, I wasn't unhappy.",
+  "expected": "Yes. Well... I wasn't unhappy.",
+  "words": [
+   [
+    "Yes.",
+    0.0,
+    0.42
+   ],
+   [
+    "Well,",
+    1.44,
+    1.94
+   ],
+   [
+    "I",
+    2.62,
+    2.88
+   ],
+   [
+    "wasn't",
+    2.88,
+    3.38
+   ],
+   [
+    "unhappy.",
+    3.38,
+    3.88
+   ]
+  ]
+ },
+ "V06_t3": {
+  "id": "V06",
+  "take": 3,
+  "who": "VOICE",
+  "dur": 0.88,
+  "lead": 0.066,
+  "tail": 0.219,
+  "peak": 0.518,
+  "wer": 0.0,
+  "heard": "I see.",
+  "expected": "I see.",
+  "words": [
+   [
+    "I",
+    0.0,
+    0.22
+   ],
+   [
+    "see.",
+    0.22,
+    0.48
+   ]
+  ]
+ },
+ "V07_t3": {
+  "id": "V07",
+  "take": 3,
+  "who": "VOICE",
+  "dur": 3.28,
+  "lead": 0.021,
+  "tail": 0.225,
+  "peak": 0.55,
+  "wer": 0.0,
+  "heard": "Grokkert, what was the most important thing to you?",
+  "expected": "Grokkert. What was the most important thing to you?",
+  "words": [
+   [
+    "Grokkert,",
+    0.0,
+    0.54
+   ],
+   [
+    "what",
+    1.12,
+    1.3
+   ],
+   [
+    "was",
+    1.3,
+    1.48
+   ],
+   [
+    "the",
+    1.48,
+    1.64
+   ],
+   [
+    "most",
+    1.64,
+    1.84
+   ],
+   [
+    "important",
+    1.84,
+    2.34
+   ],
+   [
+    "thing",
+    2.34,
+    2.64
+   ],
+   [
+    "to",
+    2.64,
+    2.86
+   ],
+   [
+    "you?",
+    2.86,
+    3.0
+   ]
+  ]
+ },
+ "G06_t3": {
+  "id": "G06",
+  "take": 3,
+  "who": "GROKKERT",
+  "dur": 2.64,
+  "lead": 0.05,
+  "tail": 0.156,
+  "peak": 0.294,
+  "wer": 0.0,
+  "heard": "To make sure the people around me were happy.",
+  "expected": "To make sure the people around me were happy.",
+  "words": [
+   [
+    "To",
+    0.0,
+    0.14
+   ],
+   [
+    "make",
+    0.14,
+    0.32
+   ],
+   [
+    "sure",
+    0.32,
+    0.56
+   ],
+   [
+    "the",
+    0.56,
+    0.78
+   ],
+   [
+    "people",
+    0.78,
+    1.08
+   ],
+   [
+    "around",
+    1.08,
+    1.46
+   ],
+   [
+    "me",
+    1.46,
+    1.72
+   ],
+   [
+    "were",
+    1.72,
+    1.92
+   ],
+   [
+    "happy.",
+    1.92,
+    2.28
+   ]
+  ]
+ },
+ "V08_t3": {
+  "id": "V08",
+  "take": 3,
+  "who": "VOICE",
+  "dur": 2.72,
+  "lead": 0.049,
+  "tail": 0.197,
+  "peak": 0.612,
+  "wer": 0.0,
+  "heard": "Very noble. Did that make you happy?",
+  "expected": "Very noble. Did that make you happy?",
+  "words": [
+   [
+    "Very",
+    0.0,
+    0.44
+   ],
+   [
+    "noble.",
+    0.44,
+    0.84
+   ],
+   [
+    "Did",
+    1.48,
+    1.58
+   ],
+   [
+    "that",
+    1.58,
+    1.74
+   ],
+   [
+    "make",
+    1.74,
+    1.92
+   ],
+   [
+    "you",
+    1.92,
+    2.12
+   ],
+   [
+    "happy?",
+    2.12,
+    2.36
+   ]
+  ]
+ },
+ "G07_t3": {
+  "id": "G07",
+  "take": 3,
+  "who": "GROKKERT",
+  "dur": 2.0,
+  "lead": 0.106,
+  "tail": 0.26,
+  "peak": 0.29,
+  "wer": 0.0,
+  "heard": "I think so.",
+  "expected": "I think so.",
+  "words": [
+   [
+    "I",
+    0.0,
+    0.42
+   ],
+   [
+    "think",
+    0.42,
+    0.96
+   ],
+   [
+    "so.",
+    0.96,
+    1.44
+   ]
+  ]
+ },
+ "V09_t3": {
+  "id": "V09",
+  "take": 3,
+  "who": "VOICE",
+  "dur": 0.88,
+  "lead": 0.074,
+  "tail": 0.195,
+  "peak": 0.499,
+  "wer": 0.0,
+  "heard": "I see.",
+  "expected": "I see.",
+  "words": [
+   [
+    "I",
+    0.0,
+    0.22
+   ],
+   [
+    "see.",
+    0.22,
+    0.48
+   ]
+  ]
+ },
+ "V10_t3": {
+  "id": "V10",
+  "take": 3,
+  "who": "VOICE",
+  "dur": 11.04,
+  "lead": 0.036,
+  "tail": 0.19,
+  "peak": 0.601,
+  "wer": 0.0,
+  "heard": "Grokkert, if I could promise you that everyone you care about would be taken care of and happy, what would you want, specifically, selfishly, for yourself?",
+  "expected": "Grokkert... if I could promise you that everyone you care about would be taken care of, and happy... what would you want? Specifically. Selfishly. For yourself.",
+  "words": [
+   [
+    "Grokkert,",
+    0.0,
+    0.56
+   ],
+   [
+    "if",
+    1.08,
+    1.24
+   ],
+   [
+    "I",
+    1.24,
+    1.4
+   ],
+   [
+    "could",
+    1.4,
+    1.58
+   ],
+   [
+    "promise",
+    1.58,
+    1.98
+   ],
+   [
+    "you",
+    1.98,
+    2.26
+   ],
+   [
+    "that",
+    2.26,
+    2.44
+   ],
+   [
+    "everyone",
+    2.44,
+    2.92
+   ],
+   [
+    "you",
+    2.92,
+    3.2
+   ],
+   [
+    "care",
+    3.2,
+    3.44
+   ],
+   [
+    "about",
+    3.44,
+    3.74
+   ],
+   [
+    "would",
+    3.74,
+    3.94
+   ],
+   [
+    "be",
+    3.94,
+    4.1
+   ],
+   [
+    "taken",
+    4.1,
+    4.34
+   ],
+   [
+    "care",
+    4.34,
+    4.66
+   ],
+   [
+    "of",
+    4.66,
+    4.9
+   ],
+   [
+    "and",
+    4.9,
+    5.3
+   ],
+   [
+    "happy,",
+    5.3,
+    5.7
+   ],
+   [
+    "what",
+    6.32,
+    6.54
+   ],
+   [
+    "would",
+    6.54,
+    6.7
+   ],
+   [
+    "you",
+    6.7,
+    6.86
+   ],
+   [
+    "want,",
+    6.86,
+    7.16
+   ],
+   [
+    "specifically,",
+    7.66,
+    8.42
+   ],
+   [
+    "selfishly,",
+    9.12,
+    9.74
+   ],
+   [
+    "for",
+    10.04,
+    10.22
+   ],
+   [
+    "yourself?",
+    10.22,
+    10.62
+   ]
+  ]
+ },
+ "G08_t3": {
+  "id": "G08",
+  "take": 3,
+  "who": "GROKKERT",
+  "dur": 4.56,
+  "lead": 0.081,
+  "tail": 0.327,
+  "peak": 0.318,
+  "wer": 1.0,
+  "heard": "I don't know. I don't know.",
+  "expected": "...I don't know.",
+  "words": [
+   [
+    "I",
+    0.0,
+    0.98
+   ],
+   [
+    "don't",
+    0.98,
+    1.58
+   ],
+   [
+    "know.",
+    1.58,
+    1.88
+   ],
+   [
+    "I",
+    2.78,
+    3.1
+   ],
+   [
+    "don't",
+    3.1,
+    3.72
+   ],
+   [
+    "know.",
+    3.72,
+    3.98
+   ]
+  ]
+ }
+}
