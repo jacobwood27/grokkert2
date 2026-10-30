@@ -9,3 +9,7 @@ renders/**/*.wav
 # A personal photo, and the portraits painted from it
 ref/portrait/
 renders/portrait/
+
+# Render intermediates and logs
+renders/v6/final/
+renders/v6/*.log
