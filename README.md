@@ -5,11 +5,12 @@ by a wet-paper simulation in the browser: pigment moves in water, edges dry into
 
 ## The film
 
-- **Latest finished cut:** v5, the half-resolution review cut (960×540, 60 fps, 5:56, −16 LUFS), with captions, a poster and a
-  contact sheet in `deliver/v5/`. The video files are attached to the GitHub release rather than kept in git.
-- **v6 (in progress):** the fixes after v5 are in the code: the rain artefact, a reworked heaven, redrawn people and a painterly
-  dissolve. The full-resolution render (1920×1080) runs on the render box with `renders/v6/render_all.sh`, then
-  `renders/v6/assemble.sh` writes `deliver/v6/`.
+- **Latest cut:** v6, at full resolution (1920×1080, 60 fps, 5:56, −16 LUFS), with captions, a poster and a contact sheet in
+  `deliver/v6/`. It has the fixes after v5: the rain artefact, a reworked heaven, redrawn people and a painterly dissolve. The
+  video is attached to the GitHub release rather than kept in git.
+- **Rendering v6:** `renders/v6/render_mac.sh` renders and assembles it on a Mac, one scene at a time (about 4 h). On the render box,
+  `renders/v6/render_all.sh` renders it, then `renders/v6/assemble.sh` writes `deliver/v6/`.
+- **v5:** the half-resolution review cut, in `deliver/v5/`.
 
 ## Layout
 

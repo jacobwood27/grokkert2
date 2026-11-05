@@ -109,7 +109,9 @@ def main():
         fc.append(f'[s{i}b]trim=start={d - tx:.4f}:end={d},setpts=PTS-STARTPTS,format=yuv444p[t{i}]' if tx > 0 else f'[s{i}b]nullsink')
         fc.append(f'[s{i}c]trim=start=0:end={hx},setpts=PTS-STARTPTS,format=yuv444p[h{i}]' if hx > 0 else f'[s{i}c]nullsink')
         if i > 0 and hx > 0:
-            fc.append(f'[{mi + k}:v]format=gray,split=3[m{k}a][m{k}b][m{k}c];[m{k}a][m{k}b][m{k}c]mergeplanes=0x001020:yuv444p[m{k}]')
+            # (the masks are retimed onto exact 1/60 s frames: their millisecond timestamps fall between the scenes' and made maskedmerge
+            # emit 100 frames a dissolve, which the encoder then thinned unevenly)
+            fc.append(f'[{mi + k}:v]settb=1/60,setpts=N,format=gray,split=3[m{k}a][m{k}b][m{k}c];[m{k}a][m{k}b][m{k}c]mergeplanes=0x001020:yuv444p[m{k}]')
             fc.append(f'[t{i - 1}][h{i}][m{k}]maskedmerge,format=yuv420p[x{i}]'); segs.append(f'[x{i}]'); k += 1
         segs.append(f'[b{i}]')
     fc.append(''.join(segs) + f'concat=n={len(segs)}:v=1:a=0[vout]')
@@ -129,7 +131,7 @@ def main():
     srt(os.path.join(OUT, 'the_happy_rock.srt'))
     # poster: the family under the blossoming arch with the title
     run(['ffmpeg', '-v', 'error', '-y', '-ss', '28.8', '-i', master, '-frames:v', '1', os.path.join(OUT, 'poster.png')])
-    run(['ffmpeg', '-v', 'error', '-y', '-i', master, '-vf', f"select='not(mod(n\\,{int(60 * total / 30)}))',scale=384:-1,tile=6x5", '-frames:v', '1', '-vsync', '0',
+    run(['ffmpeg', '-v', 'error', '-y', '-i', master, '-vf', f"select='not(mod(n\\,{int(60 * total / 30)}))',scale=384:-1,tile=6x5", '-frames:v', '1', '-fps_mode', 'passthrough',
          os.path.join(OUT, 'contact_sheet.png')])
     print('done', master, f'{total:.2f}s')
 
